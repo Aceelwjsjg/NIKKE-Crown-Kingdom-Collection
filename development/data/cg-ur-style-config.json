@@ -1,0 +1,787 @@
+{
+  "ILLUSTRATION_001": {
+    "theme": "dark",
+    "accentColor": "#5699cc",
+    "titleEn": "DEPARTURE"
+  },
+  "ILLUSTRATION_002": {
+    "theme": "dark",
+    "accentColor": "#5662cc",
+    "titleEn": "HEART TO HEART"
+  },
+  "ILLUSTRATION_003": {
+    "theme": "dark",
+    "accentColor": "#cc5677",
+    "titleEn": "GODDESS, READY"
+  },
+  "ILLUSTRATION_004": {
+    "theme": "light",
+    "accentColor": "#60a3d6",
+    "titleEn": "ARK GUARDIAN / 07"
+  },
+  "ILLUSTRATION_005": {
+    "theme": "dark",
+    "accentColor": "#cc8856",
+    "titleEn": "WINGS OF VICTORY"
+  },
+  "ILLUSTRATION_006": {
+    "theme": "light",
+    "accentColor": "#996949",
+    "titleEn": "ARK GUARDIAN / 09"
+  },
+  "ILLUSTRATION_007": {
+    "theme": "dark",
+    "accentColor": "#cc8552",
+    "titleEn": "ARK GUARDIAN / 10-A"
+  },
+  "ILLUSTRATION_008": {
+    "theme": "dark",
+    "accentColor": "#cc56ae",
+    "titleEn": "ALL THINGS FALL"
+  },
+  "ILLUSTRATION_009": {
+    "theme": "dark",
+    "accentColor": "#cc7656",
+    "titleEn": "LILITH, I LOVE YOU!"
+  },
+  "ILLUSTRATION_010": {
+    "theme": "dark",
+    "accentColor": "#5a56cc",
+    "titleEn": "ME TOO, ANDERSEN"
+  },
+  "ILLUSTRATION_011": {
+    "theme": "dark",
+    "accentColor": "#cc6256",
+    "titleEn": "ARK BLACK☆METEOR"
+  },
+  "ILLUSTRATION_012": {
+    "theme": "dark",
+    "accentColor": "#cc9a56",
+    "titleEn": "HERO TALK"
+  },
+  "ILLUSTRATION_013": {
+    "theme": "light",
+    "accentColor": "#b15b55",
+    "titleEn": "JELLYFISH?"
+  },
+  "ILLUSTRATION_014": {
+    "theme": "light",
+    "accentColor": "#3b6eb3",
+    "titleEn": "SUMMER? BEACH!"
+  },
+  "ILLUSTRATION_015": {
+    "theme": "light",
+    "accentColor": "#c4995e",
+    "titleEn": "ELEGG'S HAUNTED HOUSE"
+  },
+  "ILLUSTRATION_016": {
+    "theme": "dark",
+    "accentColor": "#cc8556",
+    "titleEn": "A HERO'S RESOLVE"
+  },
+  "ILLUSTRATION_017": {
+    "theme": "dark",
+    "accentColor": "#5664cc",
+    "titleEn": "AZX DEPARTS"
+  },
+  "ILLUSTRATION_018": {
+    "theme": "dark",
+    "accentColor": "#cc8556",
+    "titleEn": "MORNING STAR"
+  },
+  "ILLUSTRATION_019": {
+    "theme": "dark",
+    "accentColor": "#cc6356",
+    "titleEn": "BYE-BYE, DARLING"
+  },
+  "ILLUSTRATION_020": {
+    "theme": "dark",
+    "accentColor": "#18eaf1",
+    "titleEn": "BEG FOR MERCY"
+  },
+  "ILLUSTRATION_021": {
+    "theme": "dark",
+    "accentColor": "#cc2839",
+    "titleEn": "I'LL LEAVE IT TO YOU"
+  },
+  "ILLUSTRATION_022": {
+    "theme": "dark",
+    "accentColor": "#cc5e56",
+    "titleEn": "THE BEST AUDIENCE"
+  },
+  "ILLUSTRATION_023": {
+    "theme": "dark",
+    "accentColor": "#43e1e9",
+    "titleEn": "INHERITANCE"
+  },
+  "ILLUSTRATION_024": {
+    "theme": "light",
+    "accentColor": "#694999",
+    "titleEn": "BUBBLES"
+  },
+  "ILLUSTRATION_025": {
+    "theme": "dark",
+    "accentColor": "#cc9a52",
+    "titleEn": "CHAPTER 36 // 03 // 02"
+  },
+  "ILLUSTRATION_026": {
+    "theme": "dark",
+    "accentColor": "#cc3945",
+    "titleEn": "HEROES AND VILLAINS"
+  },
+  "ILLUSTRATION_027": {
+    "theme": "light",
+    "accentColor": "#5f8bc7",
+    "titleEn": "THE MONK"
+  },
+  "ILLUSTRATION_028": {
+    "theme": "dark",
+    "accentColor": "#cc8656",
+    "titleEn": "MATIS, DEPLOY"
+  },
+  "ILLUSTRATION_029": {
+    "theme": "dark",
+    "accentColor": "#5676cc",
+    "titleEn": "THE THIRD QUEEN"
+  },
+  "ILLUSTRATION_030": {
+    "theme": "dark",
+    "accentColor": "#cc8956",
+    "titleEn": "GLUTTONY"
+  },
+  "ILLUSTRATION_031": {
+    "theme": "light",
+    "accentColor": "#b49f56",
+    "titleEn": "HUG"
+  },
+  "ILLUSTRATION_032": {
+    "theme": "light",
+    "accentColor": "#8b4da0",
+    "titleEn": "DECLARATION"
+  },
+  "ILLUSTRATION_033": {
+    "theme": "light",
+    "accentColor": "#497999",
+    "titleEn": "PRINCESS & STALL III"
+  },
+  "ILLUSTRATION_034": {
+    "theme": "light",
+    "accentColor": "#5d77c1",
+    "titleEn": "THERE YOU ARE"
+  },
+  "ILLUSTRATION_035": {
+    "theme": "dark",
+    "accentColor": "#5687cc",
+    "titleEn": "FIREPOWER, FIREPOWER"
+  },
+  "ILLUSTRATION_036": {
+    "theme": "dark",
+    "accentColor": "#cc7256",
+    "titleEn": "BECOME A STAR"
+  },
+  "ILLUSTRATION_037": {
+    "theme": "light",
+    "accentColor": "#bda55b",
+    "titleEn": "KEY"
+  },
+  "ILLUSTRATION_038": {
+    "theme": "dark",
+    "accentColor": "#cc2635",
+    "titleEn": "UTTERLY ROTTEN"
+  },
+  "ILLUSTRATION_039": {
+    "theme": "dark",
+    "accentColor": "#5671cc",
+    "titleEn": "TWO QUEENS"
+  },
+  "ILLUSTRATION_040": {
+    "theme": "dark",
+    "accentColor": "#cc8556",
+    "titleEn": "THANKS, GODDESS OF VICTORY II"
+  },
+  "ILLUSTRATION_041": {
+    "theme": "light",
+    "accentColor": "#e86a92",
+    "titleEn": "LETTING GO"
+  },
+  "ILLUSTRATION_042": {
+    "theme": "dark",
+    "accentColor": "#cc9956",
+    "titleEn": "CELEBRATION IN PRISON"
+  },
+  "ILLUSTRATION_043": {
+    "theme": "dark",
+    "accentColor": "#568acc",
+    "titleEn": "MARCH TO WAR"
+  },
+  "ILLUSTRATION_044": {
+    "theme": "dark",
+    "accentColor": "#cc8856",
+    "titleEn": "FAREWELL"
+  },
+  "ILLUSTRATION_045": {
+    "theme": "dark",
+    "accentColor": "#5661cc",
+    "titleEn": "THE ELEVENTH DAY"
+  },
+  "ILLUSTRATION_046": {
+    "theme": "dark",
+    "accentColor": "#cc5d56",
+    "titleEn": "BELIEVE IN EVERYONE"
+  },
+  "ILLUSTRATION_047": {
+    "theme": "light",
+    "accentColor": "#994952",
+    "titleEn": "GODSLAYER"
+  },
+  "ILLUSTRATION_048": {
+    "theme": "dark",
+    "accentColor": "#cc5d56",
+    "titleEn": "CHAPTER 48 // 13"
+  },
+  "ILLUSTRATION_049": {
+    "theme": "dark",
+    "accentColor": "#cc5689",
+    "titleEn": "THE BRIGHTEST DAYS"
+  },
+  "ILLUSTRATION_050": {
+    "theme": "dark",
+    "accentColor": "#cc2329",
+    "titleEn": "JOINT OPERATION"
+  },
+  "ILLUSTRATION_051": {
+    "theme": "dark",
+    "accentColor": "#cc9d56",
+    "titleEn": "STRONGEST SPEAR, STRONGEST SHIELD"
+  },
+  "ILLUSTRATION_052": {
+    "theme": "dark",
+    "accentColor": "#4f6fcc",
+    "titleEn": "A HERO APPEARS"
+  },
+  "ILLUSTRATION_053": {
+    "theme": "dark",
+    "accentColor": "#cc4134",
+    "titleEn": "STANDOFF"
+  },
+  "ILLUSTRATION_054": {
+    "theme": "dark",
+    "accentColor": "#00f0c8",
+    "titleEn": "HALT!"
+  },
+  "ILLUSTRATION_055": {
+    "theme": "dark",
+    "accentColor": "#cc333c",
+    "titleEn": "LILIWEISS (THE QUEEN)"
+  },
+  "ILLUSTRATION_056": {
+    "theme": "dark",
+    "accentColor": "#cc1c15",
+    "titleEn": "ONLY ONE CHANCE"
+  },
+  "ILLUSTRATION_057": {
+    "theme": "dark",
+    "accentColor": "#cc4334",
+    "titleEn": "THE THIRD PARTNER"
+  },
+  "ILLUSTRATION_058": {
+    "theme": "light",
+    "accentColor": "#994841",
+    "titleEn": "FIERCE BATTLE"
+  },
+  "ILLUSTRATION_059": {
+    "theme": "dark",
+    "accentColor": "#564fcc",
+    "titleEn": "NEW WORLD"
+  },
+  "ILLUSTRATION_060": {
+    "theme": "dark",
+    "accentColor": "#5e56cc",
+    "titleEn": "GOODBYE, COMMANDER"
+  },
+  "ILLUSTRATION_061": {
+    "theme": "light",
+    "accentColor": "#997549",
+    "titleEn": "A NEW BEGINNING"
+  },
+  "ILLUSTRATION_062": {
+    "theme": "dark",
+    "accentColor": "#507fcc",
+    "titleEn": "CHAPTER 50 // 70"
+  },
+  "ILLUSTRATION_063": {
+    "theme": "light",
+    "accentColor": "#4481d6",
+    "titleEn": "SEA OF FLOWERS"
+  },
+  "ILLUSTRATION_064": {
+    "theme": "dark",
+    "accentColor": "#cc9951",
+    "titleEn": "HOW MANY DATES?"
+  },
+  "ILLUSTRATION_065": {
+    "theme": "dark",
+    "accentColor": "#cc7356",
+    "titleEn": "COIN WAR"
+  },
+  "ILLUSTRATION_066": {
+    "theme": "dark",
+    "accentColor": "#9b56cc",
+    "titleEn": "SNAKE VENOM"
+  },
+  "ILLUSTRATION_067": {
+    "theme": "dark",
+    "accentColor": "#5674cc",
+    "titleEn": "MASSAGE?"
+  },
+  "ILLUSTRATION_068": {
+    "theme": "dark",
+    "accentColor": "#4d80cc",
+    "titleEn": "A LESSON"
+  },
+  "ILLUSTRATION_069": {
+    "theme": "dark",
+    "accentColor": "#56a9cc",
+    "titleEn": "FOOTSTEP, WALK, RUN // 01"
+  },
+  "ILLUSTRATION_071": {
+    "theme": "dark",
+    "accentColor": "#cc834f",
+    "titleEn": "STARTING ANEW"
+  },
+  "ILLUSTRATION_072": {
+    "theme": "light",
+    "accentColor": "#c2745d",
+    "titleEn": "CARE"
+  },
+  "ILLUSTRATION_073": {
+    "theme": "dark",
+    "accentColor": "#cc4652",
+    "titleEn": "RAPTURE QUEEN"
+  },
+  "ILLUSTRATION_074": {
+    "theme": "dark",
+    "accentColor": "#ccac56",
+    "titleEn": "THE STRONGEST SHIELD"
+  },
+  "ILLUSTRATION_075": {
+    "theme": "dark",
+    "accentColor": "#4366cc",
+    "titleEn": "SPEAR OF EDEN"
+  },
+  "ILLUSTRATION_076": {
+    "theme": "dark",
+    "accentColor": "#cc7656",
+    "titleEn": "THE THIRD CLASH"
+  },
+  "ILLUSTRATION_077": {
+    "theme": "dark",
+    "accentColor": "#cc9a56",
+    "titleEn": "THE NAYUTAS"
+  },
+  "ILLUSTRATION_078": {
+    "theme": "dark",
+    "accentColor": "#cc565b",
+    "titleEn": "THE LAST DANCE"
+  },
+  "ILLUSTRATION_079": {
+    "theme": "dark",
+    "accentColor": "#cc383f",
+    "titleEn": "GOODBYE, MY LOVE"
+  },
+  "ILLUSTRATION_080": {
+    "theme": "dark",
+    "accentColor": "#cc8956",
+    "titleEn": "MODERNIA"
+  },
+  "ILLUSTRATION_081": {
+    "theme": "dark",
+    "accentColor": "#cc5071",
+    "titleEn": "GODDESS OF VICTORY"
+  },
+  "ILLUSTRATION_082": {
+    "theme": "light",
+    "accentColor": "#5e93d6",
+    "titleEn": "YOU BASTARD!"
+  },
+  "ILLUSTRATION_083": {
+    "theme": "light",
+    "accentColor": "#996a47",
+    "titleEn": "TAKEDOWN"
+  },
+  "ILLUSTRATION_084": {
+    "theme": "dark",
+    "accentColor": "#cc2c35",
+    "titleEn": "POISONED GOBLET"
+  },
+  "ILLUSTRATION_085": {
+    "theme": "dark",
+    "accentColor": "#cc7d45",
+    "titleEn": "HER BACK"
+  },
+  "ILLUSTRATION_086": {
+    "theme": "dark",
+    "accentColor": "#cc3741",
+    "titleEn": "GREAT VILLAIN UNION"
+  },
+  "ILLUSTRATION_087": {
+    "theme": "dark",
+    "accentColor": "#cc4e81",
+    "titleEn": "THE FRAGILE HERO"
+  },
+  "ILLUSTRATION_088": {
+    "theme": "light",
+    "accentColor": "#496099",
+    "titleEn": "SLEEP"
+  },
+  "ILLUSTRATION_089": {
+    "theme": "dark",
+    "accentColor": "#5686cc",
+    "titleEn": "THE HERO PARTY"
+  },
+  "ILLUSTRATION_090": {
+    "theme": "dark",
+    "accentColor": "#cc6056",
+    "titleEn": "CARE II"
+  },
+  "ILLUSTRATION_091": {
+    "theme": "dark",
+    "accentColor": "#cc9956",
+    "titleEn": "KILO & T.A.L.O.S."
+  },
+  "ILLUSTRATION_092": {
+    "theme": "light",
+    "accentColor": "#b87f58",
+    "titleEn": "RELEASE"
+  },
+  "ILLUSTRATION_093": {
+    "theme": "dark",
+    "accentColor": "#cc9a56",
+    "titleEn": "DROWSY"
+  },
+  "ILLUSTRATION_094": {
+    "theme": "dark",
+    "accentColor": "#5676cc",
+    "titleEn": "D-OUTSIDERS"
+  },
+  "ILLUSTRATION_095": {
+    "theme": "dark",
+    "accentColor": "#56c3cc",
+    "titleEn": "EMBRACE"
+  },
+  "ILLUSTRATION_096": {
+    "theme": "light",
+    "accentColor": "#3b8199",
+    "titleEn": "SPLASHING"
+  },
+  "ILLUSTRATION_097": {
+    "theme": "light",
+    "accentColor": "#c68c5f",
+    "titleEn": "ENGAGEMENT"
+  },
+  "ILLUSTRATION_098": {
+    "theme": "dark",
+    "accentColor": "#5677cc",
+    "titleEn": "HOLDING EACH OTHER"
+  },
+  "ILLUSTRATION_099": {
+    "theme": "light",
+    "accentColor": "#495e99",
+    "titleEn": "PLEA"
+  },
+  "ILLUSTRATION_100": {
+    "theme": "dark",
+    "accentColor": "#5698cc",
+    "titleEn": "MOTHER"
+  },
+  "ILLUSTRATION_101": {
+    "theme": "light",
+    "accentColor": "#497899",
+    "titleEn": "LAST FAREWELL"
+  },
+  "ILLUSTRATION_102": {
+    "theme": "light",
+    "accentColor": "#497b99",
+    "titleEn": "NEVER AGAIN"
+  },
+  "ILLUSTRATION_103": {
+    "theme": "dark",
+    "accentColor": "#cc9a56",
+    "titleEn": "SMILE"
+  },
+  "ILLUSTRATION_104": {
+    "theme": "dark",
+    "accentColor": "#5674cc",
+    "titleEn": "BLACK MOON"
+  },
+  "ILLUSTRATION_105": {
+    "theme": "dark",
+    "accentColor": "#cc464e",
+    "titleEn": "PROPERTY"
+  },
+  "ILLUSTRATION_106": {
+    "theme": "light",
+    "accentColor": "#497799",
+    "titleEn": "WINTER DAY"
+  },
+  "ILLUSTRATION_107": {
+    "theme": "dark",
+    "accentColor": "#cc8856",
+    "titleEn": "CHRISTMAS"
+  },
+  "ILLUSTRATION_108": {
+    "theme": "dark",
+    "accentColor": "#53c2cc",
+    "titleEn": "INFINITY"
+  },
+  "ILLUSTRATION_109": {
+    "theme": "dark",
+    "accentColor": "#aecc56",
+    "titleEn": "SUC...CESS..."
+  },
+  "ILLUSTRATION_110": {
+    "theme": "dark",
+    "accentColor": "#5698cc",
+    "titleEn": "THE CULPRIT"
+  },
+  "ILLUSTRATION_111": {
+    "theme": "dark",
+    "accentColor": "#56aecc",
+    "titleEn": "BEAUTIFUL ME"
+  },
+  "ILLUSTRATION_112": {
+    "theme": "dark",
+    "accentColor": "#cc9856",
+    "titleEn": "RED SHOES"
+  },
+  "ILLUSTRATION_113": {
+    "theme": "dark",
+    "accentColor": "#56cc61",
+    "titleEn": "THE WITCH'S STOVE"
+  },
+  "ILLUSTRATION_114": {
+    "theme": "light",
+    "accentColor": "#495399",
+    "titleEn": "VANISH, UGLY ONE"
+  },
+  "ILLUSTRATION_115": {
+    "theme": "light",
+    "accentColor": "#67bcd6",
+    "titleEn": "WRITE A NEW STORY"
+  },
+  "ILLUSTRATION_116": {
+    "theme": "dark",
+    "accentColor": "#cc56ae",
+    "titleEn": "ENCOUNTER!"
+  },
+  "ILLUSTRATION_117": {
+    "theme": "dark",
+    "accentColor": "#dba15c",
+    "titleEn": "LADY DOROTHY..."
+  },
+  "ILLUSTRATION_118": {
+    "theme": "light",
+    "accentColor": "#b95974",
+    "titleEn": "HOPE OF HUMANITY"
+  },
+  "ILLUSTRATION_119": {
+    "theme": "dark",
+    "accentColor": "#cc9a56",
+    "titleEn": "WITNESS THIS MOMENT"
+  },
+  "ILLUSTRATION_120": {
+    "theme": "dark",
+    "accentColor": "#cc7256",
+    "titleEn": "YOUR HERO"
+  },
+  "ILLUSTRATION_121": {
+    "theme": "dark",
+    "accentColor": "#cc4c68",
+    "titleEn": "WATCH MY BACK"
+  },
+  "ILLUSTRATION_122": {
+    "theme": "dark",
+    "accentColor": "#cc8556",
+    "titleEn": "GOD OF VICTORY"
+  },
+  "ILLUSTRATION_123": {
+    "theme": "dark",
+    "accentColor": "#cc5148",
+    "titleEn": "GODDESS SQUAD"
+  },
+  "ILLUSTRATION_124": {
+    "theme": "light",
+    "accentColor": "#4f67a4",
+    "titleEn": "ANACHIRO"
+  },
+  "ILLUSTRATION_125": {
+    "theme": "dark",
+    "accentColor": "#cc7f48",
+    "titleEn": "ASSAULT"
+  },
+  "ILLUSTRATION_126": {
+    "theme": "dark",
+    "accentColor": "#cc6156",
+    "titleEn": "THE STRONGEST"
+  },
+  "ILLUSTRATION_127": {
+    "theme": "dark",
+    "accentColor": "#cc7556",
+    "titleEn": "PROTOTYPE"
+  },
+  "ILLUSTRATION_128": {
+    "theme": "light",
+    "accentColor": "#3495d6",
+    "titleEn": "WHAT A RELIEF"
+  },
+  "ILLUSTRATION_129": {
+    "theme": "dark",
+    "accentColor": "#cc6d47",
+    "titleEn": "BONFIRE"
+  },
+  "ILLUSTRATION_130": {
+    "theme": "light",
+    "accentColor": "#ae3a5e",
+    "titleEn": "THE PAST"
+  },
+  "ILLUSTRATION_131": {
+    "theme": "dark",
+    "accentColor": "#31ccc2",
+    "titleEn": "FATED ENCOUNTER"
+  },
+  "ILLUSTRATION_132": {
+    "theme": "light",
+    "accentColor": "#436799",
+    "titleEn": "IDOL"
+  },
+  "ILLUSTRATION_133": {
+    "theme": "dark",
+    "accentColor": "#cc5663",
+    "titleEn": "FOR HOPE"
+  },
+  "ILLUSTRATION_134": {
+    "theme": "light",
+    "accentColor": "#d87a96",
+    "titleEn": "FATHER"
+  },
+  "ILLUSTRATION_135": {
+    "theme": "dark",
+    "accentColor": "#af17e4",
+    "titleEn": "BERNUOUIA"
+  },
+  "ILLUSTRATION_136": {
+    "theme": "dark",
+    "accentColor": "#569fcc",
+    "titleEn": "UNCHANGED"
+  },
+  "ILLUSTRATION_137": {
+    "theme": "dark",
+    "accentColor": "#5671cc",
+    "titleEn": "FORGIVENESS"
+  },
+  "ILLUSTRATION_138": {
+    "theme": "light",
+    "accentColor": "#67b9d6",
+    "titleEn": "SET OFF AGAIN"
+  },
+  "ILLUSTRATION_139": {
+    "theme": "dark",
+    "accentColor": "#cc8651",
+    "titleEn": "THE SCOOP"
+  },
+  "ILLUSTRATION_140": {
+    "theme": "dark",
+    "accentColor": "#56adcc",
+    "titleEn": "MUSTANG"
+  },
+  "ILLUSTRATION_141": {
+    "theme": "light",
+    "accentColor": "#ba7059",
+    "titleEn": "HANSON"
+  },
+  "ILLUSTRATION_142": {
+    "theme": "dark",
+    "accentColor": "#5677cc",
+    "titleEn": "DISGUSTING"
+  },
+  "ILLUSTRATION_143": {
+    "theme": "light",
+    "accentColor": "#495e99",
+    "titleEn": "THE WORST"
+  },
+  "ILLUSTRATION_144": {
+    "theme": "dark",
+    "accentColor": "#5661cc",
+    "titleEn": "PARENT AND CHILD?"
+  },
+  "ILLUSTRATION_145": {
+    "theme": "dark",
+    "accentColor": "#5688cc",
+    "titleEn": "DREAM"
+  },
+  "ILLUSTRATION_146": {
+    "theme": "dark",
+    "accentColor": "#cc5688",
+    "titleEn": "FIREWORKS"
+  },
+  "ILLUSTRATION_147": {
+    "theme": "dark",
+    "accentColor": "#cc9856",
+    "titleEn": "PHOTO BOOTH"
+  },
+  "ILLUSTRATION_148": {
+    "theme": "dark",
+    "accentColor": "#6091e4",
+    "titleEn": "CHOMP"
+  },
+  "ILLUSTRATION_149": {
+    "theme": "dark",
+    "accentColor": "#cc5d56",
+    "titleEn": "THANK YOU"
+  },
+  "ILLUSTRATION_150": {
+    "theme": "dark",
+    "accentColor": "#1d14cc",
+    "titleEn": "THE GIRLS"
+  },
+  "ILLUSTRATION_151": {
+    "theme": "light",
+    "accentColor": "#67abd6",
+    "titleEn": "SNOW WHITE"
+  },
+  "ILLUSTRATION_152": {
+    "theme": "light",
+    "accentColor": "#91a54f",
+    "titleEn": "A LAZY AFTERNOON"
+  },
+  "ILLUSTRATION_153": {
+    "theme": "dark",
+    "accentColor": "#cc7456",
+    "titleEn": "GODDESS FALL"
+  },
+  "ILLUSTRATION_154": {
+    "theme": "dark",
+    "accentColor": "#cc1e63",
+    "titleEn": "GREAT VILLAIN UNION II"
+  },
+  "ILLUSTRATION_155": {
+    "theme": "light",
+    "accentColor": "#549bb0",
+    "titleEn": "SMUGGLE & SEEK"
+  },
+  "ILLUSTRATION_156": {
+    "theme": "dark",
+    "accentColor": "#cc5956",
+    "titleEn": "RED WOLF"
+  },
+  "ILLUSTRATION_157": {
+    "theme": "dark",
+    "accentColor": "#5660cc",
+    "titleEn": "SHINE"
+  },
+  "ILLUSTRATION_158": {
+    "theme": "dark",
+    "accentColor": "#cc4540",
+    "titleEn": "CHATTERBOX"
+  }
+}

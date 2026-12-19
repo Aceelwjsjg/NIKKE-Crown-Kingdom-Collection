@@ -1,0 +1,4700 @@
+{
+  "generatedAt": "2026-12-08T16:56:01.771Z",
+  "quality": 65,
+  "effort": 6,
+  "chromaSubsampling": "4:4:4",
+  "totalWebpBytes": 21900068,
+  "totalAvifBytes": 16513688,
+  "entries": [
+    {
+      "file": "卡面图3/c474-2.webp",
+      "target": "卡面图3/c474-2.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 124994,
+      "avifBytes": 70778,
+      "saved": 54216
+    },
+    {
+      "file": "卡面图3/c513.webp",
+      "target": "卡面图3/c513.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 103598,
+      "avifBytes": 61708,
+      "saved": 41890
+    },
+    {
+      "file": "卡面图3/c262_01.webp",
+      "target": "卡面图3/c262_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 96128,
+      "avifBytes": 55167,
+      "saved": 40961
+    },
+    {
+      "file": "卡面图3/c513_01.webp",
+      "target": "卡面图3/c513_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 119112,
+      "avifBytes": 83058,
+      "saved": 36054
+    },
+    {
+      "file": "卡面图3/c230-2.webp",
+      "target": "卡面图3/c230-2.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 86122,
+      "avifBytes": 50668,
+      "saved": 35454
+    },
+    {
+      "file": "卡面图3/c019_01.webp",
+      "target": "卡面图3/c019_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 75586,
+      "avifBytes": 44543,
+      "saved": 31043
+    },
+    {
+      "file": "卡面图3/c330_01.webp",
+      "target": "卡面图3/c330_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 82796,
+      "avifBytes": 51918,
+      "saved": 30878
+    },
+    {
+      "file": "卡面图3/c223_01.webp",
+      "target": "卡面图3/c223_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 83408,
+      "avifBytes": 52835,
+      "saved": 30573
+    },
+    {
+      "file": "卡面图3/c330_02.webp",
+      "target": "卡面图3/c330_02.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 85022,
+      "avifBytes": 54740,
+      "saved": 30282
+    },
+    {
+      "file": "卡面图3/c580_01-2.webp",
+      "target": "卡面图3/c580_01-2.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 79008,
+      "avifBytes": 48970,
+      "saved": 30038
+    },
+    {
+      "file": "卡面图3/c474.webp",
+      "target": "卡面图3/c474.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 83674,
+      "avifBytes": 53888,
+      "saved": 29786
+    },
+    {
+      "file": "卡面图3/c511-2.webp",
+      "target": "卡面图3/c511-2.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 76402,
+      "avifBytes": 47163,
+      "saved": 29239
+    },
+    {
+      "file": "卡面图3/c227.webp",
+      "target": "卡面图3/c227.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 95924,
+      "avifBytes": 66912,
+      "saved": 29012
+    },
+    {
+      "file": "卡面图3/c233_01-2.webp",
+      "target": "卡面图3/c233_01-2.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 82322,
+      "avifBytes": 53344,
+      "saved": 28978
+    },
+    {
+      "file": "卡面图3/c511_01.webp",
+      "target": "卡面图3/c511_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 94110,
+      "avifBytes": 65684,
+      "saved": 28426
+    },
+    {
+      "file": "卡面图3/c017_01.webp",
+      "target": "卡面图3/c017_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 87722,
+      "avifBytes": 60584,
+      "saved": 27138
+    },
+    {
+      "file": "卡面图3/c562.webp",
+      "target": "卡面图3/c562.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 88568,
+      "avifBytes": 62455,
+      "saved": 26113
+    },
+    {
+      "file": "卡面图3/c580_01.webp",
+      "target": "卡面图3/c580_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 91022,
+      "avifBytes": 65602,
+      "saved": 25420
+    },
+    {
+      "file": "卡面图3/c513_02.webp",
+      "target": "卡面图3/c513_02.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 70014,
+      "avifBytes": 44672,
+      "saved": 25342
+    },
+    {
+      "file": "卡面图3/c230.webp",
+      "target": "卡面图3/c230.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 76270,
+      "avifBytes": 51338,
+      "saved": 24932
+    },
+    {
+      "file": "卡面图3/c221.webp",
+      "target": "卡面图3/c221.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 82028,
+      "avifBytes": 58213,
+      "saved": 23815
+    },
+    {
+      "file": "卡面图3/c019.webp",
+      "target": "卡面图3/c019.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 85700,
+      "avifBytes": 63347,
+      "saved": 22353
+    },
+    {
+      "file": "卡面图3/c233_01.webp",
+      "target": "卡面图3/c233_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 85054,
+      "avifBytes": 63055,
+      "saved": 21999
+    },
+    {
+      "file": "卡面图3/c223-2.webp",
+      "target": "卡面图3/c223-2.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 61008,
+      "avifBytes": 39010,
+      "saved": 21998
+    },
+    {
+      "file": "卡面图3/c412_01.webp",
+      "target": "卡面图3/c412_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 81980,
+      "avifBytes": 60281,
+      "saved": 21699
+    },
+    {
+      "file": "卡面图3/c450_02.webp",
+      "target": "卡面图3/c450_02.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 71314,
+      "avifBytes": 49619,
+      "saved": 21695
+    },
+    {
+      "file": "卡面图3/c473.webp",
+      "target": "卡面图3/c473.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 86584,
+      "avifBytes": 64922,
+      "saved": 21662
+    },
+    {
+      "file": "卡面图3/c350_01.webp",
+      "target": "卡面图3/c350_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 61786,
+      "avifBytes": 40232,
+      "saved": 21554
+    },
+    {
+      "file": "卡面图3/c112_02.webp",
+      "target": "卡面图3/c112_02.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 83802,
+      "avifBytes": 62606,
+      "saved": 21196
+    },
+    {
+      "file": "卡面图3/c270_03.webp",
+      "target": "卡面图3/c270_03.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 77294,
+      "avifBytes": 56112,
+      "saved": 21182
+    },
+    {
+      "file": "卡面图3/c515.webp",
+      "target": "卡面图3/c515.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 72124,
+      "avifBytes": 51266,
+      "saved": 20858
+    },
+    {
+      "file": "卡面图3/c223.webp",
+      "target": "卡面图3/c223.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 65142,
+      "avifBytes": 44361,
+      "saved": 20781
+    },
+    {
+      "file": "卡面图3/c223_02.webp",
+      "target": "卡面图3/c223_02.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 62232,
+      "avifBytes": 41645,
+      "saved": 20587
+    },
+    {
+      "file": "卡面图3/c234.webp",
+      "target": "卡面图3/c234.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 75866,
+      "avifBytes": 55439,
+      "saved": 20427
+    },
+    {
+      "file": "卡面图3/c233-2.webp",
+      "target": "卡面图3/c233-2.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 58558,
+      "avifBytes": 38148,
+      "saved": 20410
+    },
+    {
+      "file": "卡面图3/c102.webp",
+      "target": "卡面图3/c102.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 63738,
+      "avifBytes": 43414,
+      "saved": 20324
+    },
+    {
+      "file": "卡面图3/c9027.webp",
+      "target": "卡面图3/c9027.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 71810,
+      "avifBytes": 51537,
+      "saved": 20273
+    },
+    {
+      "file": "卡面图3/c103-3.webp",
+      "target": "卡面图3/c103-3.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 62060,
+      "avifBytes": 41796,
+      "saved": 20264
+    },
+    {
+      "file": "卡面图3/c8004.webp",
+      "target": "卡面图3/c8004.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 70288,
+      "avifBytes": 50250,
+      "saved": 20038
+    },
+    {
+      "file": "卡面图3/c403_01.webp",
+      "target": "卡面图3/c403_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 49318,
+      "avifBytes": 29563,
+      "saved": 19755
+    },
+    {
+      "file": "卡面图3/c312.webp",
+      "target": "卡面图3/c312.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 73964,
+      "avifBytes": 54334,
+      "saved": 19630
+    },
+    {
+      "file": "卡面图3/c570-2.webp",
+      "target": "卡面图3/c570-2.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 56030,
+      "avifBytes": 36445,
+      "saved": 19585
+    },
+    {
+      "file": "卡面图3/c235.webp",
+      "target": "卡面图3/c235.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 76428,
+      "avifBytes": 57375,
+      "saved": 19053
+    },
+    {
+      "file": "卡面图3/c150.webp",
+      "target": "卡面图3/c150.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 65980,
+      "avifBytes": 47190,
+      "saved": 18790
+    },
+    {
+      "file": "卡面图3/c231.webp",
+      "target": "卡面图3/c231.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 59772,
+      "avifBytes": 41262,
+      "saved": 18510
+    },
+    {
+      "file": "卡面图3/c140.webp",
+      "target": "卡面图3/c140.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 57684,
+      "avifBytes": 39213,
+      "saved": 18471
+    },
+    {
+      "file": "卡面图3/c620.webp",
+      "target": "卡面图3/c620.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 69214,
+      "avifBytes": 50750,
+      "saved": 18464
+    },
+    {
+      "file": "卡面图3/c352.webp",
+      "target": "卡面图3/c352.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 69504,
+      "avifBytes": 51097,
+      "saved": 18407
+    },
+    {
+      "file": "卡面图3/c222.webp",
+      "target": "卡面图3/c222.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 66726,
+      "avifBytes": 48546,
+      "saved": 18180
+    },
+    {
+      "file": "卡面图3/c9034.webp",
+      "target": "卡面图3/c9034.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 45134,
+      "avifBytes": 27049,
+      "saved": 18085
+    },
+    {
+      "file": "卡面图3/c371.webp",
+      "target": "卡面图3/c371.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 67824,
+      "avifBytes": 49915,
+      "saved": 17909
+    },
+    {
+      "file": "卡面图3/c430_01.webp",
+      "target": "卡面图3/c430_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 67634,
+      "avifBytes": 50374,
+      "saved": 17260
+    },
+    {
+      "file": "卡面图3/c9025.webp",
+      "target": "卡面图3/c9025.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 66834,
+      "avifBytes": 49832,
+      "saved": 17002
+    },
+    {
+      "file": "卡面图3/c501.webp",
+      "target": "卡面图3/c501.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 64598,
+      "avifBytes": 47696,
+      "saved": 16902
+    },
+    {
+      "file": "卡面图3/c140_01.webp",
+      "target": "卡面图3/c140_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 54046,
+      "avifBytes": 37297,
+      "saved": 16749
+    },
+    {
+      "file": "卡面图3/c170_02.webp",
+      "target": "卡面图3/c170_02.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 60324,
+      "avifBytes": 43585,
+      "saved": 16739
+    },
+    {
+      "file": "卡面图3/c140_02.webp",
+      "target": "卡面图3/c140_02.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 55144,
+      "avifBytes": 38451,
+      "saved": 16693
+    },
+    {
+      "file": "卡面图3/c233_80.webp",
+      "target": "卡面图3/c233_80.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 76032,
+      "avifBytes": 59370,
+      "saved": 16662
+    },
+    {
+      "file": "卡面图3/c262.webp",
+      "target": "卡面图3/c262.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 65838,
+      "avifBytes": 49221,
+      "saved": 16617
+    },
+    {
+      "file": "卡面图3/c8005.webp",
+      "target": "卡面图3/c8005.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 50206,
+      "avifBytes": 33611,
+      "saved": 16595
+    },
+    {
+      "file": "卡面图3/c583.webp",
+      "target": "卡面图3/c583.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 67218,
+      "avifBytes": 50635,
+      "saved": 16583
+    },
+    {
+      "file": "卡面图3/c560.webp",
+      "target": "卡面图3/c560.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 56374,
+      "avifBytes": 39869,
+      "saved": 16505
+    },
+    {
+      "file": "卡面图3/c220.webp",
+      "target": "卡面图3/c220.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 47186,
+      "avifBytes": 30731,
+      "saved": 16455
+    },
+    {
+      "file": "卡面图3/c370.webp",
+      "target": "卡面图3/c370.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 61664,
+      "avifBytes": 45218,
+      "saved": 16446
+    },
+    {
+      "file": "卡面图3/c9035.webp",
+      "target": "卡面图3/c9035.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 42326,
+      "avifBytes": 25895,
+      "saved": 16431
+    },
+    {
+      "file": "卡面图3/c014.webp",
+      "target": "卡面图3/c014.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 59180,
+      "avifBytes": 42754,
+      "saved": 16426
+    },
+    {
+      "file": "卡面图3/c080_02.webp",
+      "target": "卡面图3/c080_02.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 56458,
+      "avifBytes": 40135,
+      "saved": 16323
+    },
+    {
+      "file": "卡面图3/c501_01.webp",
+      "target": "卡面图3/c501_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 65056,
+      "avifBytes": 48733,
+      "saved": 16323
+    },
+    {
+      "file": "卡面图3/c260.webp",
+      "target": "卡面图3/c260.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 61448,
+      "avifBytes": 45194,
+      "saved": 16254
+    },
+    {
+      "file": "卡面图3/c140_03.webp",
+      "target": "卡面图3/c140_03.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 60344,
+      "avifBytes": 44091,
+      "saved": 16253
+    },
+    {
+      "file": "卡面图3/c200_01.webp",
+      "target": "卡面图3/c200_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 55616,
+      "avifBytes": 39581,
+      "saved": 16035
+    },
+    {
+      "file": "卡面图3/c982.webp",
+      "target": "卡面图3/c982.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 59770,
+      "avifBytes": 43843,
+      "saved": 15927
+    },
+    {
+      "file": "卡面图3/c181_01.webp",
+      "target": "卡面图3/c181_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 56998,
+      "avifBytes": 41087,
+      "saved": 15911
+    },
+    {
+      "file": "卡面图3/c023.webp",
+      "target": "卡面图3/c023.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 58812,
+      "avifBytes": 42938,
+      "saved": 15874
+    },
+    {
+      "file": "卡面图3/c260_02.webp",
+      "target": "卡面图3/c260_02.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 65338,
+      "avifBytes": 49522,
+      "saved": 15816
+    },
+    {
+      "file": "卡面图3/c102_01.webp",
+      "target": "卡面图3/c102_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 60904,
+      "avifBytes": 45100,
+      "saved": 15804
+    },
+    {
+      "file": "卡面图3/c350_02.webp",
+      "target": "卡面图3/c350_02.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 51456,
+      "avifBytes": 35654,
+      "saved": 15802
+    },
+    {
+      "file": "卡面图3/c283.webp",
+      "target": "卡面图3/c283.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 56766,
+      "avifBytes": 40991,
+      "saved": 15775
+    },
+    {
+      "file": "卡面图3/c321_01.webp",
+      "target": "卡面图3/c321_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 49534,
+      "avifBytes": 33773,
+      "saved": 15761
+    },
+    {
+      "file": "卡面图3/c270.webp",
+      "target": "卡面图3/c270.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 57928,
+      "avifBytes": 42180,
+      "saved": 15748
+    },
+    {
+      "file": "卡面图3/c070_01.webp",
+      "target": "卡面图3/c070_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 54264,
+      "avifBytes": 38668,
+      "saved": 15596
+    },
+    {
+      "file": "卡面图3/c232.webp",
+      "target": "卡面图3/c232.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 63126,
+      "avifBytes": 47581,
+      "saved": 15545
+    },
+    {
+      "file": "卡面图3/c391.webp",
+      "target": "卡面图3/c391.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 66378,
+      "avifBytes": 50875,
+      "saved": 15503
+    },
+    {
+      "file": "卡面图3/c9008.webp",
+      "target": "卡面图3/c9008.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 49930,
+      "avifBytes": 34450,
+      "saved": 15480
+    },
+    {
+      "file": "卡面图3/c241.webp",
+      "target": "卡面图3/c241.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 64926,
+      "avifBytes": 49567,
+      "saved": 15359
+    },
+    {
+      "file": "卡面图3/c470.webp",
+      "target": "卡面图3/c470.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 63828,
+      "avifBytes": 48675,
+      "saved": 15153
+    },
+    {
+      "file": "卡面图3/c9018.webp",
+      "target": "卡面图3/c9018.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 68938,
+      "avifBytes": 53793,
+      "saved": 15145
+    },
+    {
+      "file": "卡面图3/c233.webp",
+      "target": "卡面图3/c233.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 63610,
+      "avifBytes": 48514,
+      "saved": 15096
+    },
+    {
+      "file": "卡面图3/c162.webp",
+      "target": "卡面图3/c162.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 47146,
+      "avifBytes": 32053,
+      "saved": 15093
+    },
+    {
+      "file": "卡面图3/c270_02.webp",
+      "target": "卡面图3/c270_02.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 58852,
+      "avifBytes": 43805,
+      "saved": 15047
+    },
+    {
+      "file": "卡面图3/c314.webp",
+      "target": "卡面图3/c314.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 55238,
+      "avifBytes": 40204,
+      "saved": 15034
+    },
+    {
+      "file": "卡面图3/c431_01.webp",
+      "target": "卡面图3/c431_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 54220,
+      "avifBytes": 39199,
+      "saved": 15021
+    },
+    {
+      "file": "卡面图3/c400.webp",
+      "target": "卡面图3/c400.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 60240,
+      "avifBytes": 45304,
+      "saved": 14936
+    },
+    {
+      "file": "卡面图3/c9036.webp",
+      "target": "卡面图3/c9036.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 35556,
+      "avifBytes": 20873,
+      "saved": 14683
+    },
+    {
+      "file": "卡面图3/c072_04.webp",
+      "target": "卡面图3/c072_04.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 49536,
+      "avifBytes": 34928,
+      "saved": 14608
+    },
+    {
+      "file": "卡面图3/c073.webp",
+      "target": "卡面图3/c073.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 45230,
+      "avifBytes": 30649,
+      "saved": 14581
+    },
+    {
+      "file": "卡面图3/c191.webp",
+      "target": "卡面图3/c191.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 52004,
+      "avifBytes": 37427,
+      "saved": 14577
+    },
+    {
+      "file": "卡面图3/c550_01.webp",
+      "target": "卡面图3/c550_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 45824,
+      "avifBytes": 31368,
+      "saved": 14456
+    },
+    {
+      "file": "卡面图3/c561.webp",
+      "target": "卡面图3/c561.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 51218,
+      "avifBytes": 36810,
+      "saved": 14408
+    },
+    {
+      "file": "卡面图3/c471_01.webp",
+      "target": "卡面图3/c471_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 78552,
+      "avifBytes": 64233,
+      "saved": 14319
+    },
+    {
+      "file": "卡面图3/c991.webp",
+      "target": "卡面图3/c991.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 51082,
+      "avifBytes": 36785,
+      "saved": 14297
+    },
+    {
+      "file": "卡面图3/c563.webp",
+      "target": "卡面图3/c563.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 63000,
+      "avifBytes": 48734,
+      "saved": 14266
+    },
+    {
+      "file": "卡面图3/c150_01.webp",
+      "target": "卡面图3/c150_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 52454,
+      "avifBytes": 38195,
+      "saved": 14259
+    },
+    {
+      "file": "卡面图3/c162_01.webp",
+      "target": "卡面图3/c162_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 58830,
+      "avifBytes": 44585,
+      "saved": 14245
+    },
+    {
+      "file": "卡面图3/c203.webp",
+      "target": "卡面图3/c203.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 58522,
+      "avifBytes": 44289,
+      "saved": 14233
+    },
+    {
+      "file": "卡面图3/c181_02.webp",
+      "target": "卡面图3/c181_02.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 46718,
+      "avifBytes": 32648,
+      "saved": 14070
+    },
+    {
+      "file": "卡面图3/c402.webp",
+      "target": "卡面图3/c402.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 58196,
+      "avifBytes": 44210,
+      "saved": 13986
+    },
+    {
+      "file": "卡面图3/c405.webp",
+      "target": "卡面图3/c405.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 51710,
+      "avifBytes": 37729,
+      "saved": 13981
+    },
+    {
+      "file": "卡面图3/c170_03.webp",
+      "target": "卡面图3/c170_03.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 59340,
+      "avifBytes": 45409,
+      "saved": 13931
+    },
+    {
+      "file": "卡面图3/c381.webp",
+      "target": "卡面图3/c381.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 63418,
+      "avifBytes": 49493,
+      "saved": 13925
+    },
+    {
+      "file": "卡面图3/c281_02.webp",
+      "target": "卡面图3/c281_02.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 60952,
+      "avifBytes": 47035,
+      "saved": 13917
+    },
+    {
+      "file": "卡面图3/c150_02.webp",
+      "target": "卡面图3/c150_02.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 49102,
+      "avifBytes": 35239,
+      "saved": 13863
+    },
+    {
+      "file": "卡面图3/c170_04.webp",
+      "target": "卡面图3/c170_04.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 52866,
+      "avifBytes": 39005,
+      "saved": 13861
+    },
+    {
+      "file": "卡面图3/c307.webp",
+      "target": "卡面图3/c307.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 42478,
+      "avifBytes": 28649,
+      "saved": 13829
+    },
+    {
+      "file": "卡面图3/c280_01.webp",
+      "target": "卡面图3/c280_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 39432,
+      "avifBytes": 25612,
+      "saved": 13820
+    },
+    {
+      "file": "卡面图3/c195.webp",
+      "target": "卡面图3/c195.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 52478,
+      "avifBytes": 38696,
+      "saved": 13782
+    },
+    {
+      "file": "卡面图3/c183.webp",
+      "target": "卡面图3/c183.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 48794,
+      "avifBytes": 35016,
+      "saved": 13778
+    },
+    {
+      "file": "卡面图3/c472.webp",
+      "target": "卡面图3/c472.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 73564,
+      "avifBytes": 59824,
+      "saved": 13740
+    },
+    {
+      "file": "卡面图3/c9042.webp",
+      "target": "卡面图3/c9042.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 50430,
+      "avifBytes": 36692,
+      "saved": 13738
+    },
+    {
+      "file": "卡面图3/c9037.webp",
+      "target": "卡面图3/c9037.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 41432,
+      "avifBytes": 27700,
+      "saved": 13732
+    },
+    {
+      "file": "卡面图3/c515-2.webp",
+      "target": "卡面图3/c515-2.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 35060,
+      "avifBytes": 21373,
+      "saved": 13687
+    },
+    {
+      "file": "卡面图3/c272.webp",
+      "target": "卡面图3/c272.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 37948,
+      "avifBytes": 24314,
+      "saved": 13634
+    },
+    {
+      "file": "卡面图3/c291.webp",
+      "target": "卡面图3/c291.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 58454,
+      "avifBytes": 44885,
+      "saved": 13569
+    },
+    {
+      "file": "卡面图3/c551_01.webp",
+      "target": "卡面图3/c551_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 59004,
+      "avifBytes": 45510,
+      "saved": 13494
+    },
+    {
+      "file": "卡面图3/c851_02.webp",
+      "target": "卡面图3/c851_02.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 46446,
+      "avifBytes": 32987,
+      "saved": 13459
+    },
+    {
+      "file": "卡面图3/c392.webp",
+      "target": "卡面图3/c392.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 56136,
+      "avifBytes": 42678,
+      "saved": 13458
+    },
+    {
+      "file": "卡面图3/c971.webp",
+      "target": "卡面图3/c971.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 52874,
+      "avifBytes": 39441,
+      "saved": 13433
+    },
+    {
+      "file": "卡面图3/c191_01.webp",
+      "target": "卡面图3/c191_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 51530,
+      "avifBytes": 38148,
+      "saved": 13382
+    },
+    {
+      "file": "卡面图3/c233_02.webp",
+      "target": "卡面图3/c233_02.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 56728,
+      "avifBytes": 43365,
+      "saved": 13363
+    },
+    {
+      "file": "卡面图3/c490.webp",
+      "target": "卡面图3/c490.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 47192,
+      "avifBytes": 33880,
+      "saved": 13312
+    },
+    {
+      "file": "卡面图3/c430.webp",
+      "target": "卡面图3/c430.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 55202,
+      "avifBytes": 41947,
+      "saved": 13255
+    },
+    {
+      "file": "卡面图3/c231_01.webp",
+      "target": "卡面图3/c231_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 42496,
+      "avifBytes": 29303,
+      "saved": 13193
+    },
+    {
+      "file": "卡面图3/c061.webp",
+      "target": "卡面图3/c061.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 51552,
+      "avifBytes": 38386,
+      "saved": 13166
+    },
+    {
+      "file": "卡面图3/c330.webp",
+      "target": "卡面图3/c330.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 70088,
+      "avifBytes": 56968,
+      "saved": 13120
+    },
+    {
+      "file": "卡面图3/c502.webp",
+      "target": "卡面图3/c502.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 56980,
+      "avifBytes": 43874,
+      "saved": 13106
+    },
+    {
+      "file": "卡面图3/c305.webp",
+      "target": "卡面图3/c305.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 38934,
+      "avifBytes": 25889,
+      "saved": 13045
+    },
+    {
+      "file": "卡面图3/c230_01.webp",
+      "target": "卡面图3/c230_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 47830,
+      "avifBytes": 34829,
+      "saved": 13001
+    },
+    {
+      "file": "卡面图3/c016_03.webp",
+      "target": "卡面图3/c016_03.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 49690,
+      "avifBytes": 36719,
+      "saved": 12971
+    },
+    {
+      "file": "卡面图3/c851_01.webp",
+      "target": "卡面图3/c851_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 46768,
+      "avifBytes": 33845,
+      "saved": 12923
+    },
+    {
+      "file": "卡面图3/c400_01.webp",
+      "target": "卡面图3/c400_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 45368,
+      "avifBytes": 32451,
+      "saved": 12917
+    },
+    {
+      "file": "卡面图3/c103_01.webp",
+      "target": "卡面图3/c103_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 42494,
+      "avifBytes": 29661,
+      "saved": 12833
+    },
+    {
+      "file": "卡面图3/c355.webp",
+      "target": "卡面图3/c355.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 59522,
+      "avifBytes": 46713,
+      "saved": 12809
+    },
+    {
+      "file": "卡面图3/c521_01.webp",
+      "target": "卡面图3/c521_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 61476,
+      "avifBytes": 48698,
+      "saved": 12778
+    },
+    {
+      "file": "卡面图3/c210_01.webp",
+      "target": "卡面图3/c210_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 42662,
+      "avifBytes": 30053,
+      "saved": 12609
+    },
+    {
+      "file": "卡面图3/c170_01.webp",
+      "target": "卡面图3/c170_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 45404,
+      "avifBytes": 32832,
+      "saved": 12572
+    },
+    {
+      "file": "卡面图3/c082_80.webp",
+      "target": "卡面图3/c082_80.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 65926,
+      "avifBytes": 53406,
+      "saved": 12520
+    },
+    {
+      "file": "卡面图3/c511.webp",
+      "target": "卡面图3/c511.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 51084,
+      "avifBytes": 38575,
+      "saved": 12509
+    },
+    {
+      "file": "卡面图3/c404.webp",
+      "target": "卡面图3/c404.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 50436,
+      "avifBytes": 37931,
+      "saved": 12505
+    },
+    {
+      "file": "卡面图3/c570.webp",
+      "target": "卡面图3/c570.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 44680,
+      "avifBytes": 32175,
+      "saved": 12505
+    },
+    {
+      "file": "卡面图3/c142_01.webp",
+      "target": "卡面图3/c142_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 56184,
+      "avifBytes": 43689,
+      "saved": 12495
+    },
+    {
+      "file": "卡面图3/c851.webp",
+      "target": "卡面图3/c851.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 47400,
+      "avifBytes": 35001,
+      "saved": 12399
+    },
+    {
+      "file": "卡面图3/c041.webp",
+      "target": "卡面图3/c041.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 47724,
+      "avifBytes": 35329,
+      "saved": 12395
+    },
+    {
+      "file": "卡面图3/c082.webp",
+      "target": "卡面图3/c082.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 58776,
+      "avifBytes": 46383,
+      "saved": 12393
+    },
+    {
+      "file": "卡面图3/c381_01.webp",
+      "target": "卡面图3/c381_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 64340,
+      "avifBytes": 51950,
+      "saved": 12390
+    },
+    {
+      "file": "卡面图3/c070.webp",
+      "target": "卡面图3/c070.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 49290,
+      "avifBytes": 36966,
+      "saved": 12324
+    },
+    {
+      "file": "卡面图3/c113_01.webp",
+      "target": "卡面图3/c113_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 40618,
+      "avifBytes": 28324,
+      "saved": 12294
+    },
+    {
+      "file": "卡面图3/c308.webp",
+      "target": "卡面图3/c308.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 44622,
+      "avifBytes": 32332,
+      "saved": 12290
+    },
+    {
+      "file": "卡面图3/c010.webp",
+      "target": "卡面图3/c010.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 43718,
+      "avifBytes": 31429,
+      "saved": 12289
+    },
+    {
+      "file": "卡面图3/c9020.webp",
+      "target": "卡面图3/c9020.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 50176,
+      "avifBytes": 38006,
+      "saved": 12170
+    },
+    {
+      "file": "卡面图3/c082_01.webp",
+      "target": "卡面图3/c082_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 67634,
+      "avifBytes": 55517,
+      "saved": 12117
+    },
+    {
+      "file": "卡面图3/c112_01.webp",
+      "target": "卡面图3/c112_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 39342,
+      "avifBytes": 27226,
+      "saved": 12116
+    },
+    {
+      "file": "卡面图3/c441.webp",
+      "target": "卡面图3/c441.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 49306,
+      "avifBytes": 37195,
+      "saved": 12111
+    },
+    {
+      "file": "卡面图3/c352_02.webp",
+      "target": "卡面图3/c352_02.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 49086,
+      "avifBytes": 37006,
+      "saved": 12080
+    },
+    {
+      "file": "卡面图3/c170.webp",
+      "target": "卡面图3/c170.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 49680,
+      "avifBytes": 37609,
+      "saved": 12071
+    },
+    {
+      "file": "卡面图3/c091_01.webp",
+      "target": "卡面图3/c091_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 44606,
+      "avifBytes": 32570,
+      "saved": 12036
+    },
+    {
+      "file": "卡面图3/c041_01.webp",
+      "target": "卡面图3/c041_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 43862,
+      "avifBytes": 31840,
+      "saved": 12022
+    },
+    {
+      "file": "卡面图3/c431.webp",
+      "target": "卡面图3/c431.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 54920,
+      "avifBytes": 43028,
+      "saved": 11892
+    },
+    {
+      "file": "卡面图3/c352_01.webp",
+      "target": "卡面图3/c352_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 50424,
+      "avifBytes": 38589,
+      "saved": 11835
+    },
+    {
+      "file": "卡面图3/c093.webp",
+      "target": "卡面图3/c093.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 47056,
+      "avifBytes": 35224,
+      "saved": 11832
+    },
+    {
+      "file": "卡面图3/c571.webp",
+      "target": "卡面图3/c571.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 47632,
+      "avifBytes": 35847,
+      "saved": 11785
+    },
+    {
+      "file": "卡面图3/c200.webp",
+      "target": "卡面图3/c200.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 51020,
+      "avifBytes": 39296,
+      "saved": 11724
+    },
+    {
+      "file": "卡面图3/c316_01.webp",
+      "target": "卡面图3/c316_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 43910,
+      "avifBytes": 32194,
+      "saved": 11716
+    },
+    {
+      "file": "卡面图3/c191_02.webp",
+      "target": "卡面图3/c191_02.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 60196,
+      "avifBytes": 48511,
+      "saved": 11685
+    },
+    {
+      "file": "卡面图3/c9029.webp",
+      "target": "卡面图3/c9029.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 43302,
+      "avifBytes": 31621,
+      "saved": 11681
+    },
+    {
+      "file": "卡面图3/c023_01.webp",
+      "target": "卡面图3/c023_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 48820,
+      "avifBytes": 37170,
+      "saved": 11650
+    },
+    {
+      "file": "卡面图3/c601_01.webp",
+      "target": "卡面图3/c601_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 35178,
+      "avifBytes": 23561,
+      "saved": 11617
+    },
+    {
+      "file": "卡面图3/c131.webp",
+      "target": "卡面图3/c131.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 36636,
+      "avifBytes": 25050,
+      "saved": 11586
+    },
+    {
+      "file": "卡面图3/c850.webp",
+      "target": "卡面图3/c850.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 39604,
+      "avifBytes": 28036,
+      "saved": 11568
+    },
+    {
+      "file": "卡面图3/c580.webp",
+      "target": "卡面图3/c580.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 52280,
+      "avifBytes": 40750,
+      "saved": 11530
+    },
+    {
+      "file": "卡面图3/c521.webp",
+      "target": "卡面图3/c521.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 59824,
+      "avifBytes": 48324,
+      "saved": 11500
+    },
+    {
+      "file": "卡面图3/c030_03.webp",
+      "target": "卡面图3/c030_03.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 47050,
+      "avifBytes": 35641,
+      "saved": 11409
+    },
+    {
+      "file": "卡面图3/c514.webp",
+      "target": "卡面图3/c514.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 45764,
+      "avifBytes": 34408,
+      "saved": 11356
+    },
+    {
+      "file": "卡面图3/c270_01.webp",
+      "target": "卡面图3/c270_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 35216,
+      "avifBytes": 23861,
+      "saved": 11355
+    },
+    {
+      "file": "卡面图3/c350.webp",
+      "target": "卡面图3/c350.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 48912,
+      "avifBytes": 37568,
+      "saved": 11344
+    },
+    {
+      "file": "卡面图3/c980.webp",
+      "target": "卡面图3/c980.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 41524,
+      "avifBytes": 30184,
+      "saved": 11340
+    },
+    {
+      "file": "卡面图3/c104.webp",
+      "target": "卡面图3/c104.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 44612,
+      "avifBytes": 33289,
+      "saved": 11323
+    },
+    {
+      "file": "卡面图3/c113.webp",
+      "target": "卡面图3/c113.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 50256,
+      "avifBytes": 38970,
+      "saved": 11286
+    },
+    {
+      "file": "卡面图3/c141.webp",
+      "target": "卡面图3/c141.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 39196,
+      "avifBytes": 27924,
+      "saved": 11272
+    },
+    {
+      "file": "卡面图3/c582.webp",
+      "target": "卡面图3/c582.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 55298,
+      "avifBytes": 44028,
+      "saved": 11270
+    },
+    {
+      "file": "卡面图3/c316.webp",
+      "target": "卡面图3/c316.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 41796,
+      "avifBytes": 30613,
+      "saved": 11183
+    },
+    {
+      "file": "卡面图3/c271.webp",
+      "target": "卡面图3/c271.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 45494,
+      "avifBytes": 34345,
+      "saved": 11149
+    },
+    {
+      "file": "卡面图3/c074.webp",
+      "target": "卡面图3/c074.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 48916,
+      "avifBytes": 37771,
+      "saved": 11145
+    },
+    {
+      "file": "卡面图3/c130.webp",
+      "target": "卡面图3/c130.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 39216,
+      "avifBytes": 28132,
+      "saved": 11084
+    },
+    {
+      "file": "卡面图3/c110.webp",
+      "target": "卡面图3/c110.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 42812,
+      "avifBytes": 31776,
+      "saved": 11036
+    },
+    {
+      "file": "卡面图3/c190.webp",
+      "target": "卡面图3/c190.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 43228,
+      "avifBytes": 32199,
+      "saved": 11029
+    },
+    {
+      "file": "卡面图3/c904.webp",
+      "target": "卡面图3/c904.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 45368,
+      "avifBytes": 34355,
+      "saved": 11013
+    },
+    {
+      "file": "卡面图3/c302.webp",
+      "target": "卡面图3/c302.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 34932,
+      "avifBytes": 23926,
+      "saved": 11006
+    },
+    {
+      "file": "卡面图3/c010_02.webp",
+      "target": "卡面图3/c010_02.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 46802,
+      "avifBytes": 35798,
+      "saved": 11004
+    },
+    {
+      "file": "卡面图3/c080.webp",
+      "target": "卡面图3/c080.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 40634,
+      "avifBytes": 29696,
+      "saved": 10938
+    },
+    {
+      "file": "卡面图3/c432.webp",
+      "target": "卡面图3/c432.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 41378,
+      "avifBytes": 30440,
+      "saved": 10938
+    },
+    {
+      "file": "卡面图3/c985.webp",
+      "target": "卡面图3/c985.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 36908,
+      "avifBytes": 25976,
+      "saved": 10932
+    },
+    {
+      "file": "卡面图3/c111.webp",
+      "target": "卡面图3/c111.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 51996,
+      "avifBytes": 41069,
+      "saved": 10927
+    },
+    {
+      "file": "卡面图3/c111_01.webp",
+      "target": "卡面图3/c111_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 51850,
+      "avifBytes": 40923,
+      "saved": 10927
+    },
+    {
+      "file": "卡面图3/c961_01.webp",
+      "target": "卡面图3/c961_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 22826,
+      "avifBytes": 11899,
+      "saved": 10927
+    },
+    {
+      "file": "卡面图3/c220_01.webp",
+      "target": "卡面图3/c220_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 43304,
+      "avifBytes": 32388,
+      "saved": 10916
+    },
+    {
+      "file": "卡面图3/c981.webp",
+      "target": "卡面图3/c981.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 44944,
+      "avifBytes": 34029,
+      "saved": 10915
+    },
+    {
+      "file": "卡面图3/c513_03.webp",
+      "target": "卡面图3/c513_03.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 52224,
+      "avifBytes": 41330,
+      "saved": 10894
+    },
+    {
+      "file": "卡面图3/c018_01.webp",
+      "target": "卡面图3/c018_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 46568,
+      "avifBytes": 35727,
+      "saved": 10841
+    },
+    {
+      "file": "卡面图3/c032.webp",
+      "target": "卡面图3/c032.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 49424,
+      "avifBytes": 38623,
+      "saved": 10801
+    },
+    {
+      "file": "卡面图3/c105.webp",
+      "target": "卡面图3/c105.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 50692,
+      "avifBytes": 39897,
+      "saved": 10795
+    },
+    {
+      "file": "卡面图3/c522.webp",
+      "target": "卡面图3/c522.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 44026,
+      "avifBytes": 33242,
+      "saved": 10784
+    },
+    {
+      "file": "卡面图3/c313.webp",
+      "target": "卡面图3/c313.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 45114,
+      "avifBytes": 34331,
+      "saved": 10783
+    },
+    {
+      "file": "卡面图3/c440.webp",
+      "target": "卡面图3/c440.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 39592,
+      "avifBytes": 28843,
+      "saved": 10749
+    },
+    {
+      "file": "卡面图3/c100.webp",
+      "target": "卡面图3/c100.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 53880,
+      "avifBytes": 43169,
+      "saved": 10711
+    },
+    {
+      "file": "卡面图3/c470_01.webp",
+      "target": "卡面图3/c470_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 46412,
+      "avifBytes": 35753,
+      "saved": 10659
+    },
+    {
+      "file": "卡面图3/c033.webp",
+      "target": "卡面图3/c033.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 50184,
+      "avifBytes": 39558,
+      "saved": 10626
+    },
+    {
+      "file": "卡面图3/c040.webp",
+      "target": "卡面图3/c040.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 40208,
+      "avifBytes": 29615,
+      "saved": 10593
+    },
+    {
+      "file": "卡面图3/c236.webp",
+      "target": "卡面图3/c236.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 52364,
+      "avifBytes": 41778,
+      "saved": 10586
+    },
+    {
+      "file": "卡面图3/c361.webp",
+      "target": "卡面图3/c361.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 58512,
+      "avifBytes": 47939,
+      "saved": 10573
+    },
+    {
+      "file": "卡面图3/c094.webp",
+      "target": "卡面图3/c094.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 40332,
+      "avifBytes": 29775,
+      "saved": 10557
+    },
+    {
+      "file": "卡面图3/c511_02.webp",
+      "target": "卡面图3/c511_02.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 41566,
+      "avifBytes": 31028,
+      "saved": 10538
+    },
+    {
+      "file": "卡面图3/c550.webp",
+      "target": "卡面图3/c550.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 44496,
+      "avifBytes": 33970,
+      "saved": 10526
+    },
+    {
+      "file": "卡面图3/c034.webp",
+      "target": "卡面图3/c034.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 41372,
+      "avifBytes": 30851,
+      "saved": 10521
+    },
+    {
+      "file": "卡面图3/c193.webp",
+      "target": "卡面图3/c193.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 41090,
+      "avifBytes": 30595,
+      "saved": 10495
+    },
+    {
+      "file": "卡面图3/c412.webp",
+      "target": "卡面图3/c412.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 46702,
+      "avifBytes": 36232,
+      "saved": 10470
+    },
+    {
+      "file": "卡面图3/c180.webp",
+      "target": "卡面图3/c180.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 45134,
+      "avifBytes": 34674,
+      "saved": 10460
+    },
+    {
+      "file": "卡面图3/c212_01.webp",
+      "target": "卡面图3/c212_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 39284,
+      "avifBytes": 28861,
+      "saved": 10423
+    },
+    {
+      "file": "卡面图3/c043.webp",
+      "target": "卡面图3/c043.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 33864,
+      "avifBytes": 23465,
+      "saved": 10399
+    },
+    {
+      "file": "卡面图3/c091.webp",
+      "target": "卡面图3/c091.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 27510,
+      "avifBytes": 17124,
+      "saved": 10386
+    },
+    {
+      "file": "卡面图3/c022_01.webp",
+      "target": "卡面图3/c022_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 39420,
+      "avifBytes": 29133,
+      "saved": 10287
+    },
+    {
+      "file": "卡面图3/c914.webp",
+      "target": "卡面图3/c914.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 29822,
+      "avifBytes": 19536,
+      "saved": 10286
+    },
+    {
+      "file": "卡面图3/c977.webp",
+      "target": "卡面图3/c977.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 35056,
+      "avifBytes": 24774,
+      "saved": 10282
+    },
+    {
+      "file": "卡面图3/c060.webp",
+      "target": "卡面图3/c060.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 39274,
+      "avifBytes": 29009,
+      "saved": 10265
+    },
+    {
+      "file": "卡面图3/c481.webp",
+      "target": "卡面图3/c481.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 44600,
+      "avifBytes": 34394,
+      "saved": 10206
+    },
+    {
+      "file": "卡面图3/c850_03.webp",
+      "target": "卡面图3/c850_03.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 38556,
+      "avifBytes": 28351,
+      "saved": 10205
+    },
+    {
+      "file": "卡面图3/c043_02.webp",
+      "target": "卡面图3/c043_02.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 35568,
+      "avifBytes": 25433,
+      "saved": 10135
+    },
+    {
+      "file": "卡面图3/c300.webp",
+      "target": "卡面图3/c300.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 33710,
+      "avifBytes": 23577,
+      "saved": 10133
+    },
+    {
+      "file": "卡面图3/c331.webp",
+      "target": "卡面图3/c331.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 54660,
+      "avifBytes": 44527,
+      "saved": 10133
+    },
+    {
+      "file": "卡面图3/c103.webp",
+      "target": "卡面图3/c103.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 52368,
+      "avifBytes": 42254,
+      "saved": 10114
+    },
+    {
+      "file": "卡面图3/c582_01.webp",
+      "target": "卡面图3/c582_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 48842,
+      "avifBytes": 38743,
+      "saved": 10099
+    },
+    {
+      "file": "卡面图3/c9031.webp",
+      "target": "卡面图3/c9031.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 41016,
+      "avifBytes": 30917,
+      "saved": 10099
+    },
+    {
+      "file": "卡面图3/c131_01.webp",
+      "target": "卡面图3/c131_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 34052,
+      "avifBytes": 23972,
+      "saved": 10080
+    },
+    {
+      "file": "卡面图3/c282_01.webp",
+      "target": "卡面图3/c282_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 36430,
+      "avifBytes": 26382,
+      "saved": 10048
+    },
+    {
+      "file": "卡面图3/c212.webp",
+      "target": "卡面图3/c212.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 37654,
+      "avifBytes": 27611,
+      "saved": 10043
+    },
+    {
+      "file": "卡面图3/c9017.webp",
+      "target": "卡面图3/c9017.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 40602,
+      "avifBytes": 30578,
+      "saved": 10024
+    },
+    {
+      "file": "卡面图3/c017.webp",
+      "target": "卡面图3/c017.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 39724,
+      "avifBytes": 29718,
+      "saved": 10006
+    },
+    {
+      "file": "卡面图3/c192_02.webp",
+      "target": "卡面图3/c192_02.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 42662,
+      "avifBytes": 32656,
+      "saved": 10006
+    },
+    {
+      "file": "卡面图3/c390.webp",
+      "target": "卡面图3/c390.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 37544,
+      "avifBytes": 27551,
+      "saved": 9993
+    },
+    {
+      "file": "卡面图3/c993.webp",
+      "target": "卡面图3/c993.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 47988,
+      "avifBytes": 38021,
+      "saved": 9967
+    },
+    {
+      "file": "卡面图3/c9024.webp",
+      "target": "卡面图3/c9024.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 40446,
+      "avifBytes": 30482,
+      "saved": 9964
+    },
+    {
+      "file": "卡面图3/c201_01.webp",
+      "target": "卡面图3/c201_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 56646,
+      "avifBytes": 46729,
+      "saved": 9917
+    },
+    {
+      "file": "卡面图3/c532_01.webp",
+      "target": "卡面图3/c532_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 35174,
+      "avifBytes": 25305,
+      "saved": 9869
+    },
+    {
+      "file": "卡面图3/c192_01.webp",
+      "target": "卡面图3/c192_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 42336,
+      "avifBytes": 32478,
+      "saved": 9858
+    },
+    {
+      "file": "卡面图3/c242.webp",
+      "target": "卡面图3/c242.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 36656,
+      "avifBytes": 26805,
+      "saved": 9851
+    },
+    {
+      "file": "卡面图3/c491.webp",
+      "target": "卡面图3/c491.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 50810,
+      "avifBytes": 40962,
+      "saved": 9848
+    },
+    {
+      "file": "卡面图3/c411_01.webp",
+      "target": "卡面图3/c411_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 45514,
+      "avifBytes": 35694,
+      "saved": 9820
+    },
+    {
+      "file": "卡面图3/c020.webp",
+      "target": "卡面图3/c020.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 37386,
+      "avifBytes": 27583,
+      "saved": 9803
+    },
+    {
+      "file": "卡面图3/c261.webp",
+      "target": "卡面图3/c261.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 47618,
+      "avifBytes": 37848,
+      "saved": 9770
+    },
+    {
+      "file": "卡面图3/c202.webp",
+      "target": "卡面图3/c202.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 33790,
+      "avifBytes": 24076,
+      "saved": 9714
+    },
+    {
+      "file": "卡面图3/c520.webp",
+      "target": "卡面图3/c520.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 38138,
+      "avifBytes": 28437,
+      "saved": 9701
+    },
+    {
+      "file": "卡面图3/c224.webp",
+      "target": "卡面图3/c224.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 38906,
+      "avifBytes": 29216,
+      "saved": 9690
+    },
+    {
+      "file": "卡面图3/c310.webp",
+      "target": "卡面图3/c310.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 47394,
+      "avifBytes": 37709,
+      "saved": 9685
+    },
+    {
+      "file": "卡面图3/c850_02.webp",
+      "target": "卡面图3/c850_02.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 35376,
+      "avifBytes": 25717,
+      "saved": 9659
+    },
+    {
+      "file": "卡面图3/c225_01.webp",
+      "target": "卡面图3/c225_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 57742,
+      "avifBytes": 48117,
+      "saved": 9625
+    },
+    {
+      "file": "卡面图3/c242_01.webp",
+      "target": "卡面图3/c242_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 31290,
+      "avifBytes": 21723,
+      "saved": 9567
+    },
+    {
+      "file": "卡面图3/c915.webp",
+      "target": "卡面图3/c915.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 45642,
+      "avifBytes": 36136,
+      "saved": 9506
+    },
+    {
+      "file": "卡面图3/c095_01.webp",
+      "target": "卡面图3/c095_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 39920,
+      "avifBytes": 30421,
+      "saved": 9499
+    },
+    {
+      "file": "卡面图3/c090_02.webp",
+      "target": "卡面图3/c090_02.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 25288,
+      "avifBytes": 15792,
+      "saved": 9496
+    },
+    {
+      "file": "卡面图3/c225.webp",
+      "target": "卡面图3/c225.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 36144,
+      "avifBytes": 26651,
+      "saved": 9493
+    },
+    {
+      "file": "卡面图3/c160.webp",
+      "target": "卡面图3/c160.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 40330,
+      "avifBytes": 30873,
+      "saved": 9457
+    },
+    {
+      "file": "卡面图3/c997.webp",
+      "target": "卡面图3/c997.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 31478,
+      "avifBytes": 22038,
+      "saved": 9440
+    },
+    {
+      "file": "卡面图3/c403.webp",
+      "target": "卡面图3/c403.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 34818,
+      "avifBytes": 25380,
+      "saved": 9438
+    },
+    {
+      "file": "卡面图3/c072_02.webp",
+      "target": "卡面图3/c072_02.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 28392,
+      "avifBytes": 18964,
+      "saved": 9428
+    },
+    {
+      "file": "卡面图3/c321.webp",
+      "target": "卡面图3/c321.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 27432,
+      "avifBytes": 18045,
+      "saved": 9387
+    },
+    {
+      "file": "卡面图3/c092.webp",
+      "target": "卡面图3/c092.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 29164,
+      "avifBytes": 19823,
+      "saved": 9341
+    },
+    {
+      "file": "卡面图3/c018.webp",
+      "target": "卡面图3/c018.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 46526,
+      "avifBytes": 37194,
+      "saved": 9332
+    },
+    {
+      "file": "卡面图3/c132.webp",
+      "target": "卡面图3/c132.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 43424,
+      "avifBytes": 34093,
+      "saved": 9331
+    },
+    {
+      "file": "卡面图3/c9023.webp",
+      "target": "卡面图3/c9023.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 22892,
+      "avifBytes": 13567,
+      "saved": 9325
+    },
+    {
+      "file": "卡面图3/c090.webp",
+      "target": "卡面图3/c090.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 26438,
+      "avifBytes": 17114,
+      "saved": 9324
+    },
+    {
+      "file": "卡面图3/c222_01.webp",
+      "target": "卡面图3/c222_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 40088,
+      "avifBytes": 30769,
+      "saved": 9319
+    },
+    {
+      "file": "卡面图3/c120.webp",
+      "target": "卡面图3/c120.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 32486,
+      "avifBytes": 23169,
+      "saved": 9317
+    },
+    {
+      "file": "卡面图3/c015.webp",
+      "target": "卡面图3/c015.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 46742,
+      "avifBytes": 37439,
+      "saved": 9303
+    },
+    {
+      "file": "卡面图3/c161.webp",
+      "target": "卡面图3/c161.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 42180,
+      "avifBytes": 32929,
+      "saved": 9251
+    },
+    {
+      "file": "卡面图3/c141_01.webp",
+      "target": "卡面图3/c141_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 36250,
+      "avifBytes": 27008,
+      "saved": 9242
+    },
+    {
+      "file": "卡面图3/c180_01.webp",
+      "target": "卡面图3/c180_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 46086,
+      "avifBytes": 36906,
+      "saved": 9180
+    },
+    {
+      "file": "卡面图3/c071.webp",
+      "target": "卡面图3/c071.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 43128,
+      "avifBytes": 33965,
+      "saved": 9163
+    },
+    {
+      "file": "卡面图3/c531.webp",
+      "target": "卡面图3/c531.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 37086,
+      "avifBytes": 27956,
+      "saved": 9130
+    },
+    {
+      "file": "卡面图3/c451_03.webp",
+      "target": "卡面图3/c451_03.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 35554,
+      "avifBytes": 26439,
+      "saved": 9115
+    },
+    {
+      "file": "卡面图3/c301.webp",
+      "target": "卡面图3/c301.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 38950,
+      "avifBytes": 29856,
+      "saved": 9094
+    },
+    {
+      "file": "卡面图3/c471.webp",
+      "target": "卡面图3/c471.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 50638,
+      "avifBytes": 41549,
+      "saved": 9089
+    },
+    {
+      "file": "卡面图3/c943.webp",
+      "target": "卡面图3/c943.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 24342,
+      "avifBytes": 15315,
+      "saved": 9027
+    },
+    {
+      "file": "卡面图3/c016.webp",
+      "target": "卡面图3/c016.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 46072,
+      "avifBytes": 37051,
+      "saved": 9021
+    },
+    {
+      "file": "卡面图3/c011.webp",
+      "target": "卡面图3/c011.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 34522,
+      "avifBytes": 25506,
+      "saved": 9016
+    },
+    {
+      "file": "卡面图3/c922.webp",
+      "target": "卡面图3/c922.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 25074,
+      "avifBytes": 16058,
+      "saved": 9016
+    },
+    {
+      "file": "卡面图3/c315.webp",
+      "target": "卡面图3/c315.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 35632,
+      "avifBytes": 26618,
+      "saved": 9014
+    },
+    {
+      "file": "卡面图3/c989.webp",
+      "target": "卡面图3/c989.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 41266,
+      "avifBytes": 32262,
+      "saved": 9004
+    },
+    {
+      "file": "卡面图3/c016_01.webp",
+      "target": "卡面图3/c016_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 33340,
+      "avifBytes": 24371,
+      "saved": 8969
+    },
+    {
+      "file": "卡面图3/c9032.webp",
+      "target": "卡面图3/c9032.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 31778,
+      "avifBytes": 22809,
+      "saved": 8969
+    },
+    {
+      "file": "卡面图3/c192.webp",
+      "target": "卡面图3/c192.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 42472,
+      "avifBytes": 33513,
+      "saved": 8959
+    },
+    {
+      "file": "卡面图3/c080_01.webp",
+      "target": "卡面图3/c080_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 35430,
+      "avifBytes": 26473,
+      "saved": 8957
+    },
+    {
+      "file": "卡面图3/c212_02.webp",
+      "target": "卡面图3/c212_02.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 41274,
+      "avifBytes": 32360,
+      "saved": 8914
+    },
+    {
+      "file": "卡面图3/c908.webp",
+      "target": "卡面图3/c908.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 49160,
+      "avifBytes": 40262,
+      "saved": 8898
+    },
+    {
+      "file": "卡面图3/c063.webp",
+      "target": "卡面图3/c063.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 54810,
+      "avifBytes": 45924,
+      "saved": 8886
+    },
+    {
+      "file": "卡面图3/c9021_01.webp",
+      "target": "卡面图3/c9021_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 32556,
+      "avifBytes": 23696,
+      "saved": 8860
+    },
+    {
+      "file": "卡面图3/c601.webp",
+      "target": "卡面图3/c601.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 34898,
+      "avifBytes": 26053,
+      "saved": 8845
+    },
+    {
+      "file": "卡面图3/c9019.webp",
+      "target": "卡面图3/c9019.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 38818,
+      "avifBytes": 29980,
+      "saved": 8838
+    },
+    {
+      "file": "卡面图3/c280.webp",
+      "target": "卡面图3/c280.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 43584,
+      "avifBytes": 34751,
+      "saved": 8833
+    },
+    {
+      "file": "卡面图3/c9016.webp",
+      "target": "卡面图3/c9016.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 38418,
+      "avifBytes": 29624,
+      "saved": 8794
+    },
+    {
+      "file": "卡面图3/c101_02.webp",
+      "target": "卡面图3/c101_02.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 36240,
+      "avifBytes": 27452,
+      "saved": 8788
+    },
+    {
+      "file": "卡面图3/c062.webp",
+      "target": "卡面图3/c062.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 39984,
+      "avifBytes": 31201,
+      "saved": 8783
+    },
+    {
+      "file": "卡面图3/c032_01.webp",
+      "target": "卡面图3/c032_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 47128,
+      "avifBytes": 38346,
+      "saved": 8782
+    },
+    {
+      "file": "卡面图3/c072.webp",
+      "target": "卡面图3/c072.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 39318,
+      "avifBytes": 30569,
+      "saved": 8749
+    },
+    {
+      "file": "卡面图3/c303.webp",
+      "target": "卡面图3/c303.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 36118,
+      "avifBytes": 27424,
+      "saved": 8694
+    },
+    {
+      "file": "卡面图3/c240.webp",
+      "target": "卡面图3/c240.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 36050,
+      "avifBytes": 27377,
+      "saved": 8673
+    },
+    {
+      "file": "卡面图3/c022.webp",
+      "target": "卡面图3/c022.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 31296,
+      "avifBytes": 22631,
+      "saved": 8665
+    },
+    {
+      "file": "卡面图3/c322.webp",
+      "target": "卡面图3/c322.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 42904,
+      "avifBytes": 34279,
+      "saved": 8625
+    },
+    {
+      "file": "卡面图3/c570_99.webp",
+      "target": "卡面图3/c570_99.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 26738,
+      "avifBytes": 18113,
+      "saved": 8625
+    },
+    {
+      "file": "卡面图3/c082_02.webp",
+      "target": "卡面图3/c082_02.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 55914,
+      "avifBytes": 47307,
+      "saved": 8607
+    },
+    {
+      "file": "卡面图3/c390_02.webp",
+      "target": "卡面图3/c390_02.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 29074,
+      "avifBytes": 20473,
+      "saved": 8601
+    },
+    {
+      "file": "卡面图3/c511_03.webp",
+      "target": "卡面图3/c511_03.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 51326,
+      "avifBytes": 42735,
+      "saved": 8591
+    },
+    {
+      "file": "卡面图3/c142.webp",
+      "target": "卡面图3/c142.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 32814,
+      "avifBytes": 24230,
+      "saved": 8584
+    },
+    {
+      "file": "卡面图3/c101_01.webp",
+      "target": "卡面图3/c101_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 44286,
+      "avifBytes": 35709,
+      "saved": 8577
+    },
+    {
+      "file": "卡面图3/c210_02.webp",
+      "target": "卡面图3/c210_02.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 33590,
+      "avifBytes": 25015,
+      "saved": 8575
+    },
+    {
+      "file": "卡面图3/c530.webp",
+      "target": "卡面图3/c530.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 49278,
+      "avifBytes": 40706,
+      "saved": 8572
+    },
+    {
+      "file": "卡面图3/c992.webp",
+      "target": "卡面图3/c992.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 32826,
+      "avifBytes": 24254,
+      "saved": 8572
+    },
+    {
+      "file": "卡面图3/c075.webp",
+      "target": "卡面图3/c075.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 35300,
+      "avifBytes": 26737,
+      "saved": 8563
+    },
+    {
+      "file": "卡面图3/c260_80.webp",
+      "target": "卡面图3/c260_80.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 42294,
+      "avifBytes": 33760,
+      "saved": 8534
+    },
+    {
+      "file": "卡面图3/c391_01.webp",
+      "target": "卡面图3/c391_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 34160,
+      "avifBytes": 25635,
+      "saved": 8525
+    },
+    {
+      "file": "卡面图3/c070_02.webp",
+      "target": "卡面图3/c070_02.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 32624,
+      "avifBytes": 24132,
+      "saved": 8492
+    },
+    {
+      "file": "卡面图3/c9022.webp",
+      "target": "卡面图3/c9022.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 36814,
+      "avifBytes": 28323,
+      "saved": 8491
+    },
+    {
+      "file": "卡面图3/c143.webp",
+      "target": "卡面图3/c143.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 31244,
+      "avifBytes": 22797,
+      "saved": 8447
+    },
+    {
+      "file": "卡面图3/c979.webp",
+      "target": "卡面图3/c979.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 30152,
+      "avifBytes": 21712,
+      "saved": 8440
+    },
+    {
+      "file": "卡面图3/c942_01.webp",
+      "target": "卡面图3/c942_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 33308,
+      "avifBytes": 24869,
+      "saved": 8439
+    },
+    {
+      "file": "卡面图3/c850_01.webp",
+      "target": "卡面图3/c850_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 33994,
+      "avifBytes": 25576,
+      "saved": 8418
+    },
+    {
+      "file": "卡面图3/c905.webp",
+      "target": "卡面图3/c905.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 40544,
+      "avifBytes": 32143,
+      "saved": 8401
+    },
+    {
+      "file": "卡面图3/c181.webp",
+      "target": "卡面图3/c181.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 50236,
+      "avifBytes": 41839,
+      "saved": 8397
+    },
+    {
+      "file": "卡面图3/c401.webp",
+      "target": "卡面图3/c401.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 42998,
+      "avifBytes": 34604,
+      "saved": 8394
+    },
+    {
+      "file": "卡面图3/c470_02.webp",
+      "target": "卡面图3/c470_02.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 49380,
+      "avifBytes": 40998,
+      "saved": 8382
+    },
+    {
+      "file": "卡面图3/c202_01.webp",
+      "target": "卡面图3/c202_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 36574,
+      "avifBytes": 28211,
+      "saved": 8363
+    },
+    {
+      "file": "卡面图3/c194.webp",
+      "target": "卡面图3/c194.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 58826,
+      "avifBytes": 50479,
+      "saved": 8347
+    },
+    {
+      "file": "卡面图3/c601_02.webp",
+      "target": "卡面图3/c601_02.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 27772,
+      "avifBytes": 19478,
+      "saved": 8294
+    },
+    {
+      "file": "卡面图3/c354.webp",
+      "target": "卡面图3/c354.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 33384,
+      "avifBytes": 25098,
+      "saved": 8286
+    },
+    {
+      "file": "卡面图3/c105_01.webp",
+      "target": "卡面图3/c105_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 40876,
+      "avifBytes": 32599,
+      "saved": 8277
+    },
+    {
+      "file": "卡面图3/c304.webp",
+      "target": "卡面图3/c304.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 40622,
+      "avifBytes": 32364,
+      "saved": 8258
+    },
+    {
+      "file": "卡面图3/c210_03.webp",
+      "target": "卡面图3/c210_03.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 27850,
+      "avifBytes": 19599,
+      "saved": 8251
+    },
+    {
+      "file": "卡面图3/c581.webp",
+      "target": "卡面图3/c581.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 35226,
+      "avifBytes": 26988,
+      "saved": 8238
+    },
+    {
+      "file": "卡面图3/c306.webp",
+      "target": "卡面图3/c306.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 27482,
+      "avifBytes": 19248,
+      "saved": 8234
+    },
+    {
+      "file": "卡面图3/c121.webp",
+      "target": "卡面图3/c121.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 47478,
+      "avifBytes": 39245,
+      "saved": 8233
+    },
+    {
+      "file": "卡面图3/c172.webp",
+      "target": "卡面图3/c172.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 34484,
+      "avifBytes": 26253,
+      "saved": 8231
+    },
+    {
+      "file": "卡面图3/c430_02.webp",
+      "target": "卡面图3/c430_02.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 47286,
+      "avifBytes": 39058,
+      "saved": 8228
+    },
+    {
+      "file": "卡面图3/c9021.webp",
+      "target": "卡面图3/c9021.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 30070,
+      "avifBytes": 21851,
+      "saved": 8219
+    },
+    {
+      "file": "卡面图3/c514_01.webp",
+      "target": "卡面图3/c514_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 28108,
+      "avifBytes": 19895,
+      "saved": 8213
+    },
+    {
+      "file": "卡面图3/c072_01.webp",
+      "target": "卡面图3/c072_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 31484,
+      "avifBytes": 23289,
+      "saved": 8195
+    },
+    {
+      "file": "卡面图3/c928.webp",
+      "target": "卡面图3/c928.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 51376,
+      "avifBytes": 43188,
+      "saved": 8188
+    },
+    {
+      "file": "卡面图3/c095.webp",
+      "target": "卡面图3/c095.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 44180,
+      "avifBytes": 36006,
+      "saved": 8174
+    },
+    {
+      "file": "卡面图3/c390_01.webp",
+      "target": "卡面图3/c390_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 35320,
+      "avifBytes": 27156,
+      "saved": 8164
+    },
+    {
+      "file": "卡面图3/c973.webp",
+      "target": "卡面图3/c973.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 33592,
+      "avifBytes": 25461,
+      "saved": 8131
+    },
+    {
+      "file": "卡面图3/c901.webp",
+      "target": "卡面图3/c901.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 39806,
+      "avifBytes": 31689,
+      "saved": 8117
+    },
+    {
+      "file": "卡面图3/c929.webp",
+      "target": "卡面图3/c929.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 31554,
+      "avifBytes": 23454,
+      "saved": 8100
+    },
+    {
+      "file": "卡面图3/c011_01.webp",
+      "target": "卡面图3/c011_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 28500,
+      "avifBytes": 20435,
+      "saved": 8065
+    },
+    {
+      "file": "卡面图3/c271_02.webp",
+      "target": "卡面图3/c271_02.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 32302,
+      "avifBytes": 24244,
+      "saved": 8058
+    },
+    {
+      "file": "卡面图3/c610.webp",
+      "target": "卡面图3/c610.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 34574,
+      "avifBytes": 26535,
+      "saved": 8039
+    },
+    {
+      "file": "卡面图3/c260_01.webp",
+      "target": "卡面图3/c260_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 30694,
+      "avifBytes": 22694,
+      "saved": 8000
+    },
+    {
+      "file": "卡面图3/c290.webp",
+      "target": "卡面图3/c290.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 26750,
+      "avifBytes": 18754,
+      "saved": 7996
+    },
+    {
+      "file": "卡面图3/c354_01.webp",
+      "target": "卡面图3/c354_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 47780,
+      "avifBytes": 39826,
+      "saved": 7954
+    },
+    {
+      "file": "卡面图3/c551.webp",
+      "target": "卡面图3/c551.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 43212,
+      "avifBytes": 35286,
+      "saved": 7926
+    },
+    {
+      "file": "卡面图3/c532.webp",
+      "target": "卡面图3/c532.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 33780,
+      "avifBytes": 25884,
+      "saved": 7896
+    },
+    {
+      "file": "卡面图3/c351.webp",
+      "target": "卡面图3/c351.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 30854,
+      "avifBytes": 23021,
+      "saved": 7833
+    },
+    {
+      "file": "卡面图3/c130_01.webp",
+      "target": "卡面图3/c130_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 28352,
+      "avifBytes": 20521,
+      "saved": 7831
+    },
+    {
+      "file": "卡面图3/c600.webp",
+      "target": "卡面图3/c600.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 33028,
+      "avifBytes": 25215,
+      "saved": 7813
+    },
+    {
+      "file": "卡面图3/c853.webp",
+      "target": "卡面图3/c853.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 35816,
+      "avifBytes": 28008,
+      "saved": 7808
+    },
+    {
+      "file": "卡面图3/c852.webp",
+      "target": "卡面图3/c852.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 36348,
+      "avifBytes": 28597,
+      "saved": 7751
+    },
+    {
+      "file": "卡面图3/c160_01.webp",
+      "target": "卡面图3/c160_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 36412,
+      "avifBytes": 28717,
+      "saved": 7695
+    },
+    {
+      "file": "卡面图3/c281_01.webp",
+      "target": "卡面图3/c281_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 32008,
+      "avifBytes": 24405,
+      "saved": 7603
+    },
+    {
+      "file": "卡面图3/c9020_01.webp",
+      "target": "卡面图3/c9020_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 32078,
+      "avifBytes": 24478,
+      "saved": 7600
+    },
+    {
+      "file": "卡面图3/c520_01.webp",
+      "target": "卡面图3/c520_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 32408,
+      "avifBytes": 24836,
+      "saved": 7572
+    },
+    {
+      "file": "卡面图3/c030.webp",
+      "target": "卡面图3/c030.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 43706,
+      "avifBytes": 36145,
+      "saved": 7561
+    },
+    {
+      "file": "卡面图3/c226.webp",
+      "target": "卡面图3/c226.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 39978,
+      "avifBytes": 32426,
+      "saved": 7552
+    },
+    {
+      "file": "卡面图3/c902_01.webp",
+      "target": "卡面图3/c902_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 45844,
+      "avifBytes": 38318,
+      "saved": 7526
+    },
+    {
+      "file": "卡面图3/c572.webp",
+      "target": "卡面图3/c572.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 33540,
+      "avifBytes": 26015,
+      "saved": 7525
+    },
+    {
+      "file": "卡面图3/c500.webp",
+      "target": "卡面图3/c500.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 36326,
+      "avifBytes": 28830,
+      "saved": 7496
+    },
+    {
+      "file": "卡面图3/c012.webp",
+      "target": "卡面图3/c012.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 35658,
+      "avifBytes": 28175,
+      "saved": 7483
+    },
+    {
+      "file": "卡面图3/c290_01.webp",
+      "target": "卡面图3/c290_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 33634,
+      "avifBytes": 26152,
+      "saved": 7482
+    },
+    {
+      "file": "卡面图3/c201.webp",
+      "target": "卡面图3/c201.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 45894,
+      "avifBytes": 38421,
+      "saved": 7473
+    },
+    {
+      "file": "卡面图3/c382_01.webp",
+      "target": "卡面图3/c382_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 26854,
+      "avifBytes": 19401,
+      "saved": 7453
+    },
+    {
+      "file": "卡面图3/c351_01.webp",
+      "target": "卡面图3/c351_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 33318,
+      "avifBytes": 25974,
+      "saved": 7344
+    },
+    {
+      "file": "卡面图3/c996.webp",
+      "target": "卡面图3/c996.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 32564,
+      "avifBytes": 25226,
+      "saved": 7338
+    },
+    {
+      "file": "卡面图3/c112_03.webp",
+      "target": "卡面图3/c112_03.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 28410,
+      "avifBytes": 21120,
+      "saved": 7290
+    },
+    {
+      "file": "卡面图3/c030_01.webp",
+      "target": "卡面图3/c030_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 40904,
+      "avifBytes": 33692,
+      "saved": 7212
+    },
+    {
+      "file": "卡面图3/c353.webp",
+      "target": "卡面图3/c353.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 31944,
+      "avifBytes": 24795,
+      "saved": 7149
+    },
+    {
+      "file": "卡面图3/c9030.webp",
+      "target": "卡面图3/c9030.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 27404,
+      "avifBytes": 20367,
+      "saved": 7037
+    },
+    {
+      "file": "卡面图3/c017_02.webp",
+      "target": "卡面图3/c017_02.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 36060,
+      "avifBytes": 29027,
+      "saved": 7033
+    },
+    {
+      "file": "卡面图/burst_c019_01.webp",
+      "target": "卡面图/burst_c019_01.avif",
+      "width": 533,
+      "height": 777,
+      "hasAlpha": false,
+      "webpBytes": 60556,
+      "avifBytes": 53559,
+      "saved": 6997
+    },
+    {
+      "file": "卡面图3/c451.webp",
+      "target": "卡面图3/c451.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 33428,
+      "avifBytes": 26498,
+      "saved": 6930
+    },
+    {
+      "file": "卡面图3/c590.webp",
+      "target": "卡面图3/c590.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 31108,
+      "avifBytes": 24218,
+      "saved": 6890
+    },
+    {
+      "file": "卡面图3/c600_02.webp",
+      "target": "卡面图3/c600_02.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 26790,
+      "avifBytes": 19967,
+      "saved": 6823
+    },
+    {
+      "file": "卡面图3/c600_01.webp",
+      "target": "卡面图3/c600_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 27928,
+      "avifBytes": 21137,
+      "saved": 6791
+    },
+    {
+      "file": "卡面图3/c093_01.webp",
+      "target": "卡面图3/c093_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 27136,
+      "avifBytes": 20424,
+      "saved": 6712
+    },
+    {
+      "file": "卡面图3/c182.webp",
+      "target": "卡面图3/c182.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 39750,
+      "avifBytes": 33040,
+      "saved": 6710
+    },
+    {
+      "file": "卡面图3/c271_01.webp",
+      "target": "卡面图3/c271_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 34586,
+      "avifBytes": 27881,
+      "saved": 6705
+    },
+    {
+      "file": "卡面图3/c510.webp",
+      "target": "卡面图3/c510.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 40494,
+      "avifBytes": 33802,
+      "saved": 6692
+    },
+    {
+      "file": "卡面图/burst_c993_00.webp",
+      "target": "卡面图/burst_c993_00.avif",
+      "width": 533,
+      "height": 777,
+      "hasAlpha": false,
+      "webpBytes": 43866,
+      "avifBytes": 37196,
+      "saved": 6670
+    },
+    {
+      "file": "卡面图3/c382.webp",
+      "target": "卡面图3/c382.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 25834,
+      "avifBytes": 19176,
+      "saved": 6658
+    },
+    {
+      "file": "卡面图3/c9026.webp",
+      "target": "卡面图3/c9026.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 23898,
+      "avifBytes": 17270,
+      "saved": 6628
+    },
+    {
+      "file": "卡面图3/c043_01.webp",
+      "target": "卡面图3/c043_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 28536,
+      "avifBytes": 22010,
+      "saved": 6526
+    },
+    {
+      "file": "卡面图3/c171.webp",
+      "target": "卡面图3/c171.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 34840,
+      "avifBytes": 28373,
+      "saved": 6467
+    },
+    {
+      "file": "卡面图3/c030_02.webp",
+      "target": "卡面图3/c030_02.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 47718,
+      "avifBytes": 41277,
+      "saved": 6441
+    },
+    {
+      "file": "卡面图3/c9041.webp",
+      "target": "卡面图3/c9041.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 30566,
+      "avifBytes": 24161,
+      "saved": 6405
+    },
+    {
+      "file": "卡面图3/c994.webp",
+      "target": "卡面图3/c994.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 24866,
+      "avifBytes": 18481,
+      "saved": 6385
+    },
+    {
+      "file": "卡面图3/c090_01.webp",
+      "target": "卡面图3/c090_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 29574,
+      "avifBytes": 23255,
+      "saved": 6319
+    },
+    {
+      "file": "卡面图3/c101.webp",
+      "target": "卡面图3/c101.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 34150,
+      "avifBytes": 27919,
+      "saved": 6231
+    },
+    {
+      "file": "卡面图3/c016_02.webp",
+      "target": "卡面图3/c016_02.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 33000,
+      "avifBytes": 26782,
+      "saved": 6218
+    },
+    {
+      "file": "卡面图3/c272_01.webp",
+      "target": "卡面图3/c272_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 37742,
+      "avifBytes": 31537,
+      "saved": 6205
+    },
+    {
+      "file": "卡面图3/c450.webp",
+      "target": "卡面图3/c450.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 29686,
+      "avifBytes": 23494,
+      "saved": 6192
+    },
+    {
+      "file": "卡面图3/c094_01.webp",
+      "target": "卡面图3/c094_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 26188,
+      "avifBytes": 20017,
+      "saved": 6171
+    },
+    {
+      "file": "卡面图3/c451_02.webp",
+      "target": "卡面图3/c451_02.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 24648,
+      "avifBytes": 18486,
+      "saved": 6162
+    },
+    {
+      "file": "卡面图3/c450_01.webp",
+      "target": "卡面图3/c450_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 28496,
+      "avifBytes": 22403,
+      "saved": 6093
+    },
+    {
+      "file": "卡面图3/c451_01.webp",
+      "target": "卡面图3/c451_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 28526,
+      "avifBytes": 22488,
+      "saved": 6038
+    },
+    {
+      "file": "卡面图3/c280_02.webp",
+      "target": "卡面图3/c280_02.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 40114,
+      "avifBytes": 34134,
+      "saved": 5980
+    },
+    {
+      "file": "卡面图3/c9009.webp",
+      "target": "卡面图3/c9009.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 40082,
+      "avifBytes": 34141,
+      "saved": 5941
+    },
+    {
+      "file": "卡面图3/c355_01.webp",
+      "target": "卡面图3/c355_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 37372,
+      "avifBytes": 31531,
+      "saved": 5841
+    },
+    {
+      "file": "卡面图3/c284.webp",
+      "target": "卡面图3/c284.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 33040,
+      "avifBytes": 27221,
+      "saved": 5819
+    },
+    {
+      "file": "卡面图3/c282.webp",
+      "target": "卡面图3/c282.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 33960,
+      "avifBytes": 28163,
+      "saved": 5797
+    },
+    {
+      "file": "卡面图3/c112.webp",
+      "target": "卡面图3/c112.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 31966,
+      "avifBytes": 26205,
+      "saved": 5761
+    },
+    {
+      "file": "卡面图3/c310_01.webp",
+      "target": "卡面图3/c310_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 29206,
+      "avifBytes": 23572,
+      "saved": 5634
+    },
+    {
+      "file": "卡面图3/c450_03.webp",
+      "target": "卡面图3/c450_03.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 32570,
+      "avifBytes": 26943,
+      "saved": 5627
+    },
+    {
+      "file": "卡面图3/c480.webp",
+      "target": "卡面图3/c480.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 35410,
+      "avifBytes": 30007,
+      "saved": 5403
+    },
+    {
+      "file": "卡面图3/c925.webp",
+      "target": "卡面图3/c925.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 22434,
+      "avifBytes": 17126,
+      "saved": 5308
+    },
+    {
+      "file": "卡面图3/c9003.webp",
+      "target": "卡面图3/c9003.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 26550,
+      "avifBytes": 21313,
+      "saved": 5237
+    },
+    {
+      "file": "卡面图3/c401_01.webp",
+      "target": "卡面图3/c401_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 25858,
+      "avifBytes": 20658,
+      "saved": 5200
+    },
+    {
+      "file": "卡面图/burst_c034_00.webp",
+      "target": "卡面图/burst_c034_00.avif",
+      "width": 533,
+      "height": 777,
+      "hasAlpha": false,
+      "webpBytes": 59150,
+      "avifBytes": 54024,
+      "saved": 5126
+    },
+    {
+      "file": "卡面图3/c281.webp",
+      "target": "卡面图3/c281.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 38240,
+      "avifBytes": 33162,
+      "saved": 5078
+    },
+    {
+      "file": "卡面图3/c210.webp",
+      "target": "卡面图3/c210.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 25930,
+      "avifBytes": 20876,
+      "saved": 5054
+    },
+    {
+      "file": "卡面图/burst_c404_00.webp",
+      "target": "卡面图/burst_c404_00.avif",
+      "width": 533,
+      "height": 777,
+      "hasAlpha": false,
+      "webpBytes": 51432,
+      "avifBytes": 46602,
+      "saved": 4830
+    },
+    {
+      "file": "卡面图3/c311.webp",
+      "target": "卡面图3/c311.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 40220,
+      "avifBytes": 35417,
+      "saved": 4803
+    },
+    {
+      "file": "卡面图3/c902.webp",
+      "target": "卡面图3/c902.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 46350,
+      "avifBytes": 41615,
+      "saved": 4735
+    },
+    {
+      "file": "卡面图3/c411.webp",
+      "target": "卡面图3/c411.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 35716,
+      "avifBytes": 30995,
+      "saved": 4721
+    },
+    {
+      "file": "卡面图/burst_c530_00.webp",
+      "target": "卡面图/burst_c530_00.avif",
+      "width": 533,
+      "height": 777,
+      "hasAlpha": false,
+      "webpBytes": 50590,
+      "avifBytes": 45904,
+      "saved": 4686
+    },
+    {
+      "file": "卡面图3/c263.webp",
+      "target": "卡面图3/c263.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 32658,
+      "avifBytes": 28008,
+      "saved": 4650
+    },
+    {
+      "file": "卡面图/burst_c901_00.webp",
+      "target": "卡面图/burst_c901_00.avif",
+      "width": 533,
+      "height": 777,
+      "hasAlpha": false,
+      "webpBytes": 52166,
+      "avifBytes": 47545,
+      "saved": 4621
+    },
+    {
+      "file": "卡面图3/c010_03.webp",
+      "target": "卡面图3/c010_03.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 35758,
+      "avifBytes": 31168,
+      "saved": 4590
+    },
+    {
+      "file": "卡面图/burst_c405_00.webp",
+      "target": "卡面图/burst_c405_00.avif",
+      "width": 533,
+      "height": 777,
+      "hasAlpha": false,
+      "webpBytes": 47306,
+      "avifBytes": 42721,
+      "saved": 4585
+    },
+    {
+      "file": "卡面图/burst_c019_00.webp",
+      "target": "卡面图/burst_c019_00.avif",
+      "width": 533,
+      "height": 777,
+      "hasAlpha": false,
+      "webpBytes": 77072,
+      "avifBytes": 72726,
+      "saved": 4346
+    },
+    {
+      "file": "卡面图/burst_c907_00.webp",
+      "target": "卡面图/burst_c907_00.avif",
+      "width": 533,
+      "height": 777,
+      "hasAlpha": false,
+      "webpBytes": 62116,
+      "avifBytes": 57810,
+      "saved": 4306
+    },
+    {
+      "file": "卡面图3/c380.webp",
+      "target": "卡面图3/c380.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 21282,
+      "avifBytes": 17095,
+      "saved": 4187
+    },
+    {
+      "file": "卡面图/burst_c610_00.webp",
+      "target": "卡面图/burst_c610_00.avif",
+      "width": 533,
+      "height": 777,
+      "hasAlpha": false,
+      "webpBytes": 39904,
+      "avifBytes": 35749,
+      "saved": 4155
+    },
+    {
+      "file": "卡面图3/c013.webp",
+      "target": "卡面图3/c013.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 28992,
+      "avifBytes": 25399,
+      "saved": 3593
+    },
+    {
+      "file": "卡面图3/c350_old.webp",
+      "target": "卡面图3/c350_old.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 42066,
+      "avifBytes": 38521,
+      "saved": 3545
+    },
+    {
+      "file": "卡面图/burst_c511_03.webp",
+      "target": "卡面图/burst_c511_03.avif",
+      "width": 533,
+      "height": 777,
+      "hasAlpha": false,
+      "webpBytes": 43424,
+      "avifBytes": 40268,
+      "saved": 3156
+    },
+    {
+      "file": "卡面图3/c900.webp",
+      "target": "卡面图3/c900.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 33664,
+      "avifBytes": 30523,
+      "saved": 3141
+    },
+    {
+      "file": "卡面图3/c907_01.webp",
+      "target": "卡面图3/c907_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 26366,
+      "avifBytes": 23572,
+      "saved": 2794
+    },
+    {
+      "file": "卡面图3/c903_01.webp",
+      "target": "卡面图3/c903_01.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 22168,
+      "avifBytes": 19485,
+      "saved": 2683
+    },
+    {
+      "file": "卡面图3/c941.webp",
+      "target": "卡面图3/c941.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 30862,
+      "avifBytes": 28334,
+      "saved": 2528
+    },
+    {
+      "file": "卡面图/burst_c8004_00.webp",
+      "target": "卡面图/burst_c8004_00.avif",
+      "width": 533,
+      "height": 777,
+      "hasAlpha": false,
+      "webpBytes": 58072,
+      "avifBytes": 55779,
+      "saved": 2293
+    },
+    {
+      "file": "卡面图3/c961.webp",
+      "target": "卡面图3/c961.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 16312,
+      "avifBytes": 14262,
+      "saved": 2050
+    },
+    {
+      "file": "卡面图3/c940.webp",
+      "target": "卡面图3/c940.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 31246,
+      "avifBytes": 29226,
+      "saved": 2020
+    },
+    {
+      "file": "卡面图3/c939.webp",
+      "target": "卡面图3/c939.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 22626,
+      "avifBytes": 20642,
+      "saved": 1984
+    },
+    {
+      "file": "卡面图/burst_c280_02.webp",
+      "target": "卡面图/burst_c280_02.avif",
+      "width": 533,
+      "height": 777,
+      "hasAlpha": false,
+      "webpBytes": 43134,
+      "avifBytes": 41205,
+      "saved": 1929
+    },
+    {
+      "file": "卡面图/burst_c473_00.webp",
+      "target": "卡面图/burst_c473_00.avif",
+      "width": 533,
+      "height": 777,
+      "hasAlpha": false,
+      "webpBytes": 61420,
+      "avifBytes": 59543,
+      "saved": 1877
+    },
+    {
+      "file": "卡面图/burst_c471_01.webp",
+      "target": "卡面图/burst_c471_01.avif",
+      "width": 533,
+      "height": 777,
+      "hasAlpha": false,
+      "webpBytes": 48046,
+      "avifBytes": 46282,
+      "saved": 1764
+    },
+    {
+      "file": "卡面图3/c907.webp",
+      "target": "卡面图3/c907.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 23994,
+      "avifBytes": 22305,
+      "saved": 1689
+    },
+    {
+      "file": "卡面图3/c903.webp",
+      "target": "卡面图3/c903.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 19790,
+      "avifBytes": 18121,
+      "saved": 1669
+    },
+    {
+      "file": "卡面图3/c942.webp",
+      "target": "卡面图3/c942.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 26822,
+      "avifBytes": 25165,
+      "saved": 1657
+    },
+    {
+      "file": "卡面图/burst_c140_03.webp",
+      "target": "卡面图/burst_c140_03.avif",
+      "width": 533,
+      "height": 777,
+      "hasAlpha": false,
+      "webpBytes": 28978,
+      "avifBytes": 27401,
+      "saved": 1577
+    },
+    {
+      "file": "卡面图/burst_c522_00.webp",
+      "target": "卡面图/burst_c522_00.avif",
+      "width": 533,
+      "height": 777,
+      "hasAlpha": false,
+      "webpBytes": 35940,
+      "avifBytes": 34682,
+      "saved": 1258
+    },
+    {
+      "file": "卡面图3/c960.webp",
+      "target": "卡面图3/c960.avif",
+      "width": 494,
+      "height": 720,
+      "hasAlpha": true,
+      "webpBytes": 24318,
+      "avifBytes": 23281,
+      "saved": 1037
+    },
+    {
+      "file": "卡面图/burst_c472_00.webp",
+      "target": "卡面图/burst_c472_00.avif",
+      "width": 533,
+      "height": 777,
+      "hasAlpha": false,
+      "webpBytes": 42188,
+      "avifBytes": 42696,
+      "saved": -508
+    },
+    {
+      "file": "卡面图/burst_c063_00.webp",
+      "target": "卡面图/burst_c063_00.avif",
+      "width": 533,
+      "height": 777,
+      "hasAlpha": false,
+      "webpBytes": 25458,
+      "avifBytes": 26605,
+      "saved": -1147
+    },
+    {
+      "file": "卡面图/burst_c8005_00.webp",
+      "target": "卡面图/burst_c8005_00.avif",
+      "width": 533,
+      "height": 777,
+      "hasAlpha": false,
+      "webpBytes": 42206,
+      "avifBytes": 43396,
+      "saved": -1190
+    }
+  ]
+}

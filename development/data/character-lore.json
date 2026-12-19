@@ -1,0 +1,5 @@
+{
+  "schema": "crown-kingdom-lore-v1",
+  "description": "Empty character quote and Crown Kingdom commentary framework. Populate entries keyed by artworkId (e.g. C331_00) or characterCode (e.g. C331) when content is finalized.",
+  "entries": {}
+}

@@ -1,0 +1,25 @@
+SIL Open Font License 1.1 — Bundled Signature Fonts Notice
+
+The following Latin-subset WOFF2 calligraphy and signature fonts are bundled in
+this directory for offline character autograph rendering, each licensed under the
+SIL Open Font License, Version 1.1 (full license text in ./OFL.txt):
+
+1. Great Vibes (`sig-great-vibes.woff2`)
+   - Designers / Copyright: TypeSETit (Robert E. Leuschke)
+   - License: SIL Open Font License 1.1
+
+2. Allura (`sig-allura.woff2`)
+   - Designers / Copyright: TypeSETit (Robert E. Leuschke)
+   - License: SIL Open Font License 1.1
+
+3. Mr Dafoe (`sig-mr-dafoe.woff2`)
+   - Designers / Copyright: Sudtipos (Alejandro Paul)
+   - License: SIL Open Font License 1.1
+
+4. WindSong (`sig-windsong.woff2`)
+   - Designers / Copyright: TypeSETit (Robert E. Leuschke)
+   - License: SIL Open Font License 1.1
+
+5. Satisfy (`sig-satisfy.woff2`)
+   - Designers / Copyright: Sideshow (Astigmatic / Brian J. Bonislawsky)
+   - License: SIL Open Font License 1.1

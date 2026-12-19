@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="cv_bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#352847"/>
+      <stop offset=".55" stop-color="#21192d"/>
+      <stop offset="1" stop-color="#130e1c"/>
+    </linearGradient>
+    <linearGradient id="cv_gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff4ce"/>
+      <stop offset=".35" stop-color="#e4be6a"/>
+      <stop offset=".75" stop-color="#b5832d"/>
+      <stop offset="1" stop-color="#f8e2a2"/>
+    </linearGradient>
+    <linearGradient id="cv_blue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4e7bb8"/>
+      <stop offset="1" stop-color="#223e6b"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer notched royal voucher -->
+  <path d="M8 14a4 4 0 0 0 4-4h40a4 4 0 0 0 4 4v11a7 7 0 0 0 0 14v11a4 4 0 0 0-4 4H12a4 4 0 0 0-4-4V39a7 7 0 0 0 0-14Z" fill="url(#cv_bg)" stroke="url(#cv_gold)" stroke-width="2.6" stroke-linejoin="round"/>
+  <!-- Inner royal border -->
+  <path d="M13.5 16.5h37v8.5a9.5 9.5 0 0 1 0 14v8.5h-37V39a9.5 9.5 0 0 1 0-14Z" fill="none" stroke="rgba(228,190,106,.42)" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <!-- Royal heraldic blue medallion -->
+  <circle cx="32" cy="32" r="14.5" fill="url(#cv_blue)" stroke="url(#cv_gold)" stroke-width="1.8"/>
+  <!-- Official Crown Kingdom Sun-Moon Emblem (crescent open ~2 o'clock + 8-ray starburst) -->
+  <g fill="#fff6da" transform="translate(17.5 17.5) scale(0.29)">
+    <path fill-rule="evenodd" d="M49 16 A35 35 0 1 0 79.8 67.5 A27 27 0 1 1 67.5 21.8 A35 35 0 0 0 49 16 Z"/>
+    <path d="M54 8 L57.4 40.5 L72 28 L60.2 44.6 L89 48 L60.2 51.4 L72 68 L57.4 55.5 L54 87 L50.6 55.5 L36 68 L47.8 51.4 L10 48 L47.8 44.6 L36 28 L50.6 40.5 Z"/>
+  </g>
+</svg>

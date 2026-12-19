@@ -1,0 +1,521 @@
+{
+  "base": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/",
+  "squads": [
+    {
+      "code": "OverTheHorizon",
+      "name": "超地平线部队",
+      "file": "icn_overthehorizon.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_overthehorizon.png",
+      "fallback": false
+    },
+    {
+      "code": "Goddess",
+      "name": "女神部队",
+      "file": "icn_goddess.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_goddess.png",
+      "fallback": false
+    },
+    {
+      "code": "Counters",
+      "name": "反击部队",
+      "file": "icn_counters.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_counters.png",
+      "fallback": false
+    },
+    {
+      "code": "LittleCannon",
+      "name": "小加农炮部队",
+      "file": "icn_littlecannon.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_littlecannon.png",
+      "fallback": false
+    },
+    {
+      "code": "RealKindness",
+      "name": "真善美部队",
+      "file": "icn_realkindness.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_realkindness.png",
+      "fallback": false
+    },
+    {
+      "code": "Matis",
+      "name": "墨提斯部队",
+      "file": "icn_matis.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_matis.png",
+      "fallback": false
+    },
+    {
+      "code": "73",
+      "name": "73",
+      "file": "icn_abnormal.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_abnormal.png",
+      "fallback": true
+    },
+    {
+      "code": "72",
+      "name": "72",
+      "file": "icn_abnormal.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_abnormal.png",
+      "fallback": true
+    },
+    {
+      "code": "Akademeia",
+      "name": "学术界部队",
+      "file": "icn_academia.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_academia.png",
+      "fallback": false
+    },
+    {
+      "code": "OldTales",
+      "name": "远古故事部队",
+      "file": "icn_oldtales.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_oldtales.png",
+      "fallback": false
+    },
+    {
+      "code": "71",
+      "name": "71",
+      "file": "icn_arkranger.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_arkranger.png",
+      "fallback": false
+    },
+    {
+      "code": "70",
+      "name": "70",
+      "file": "icn_ttstar.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_ttstar.png",
+      "fallback": false
+    },
+    {
+      "code": "Overseer",
+      "name": "监督者部队",
+      "file": "icn_overseer.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_overseer.png",
+      "fallback": false
+    },
+    {
+      "code": "69",
+      "name": "69",
+      "file": "icn_veiledorder.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_veiledorder.png",
+      "fallback": false
+    },
+    {
+      "code": "BestSeller",
+      "name": "热销如潮部队",
+      "file": "icn_bestseller.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_bestseller.png",
+      "fallback": false
+    },
+    {
+      "code": "Exotic",
+      "name": "外来者部队",
+      "file": "icn_exotic.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_exotic.png",
+      "fallback": false
+    },
+    {
+      "code": "68",
+      "name": "68",
+      "file": "icn_abnormal.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_abnormal.png",
+      "fallback": true
+    },
+    {
+      "code": "MaidForYou",
+      "name": "专属女仆部队",
+      "file": "icn_maidforyou.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_maidforyou.png",
+      "fallback": false
+    },
+    {
+      "code": "InfinityRail",
+      "name": "无限轨道部队",
+      "file": "icn_infinityrail.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_infinityrail.png",
+      "fallback": false
+    },
+    {
+      "code": "Heretic",
+      "name": "异端者",
+      "file": "icn_heretic.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_heretic.png",
+      "fallback": false
+    },
+    {
+      "code": "Pioneer",
+      "name": "开拓者部队",
+      "file": "icn_pioneer.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_pioneer.png",
+      "fallback": false
+    },
+    {
+      "code": "Weissritter",
+      "name": "白骑士部队",
+      "file": "icn_weissritter.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_weissritter.png",
+      "fallback": false
+    },
+    {
+      "code": "Scouting",
+      "name": "侦察者部队",
+      "file": "icn_scouting.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_scouting.png",
+      "fallback": false
+    },
+    {
+      "code": "CE007",
+      "name": "B.S.T.",
+      "file": "icn_abnormal.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_abnormal.png",
+      "fallback": true
+    },
+    {
+      "code": "CafeSweety",
+      "name": "咖啡厅甜心部队",
+      "file": "icn_cafesweety.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_cafesweety.png",
+      "fallback": false
+    },
+    {
+      "code": "Absolute",
+      "name": "特种部队",
+      "file": "icn_absolut.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_absolut.png",
+      "fallback": false
+    },
+    {
+      "code": "ElectricShock",
+      "name": "电力冲击部队",
+      "file": "icn_electricshock.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_electricshock.png",
+      "fallback": false
+    },
+    {
+      "code": "Inherit",
+      "name": "继承者部队",
+      "file": "icn_inherit.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_inherit.png",
+      "fallback": false
+    },
+    {
+      "code": "CE006_02",
+      "name": "第二空降小队",
+      "file": "icn_abnormal.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_abnormal.png",
+      "fallback": true
+    },
+    {
+      "code": "CE006_01",
+      "name": "第七空降小队",
+      "file": "icn_abnormal.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_abnormal.png",
+      "fallback": true
+    },
+    {
+      "code": "SiegePerilous",
+      "name": "危险席部队",
+      "file": "icn_siegeperilous.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_siegeperilous.png",
+      "fallback": false
+    },
+    {
+      "code": "Wardress",
+      "name": "警备卫士部队",
+      "file": "icn_wardress.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_wardress.png",
+      "fallback": false
+    },
+    {
+      "code": "Incubator",
+      "name": "孵化器部队",
+      "file": "icn_incubator.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_incubator.png",
+      "fallback": false
+    },
+    {
+      "code": "CookingOil",
+      "name": "食用油部队",
+      "file": "icn_cookingoil.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_cookingoil.png",
+      "fallback": false
+    },
+    {
+      "code": "BotanicGarden",
+      "name": "植物园部队",
+      "file": "icn_botanicgarden.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_botanicgarden.png",
+      "fallback": false
+    },
+    {
+      "code": "CE004",
+      "name": "NERV",
+      "file": "icn_abnormal.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_abnormal.png",
+      "fallback": true
+    },
+    {
+      "code": "CE005",
+      "name": "WILLE",
+      "file": "icn_abnormal.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_abnormal.png",
+      "fallback": true
+    },
+    {
+      "code": "Aegis",
+      "name": "宙斯盾部队",
+      "file": "icn_aegis.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_aegis.png",
+      "fallback": false
+    },
+    {
+      "code": "MMR",
+      "name": "M.M.R.",
+      "file": "icn_mmr.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_mmr.png",
+      "fallback": false
+    },
+    {
+      "code": "External",
+      "name": "外界部队",
+      "file": "icn_external.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_external.png",
+      "fallback": false
+    },
+    {
+      "code": "LifeTonic",
+      "name": "生命补药部队",
+      "file": "icn_lifetonic.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_lifetonic.png",
+      "fallback": false
+    },
+    {
+      "code": "777",
+      "name": "777",
+      "file": "icn_777.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_777.png",
+      "fallback": false
+    },
+    {
+      "code": "SchoolCircle",
+      "name": "校园社团部队",
+      "file": "icn_schoolcircle.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_schoolcircle.png",
+      "fallback": false
+    },
+    {
+      "code": "UnderworldQueen",
+      "name": "黑道女王部队",
+      "file": "icn_underworldqueen.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_underworldqueen.png",
+      "fallback": false
+    },
+    {
+      "code": "Rewind",
+      "name": "倒带部队",
+      "file": "icn_rewind.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_rewind.png",
+      "fallback": false
+    },
+    {
+      "code": "Unlimited",
+      "name": "无极限部队",
+      "file": "icn_unlimited.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_unlimited.png",
+      "fallback": false
+    },
+    {
+      "code": "HeavyGram",
+      "name": "克重部队",
+      "file": "icn_heavygram.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_heavygram.png",
+      "fallback": false
+    },
+    {
+      "code": "CE003",
+      "name": "爱蜜莉雅阵营",
+      "file": "icn_abnormal.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_abnormal.png",
+      "fallback": true
+    },
+    {
+      "code": "HappyZoo",
+      "name": "快乐动物园部队",
+      "file": "icn_happyzoo.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_happyzoo.png",
+      "fallback": false
+    },
+    {
+      "code": "ACPU",
+      "name": "A.C.P.U.",
+      "file": "icn_acpu.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_acpu.png",
+      "fallback": false
+    },
+    {
+      "code": "DazzlingPearl",
+      "name": "耀眼珍珠部队",
+      "file": "icn_dazzlingpearl.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_dazzlingpearl.png",
+      "fallback": false
+    },
+    {
+      "code": "Ce002_01",
+      "name": "寄叶",
+      "file": "icn_abnormal.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_abnormal.png",
+      "fallback": true
+    },
+    {
+      "code": "Seraphim",
+      "name": "六翼天使部队",
+      "file": "icn_seraphim.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_seraphim.png",
+      "fallback": false
+    },
+    {
+      "code": "Ce_01",
+      "name": "恶魔猎人",
+      "file": "icn_abnormal.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_abnormal.png",
+      "fallback": true
+    },
+    {
+      "code": "RecallRelease",
+      "name": "召回释放部队",
+      "file": "icn_recallrelease.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_recallrelease.png",
+      "fallback": false
+    },
+    {
+      "code": "Talentum",
+      "name": "达兰特部队",
+      "file": "icn_talentum.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_talentum.png",
+      "fallback": false
+    },
+    {
+      "code": "PrimaDonna",
+      "name": "首席女歌手部队",
+      "file": "icn_primadonna.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_primadonna.png",
+      "fallback": false
+    },
+    {
+      "code": "Protocol",
+      "name": "协议部队",
+      "file": "icn_protocol.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_protocol.png",
+      "fallback": false
+    },
+    {
+      "code": "Triangle",
+      "name": "三角部队",
+      "file": "icn_triangle.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_triangle.png",
+      "fallback": false
+    },
+    {
+      "code": "MightyTools",
+      "name": "非凡工具部队",
+      "file": "icn_mightytools.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_mightytools.png",
+      "fallback": false
+    },
+    {
+      "code": "MasterHand",
+      "name": "大师之手部队",
+      "file": "icn_masterhand.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_masterhand.png",
+      "fallback": false
+    },
+    {
+      "code": "74",
+      "name": "74",
+      "file": "icn_abnormal.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_abnormal.png",
+      "fallback": true
+    },
+    {
+      "code": "CE006_03",
+      "name": "第五空降小队",
+      "file": "icn_abnormal.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_abnormal.png",
+      "fallback": true
+    },
+    {
+      "code": "Ce002_02",
+      "name": "机械生命体",
+      "file": "icn_abnormal.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_abnormal.png",
+      "fallback": true
+    },
+    {
+      "code": "Replace",
+      "name": "替代者部队",
+      "file": "icn_replace.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_replace.png",
+      "fallback": false
+    },
+    {
+      "code": "AprilFoolsSpecial",
+      "name": "愚人节特别角色",
+      "file": "icn_abnormal.png",
+      "url": "https://cdnstatic.gamekee.com/wiki-v2/assets/nikke-source-media/ui-assets/squads/icn_abnormal.png",
+      "fallback": true
+    }
+  ],
+  "distinct_files": [
+    "icn_777.png",
+    "icn_abnormal.png",
+    "icn_absolut.png",
+    "icn_academia.png",
+    "icn_acpu.png",
+    "icn_aegis.png",
+    "icn_arkranger.png",
+    "icn_bestseller.png",
+    "icn_botanicgarden.png",
+    "icn_cafesweety.png",
+    "icn_cookingoil.png",
+    "icn_counters.png",
+    "icn_dazzlingpearl.png",
+    "icn_electricshock.png",
+    "icn_exotic.png",
+    "icn_external.png",
+    "icn_goddess.png",
+    "icn_happyzoo.png",
+    "icn_heavygram.png",
+    "icn_heretic.png",
+    "icn_incubator.png",
+    "icn_infinityrail.png",
+    "icn_inherit.png",
+    "icn_lifetonic.png",
+    "icn_littlecannon.png",
+    "icn_maidforyou.png",
+    "icn_masterhand.png",
+    "icn_matis.png",
+    "icn_mightytools.png",
+    "icn_mmr.png",
+    "icn_oldtales.png",
+    "icn_overseer.png",
+    "icn_overthehorizon.png",
+    "icn_pioneer.png",
+    "icn_primadonna.png",
+    "icn_protocol.png",
+    "icn_realkindness.png",
+    "icn_recallrelease.png",
+    "icn_replace.png",
+    "icn_rewind.png",
+    "icn_schoolcircle.png",
+    "icn_scouting.png",
+    "icn_seraphim.png",
+    "icn_siegeperilous.png",
+    "icn_talentum.png",
+    "icn_triangle.png",
+    "icn_ttstar.png",
+    "icn_underworldqueen.png",
+    "icn_unlimited.png",
+    "icn_veiledorder.png",
+    "icn_wardress.png",
+    "icn_weissritter.png"
+  ]
+}

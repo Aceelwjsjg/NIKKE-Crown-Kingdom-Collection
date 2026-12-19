@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>点击特效</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  html, body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-tap-highlight-color: transparent;
+    cursor: default;
+  }
+  body {
+    background: radial-gradient(circle at 50% 45%, #1c2638 0%, #0e1524 65%, #070b13 100%);
+  }
+  body.transparent-bg {
+    background: transparent !important;
+  }
+  body.black-bg {
+    background: #000000 !important;
+  }
+  canvas {
+    display: block;
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+  }
+</style>
+</head>
+<body>
+<canvas id="fx-canvas"></canvas>
+<script>
+(function () {
+  'use strict';
+
+  var canvas = document.getElementById('fx-canvas');
+  var ctx = canvas.getContext('2d');
+
+  var DURATION = 400; // 10 reference frames x 40ms
+  var MAX_ALIVE = 12;
+  var SQRT2 = Math.SQRT2;
+  var INV_SQRT2 = Math.SQRT1_2;
+
+  var ATLAS_FRAMES = 30;
+  var ATLAS_COLS = 6;
+  var ATLAS_ROWS = 5;
+  var CELL = 220;
+  var HALF_CELL = CELL * 0.5;
+  var DOT_SPRITE_SIZE = 10;
+  var SHARD_SPRITE_SIZE = 64;
+  var SHARD_UNIT_R = 20;
+
+  var effects = [];
+  var rafId = 0;
+  var dpr = 1;
+  var bakeDpr = 0;
+  var viewW = 0;
+  var viewH = 0;
+
+  var dotSprite = null;
+  var coreAtlas = null;
+  var shardSpriteSmall = null;
+  var shardSpriteLarge = null;
+  var lastBakeMs = 0;
+
+  function clamp01(v) {
+    return v < 0 ? 0 : (v > 1 ? 1 : v);
+  }
+
+  function lerp(a, b, t) {
+    return a + (b - a) * t;
+  }
+
+  function smoothstep(edge0, edge1, x) {
+    var t = clamp01((x - edge0) / (edge1 - edge0));
+    return t * t * (3 - 2 * t);
+  }
+
+  function easeOutCubic(t) {
+    t = clamp01(t);
+    return 1 - Math.pow(1 - t, 3);
+  }
+
+  function easeOutQuad(t) {
+    t = clamp01(t);
+    return 1 - (1 - t) * (1 - t);
+  }
+
+  /* Piecewise linear interpolation over 10 reference frames (t = 0.0, 0.1, ..., 0.9, 1.0) */
+  function sampleKeys(keys, t) {
+    var f = clamp01(t) * 10;
+    var i = Math.min(keys.length - 2, Math.floor(f));
+    return lerp(keys[i], keys[i + 1], f - i);
+  }
+
+  // Reference keyframes calibrated to F0..F9 (t = 0.0..0.9) + end frame (1.0)
+  var K_R_MID      = [34.0, 41.0, 47.0, 51.0, 52.5, 54.0, 55.5, 57.0, 57.0, 57.5, 58.0];
+  var K_BLADE_W    = [3.70, 4.50, 4.95, 5.15, 5.25, 5.20, 5.10, 4.90, 4.55, 4.30, 4.10];
+  var K_GAP_HALF   = [2.70, 3.10, 3.45, 3.65, 3.75, 3.85, 3.95, 4.00, 4.00, 4.00, 4.00];
+  var K_BLADE_A    = [0.92, 0.96, 0.98, 0.98, 0.98, 0.96, 0.92, 0.82, 0.28, 0.11, 0.00];
+  var K_GLOW_A     = [0.98, 1.00, 1.00, 0.98, 0.95, 0.90, 0.82, 0.64, 0.14, 0.03, 0.00];
+  var K_COOL_SHIFT = [0.00, 0.00, 0.00, 0.00, 0.00, 0.04, 0.10, 0.30, 0.98, 1.00, 1.00];
+
+  var K_IN1_R      = [16.0, 21.0, 25.0, 27.0, 29.0, 31.5, 33.5, 35.5, 37.0, 38.0, 38.5];
+  var K_IN1_A      = [0.76, 0.80, 0.80, 0.72, 0.62, 0.50, 0.36, 0.16, 0.02, 0.00, 0.00];
+
+  var K_IN2_R      = [10.5, 14.0, 17.5, 19.8, 21.5, 23.0, 24.0, 25.0, 25.5, 26.0, 26.0];
+  var K_IN2_A      = [0.54, 0.54, 0.48, 0.38, 0.26, 0.14, 0.05, 0.00, 0.00, 0.00, 0.00];
+
+  var K_OUT_R      = [40.0, 44.0, 49.0, 58.5, 62.5, 66.5, 69.5, 72.5, 73.5, 75.0, 75.5];
+  var K_OUT_A      = [0.00, 0.00, 0.24, 0.54, 0.52, 0.46, 0.38, 0.26, 0.09, 0.02, 0.00];
+
+  var K_HALO_R     = [82.0, 85.0, 88.0, 90.0, 92.0, 93.5, 95.0, 96.0, 96.5, 97.0, 97.5];
+  var K_HALO_A     = [0.96, 1.00, 1.00, 0.98, 0.94, 0.86, 0.76, 0.58, 0.16, 0.04, 0.00];
+
+  var K_DOT_A      = [0.64, 0.64, 0.62, 0.58, 0.50, 0.40, 0.26, 0.10, 0.01, 0.00, 0.00];
+
+  function traceDiamond(targetCtx, x, y, r) {
+    targetCtx.beginPath();
+    targetCtx.moveTo(x, y - r);
+    targetCtx.lineTo(x + r, y);
+    targetCtx.lineTo(x, y + r);
+    targetCtx.lineTo(x - r, y);
+    targetCtx.closePath();
+  }
+
+  function makeOffscreen(cssW, cssH, scale) {
+    var c = document.createElement('canvas');
+    c.width = Math.max(1, Math.round(cssW * scale));
+    c.height = Math.max(1, Math.round(cssH * scale));
+    var g = c.getContext('2d');
+    g.setTransform(scale, 0, 0, scale, 0, 0);
+    return { canvas: c, ctx: g };
+  }
+
+  function bakeDotSprite(scale) {
+    var s = makeOffscreen(DOT_SPRITE_SIZE, DOT_SPRITE_SIZE, scale);
+    var g = s.ctx;
+    var mid = DOT_SPRITE_SIZE * 0.5;
+    g.fillStyle = 'rgba(175, 234, 255, 1)';
+    g.shadowColor = 'rgba(100, 210, 255, 0.95)';
+    g.shadowBlur = 1.8;
+    g.beginPath();
+    g.arc(mid, mid, 0.9, 0, Math.PI * 2);
+    g.fill();
+    return s.canvas;
+  }
+
+  function bakeShardSprite(scale, blurRadius) {
+    var s = makeOffscreen(SHARD_SPRITE_SIZE, SHARD_SPRITE_SIZE, scale);
+    var g = s.ctx;
+    var mid = SHARD_SPRITE_SIZE * 0.5;
+    g.translate(mid, mid);
+    var grad = g.createLinearGradient(-SHARD_UNIT_R, -SHARD_UNIT_R, SHARD_UNIT_R, SHARD_UNIT_R);
+    grad.addColorStop(0.0, 'rgba(195, 242, 255, 1)');
+    grad.addColorStop(1.0, 'rgba(125, 198, 255, 0.72)');
+    g.fillStyle = grad;
+    g.shadowColor = 'rgba(105, 195, 255, 0.65)';
+    g.shadowBlur = blurRadius;
+    traceDiamond(g, 0, 0, SHARD_UNIT_R);
+    g.fill();
+    return s.canvas;
+  }
+
+  /* Renders deterministic Layers 1-5 centered at (0,0) into an offscreen atlas cell */
+  function drawCoreLayers(g, t, scale) {
+    g.save();
+    g.globalCompositeOperation = 'lighter';
+
+    /* Layer 1: Ambient Soft Blue-Cyan Radial Halo */
+    var haloR = sampleKeys(K_HALO_R, t);
+    var haloA = sampleKeys(K_HALO_A, t);
+    if (haloA > 0.005) {
+      var gradHalo = g.createRadialGradient(0, 0, 0, 0, 0, haloR);
+      gradHalo.addColorStop(0.00, 'rgba(135, 240, 255, ' + (0.48 * haloA).toFixed(3) + ')');
+      gradHalo.addColorStop(0.24, 'rgba(72, 185, 255, '  + (0.46 * haloA).toFixed(3) + ')');
+      gradHalo.addColorStop(0.50, 'rgba(42, 132, 255, '  + (0.38 * haloA).toFixed(3) + ')');
+      gradHalo.addColorStop(0.76, 'rgba(28, 95, 245, '   + (0.18 * haloA).toFixed(3) + ')');
+      gradHalo.addColorStop(1.00, 'rgba(20, 70, 220, 0)');
+      g.fillStyle = gradHalo;
+      g.beginPath();
+      g.arc(0, 0, haloR, 0, Math.PI * 2);
+      g.fill();
+    }
+
+    /* Layer 2: Upright 13x13 Square Dot Matrix + Subtle Square Haze (via dotSprite) */
+    var dotA = sampleKeys(K_DOT_A, t);
+    if (dotA > 0.005) {
+      var gridStep = 5.6;
+      var hazeHalf = 34.0;
+      var hazeA = dotA * (1 - smoothstep(0.16, 0.50, t)) * 0.13;
+      if (hazeA > 0.003) {
+        g.fillStyle = 'rgba(70, 155, 255, ' + hazeA.toFixed(3) + ')';
+        g.fillRect(-hazeHalf, -hazeHalf, hazeHalf * 2, hazeHalf * 2);
+      }
+
+      var edgeFadeStrength = smoothstep(0.28, 0.68, t);
+      var dotHalf = DOT_SPRITE_SIZE * 0.5;
+      var dotSrcW = DOT_SPRITE_SIZE * scale;
+      g.save();
+      for (var gy = -6; gy <= 6; gy++) {
+        for (var gx = -6; gx <= 6; gx++) {
+          var radNorm = Math.min(1, Math.hypot(gx, gy) / 7.2);
+          var boxNorm = Math.max(Math.abs(gx), Math.abs(gy)) / 6;
+          var baseCornerSoft = 1 - Math.pow(radNorm, 2.2) * 0.48;
+          var localFade = baseCornerSoft * (1 - edgeFadeStrength * Math.pow(boxNorm, 1.4) * 0.78);
+          var a = dotA * localFade * 0.36;
+          if (a <= 0.01) continue;
+          g.globalAlpha = a;
+          g.drawImage(
+            dotSprite,
+            0, 0, dotSrcW, dotSrcW,
+            gx * gridStep - dotHalf, gy * gridStep - dotHalf, DOT_SPRITE_SIZE, DOT_SPRITE_SIZE
+          );
+        }
+      }
+      g.restore();
+    }
+
+    /* Layer 3: Center Bright Cyan Core & Inner Concentric Thin Diamonds */
+    var in1R = sampleKeys(K_IN1_R, t);
+    var in1A = sampleKeys(K_IN1_A, t);
+    if (in1A > 0.005) {
+      var coreFillA = in1A * lerp(0.54, 0.24, smoothstep(0.1, 0.6, t));
+      var gradCore = g.createRadialGradient(0, 0, 0, 0, 0, in1R);
+      gradCore.addColorStop(0.00, 'rgba(180, 252, 255, ' + (coreFillA * 0.88).toFixed(3) + ')');
+      gradCore.addColorStop(0.55, 'rgba(95, 224, 255, '  + (coreFillA * 0.68).toFixed(3) + ')');
+      gradCore.addColorStop(1.00, 'rgba(65, 178, 255, '  + (coreFillA * 0.22).toFixed(3) + ')');
+      g.fillStyle = gradCore;
+      traceDiamond(g, 0, 0, in1R);
+      g.fill();
+
+      var centerBloomA = (1 - smoothstep(0.04, 0.40, t)) * 0.56;
+      if (centerBloomA > 0.005) {
+        var gradCenter = g.createRadialGradient(0, 0, 0, 0, 0, in1R * 1.05);
+        gradCenter.addColorStop(0.0, 'rgba(225, 255, 255, ' + centerBloomA.toFixed(3) + ')');
+        gradCenter.addColorStop(0.45, 'rgba(110, 232, 255, ' + (centerBloomA * 0.55).toFixed(3) + ')');
+        gradCenter.addColorStop(1.0, 'rgba(70, 185, 255, 0)');
+        g.fillStyle = gradCenter;
+        g.beginPath();
+        g.arc(0, 0, in1R * 1.05, 0, Math.PI * 2);
+        g.fill();
+      }
+
+      g.save();
+      g.strokeStyle = 'rgba(155, 240, 255, ' + in1A.toFixed(3) + ')';
+      g.lineWidth = 1.2;
+      g.shadowColor = 'rgba(80, 205, 255, ' + (in1A * 0.75).toFixed(3) + ')';
+      g.shadowBlur = 4;
+      traceDiamond(g, 0, 0, in1R);
+      g.stroke();
+
+      var dblA = in1A * smoothstep(0.10, 0.22, t) * (1 - smoothstep(0.38, 0.62, t)) * 0.42;
+      if (dblA > 0.01) {
+        g.shadowBlur = 0;
+        g.strokeStyle = 'rgba(130, 224, 255, ' + dblA.toFixed(3) + ')';
+        g.lineWidth = 0.85;
+        traceDiamond(g, 0, 0, in1R + 3.4);
+        g.stroke();
+      }
+      g.restore();
+    }
+
+    var in2R = sampleKeys(K_IN2_R, t);
+    var in2A = sampleKeys(K_IN2_A, t);
+    if (in2A > 0.005) {
+      g.save();
+      g.strokeStyle = 'rgba(165, 242, 255, ' + in2A.toFixed(3) + ')';
+      g.lineWidth = 0.9;
+      traceDiamond(g, 0, 0, in2R);
+      g.stroke();
+      g.restore();
+    }
+
+    /* Layer 4: Main Thick 4-Segment Broken Diamond */
+    var rMid = sampleKeys(K_R_MID, t);
+    var wBar = sampleKeys(K_BLADE_W, t);
+    var gap  = sampleKeys(K_GAP_HALF, t);
+    var bladeA = sampleKeys(K_BLADE_A, t);
+    var glowA  = sampleKeys(K_GLOW_A, t);
+    var coolShift = sampleKeys(K_COOL_SHIFT, t);
+
+    if (bladeA > 0.005) {
+      var dR = wBar * SQRT2 * 0.5;
+      var rOut = rMid + dR;
+      var rIn  = rMid - dR;
+
+      var buildSegments = function () {
+        var signs = [[1, -1], [1, 1], [-1, 1], [-1, -1]];
+        g.beginPath();
+        for (var q = 0; q < 4; q++) {
+          var sx = signs[q][0];
+          var sy = signs[q][1];
+          g.moveTo(sx * gap, sy * (rOut - gap));
+          g.lineTo(sx * (rOut - gap), sy * gap);
+          g.lineTo(sx * (rIn - gap), sy * gap);
+          g.lineTo(sx * gap, sy * (rIn - gap));
+          g.closePath();
+        }
+      };
+
+      if (glowA > 0.01) {
+        g.save();
+        g.fillStyle = 'rgba(35, 118, 255, ' + (0.68 * glowA).toFixed(3) + ')';
+        g.shadowColor = 'rgba(38, 122, 255, ' + (0.98 * glowA).toFixed(3) + ')';
+        g.shadowBlur = 24;
+        buildSegments();
+        g.fill();
+        g.restore();
+
+        g.save();
+        g.fillStyle = 'rgba(92, 205, 255, ' + (0.72 * glowA).toFixed(3) + ')';
+        g.shadowColor = 'rgba(72, 192, 255, ' + (0.95 * glowA).toFixed(3) + ')';
+        g.shadowBlur = 10;
+        buildSegments();
+        g.fill();
+        g.restore();
+      }
+
+      var cr = Math.round(lerp(250, 128, coolShift));
+      var cg = Math.round(lerp(254, 174, coolShift));
+      var cb = 255;
+      g.save();
+      g.fillStyle = 'rgba(' + cr + ',' + cg + ',' + cb + ',' + bladeA.toFixed(3) + ')';
+      g.shadowColor = 'rgba(' + Math.round(lerp(150, 68, coolShift)) + ',' + Math.round(lerp(232, 128, coolShift)) + ',255,' + (0.65 * Math.max(glowA, bladeA * 0.65)).toFixed(3) + ')';
+      g.shadowBlur = lerp(4.2, 4.5, coolShift);
+      buildSegments();
+      g.fill();
+      g.restore();
+    }
+
+    /* Layer 5: Outer Thin Diamond Frame + 4 Hollow Corner Rings */
+    var outR = sampleKeys(K_OUT_R, t);
+    var outA = sampleKeys(K_OUT_A, t);
+    if (outA > 0.005) {
+      var ringR = 2.3;
+      var inset = ringR * INV_SQRT2;
+      g.save();
+      g.strokeStyle = 'rgba(130, 196, 255, ' + outA.toFixed(3) + ')';
+      g.lineWidth = 1.05;
+      g.shadowColor = 'rgba(75, 165, 255, ' + (outA * 0.85).toFixed(3) + ')';
+      g.shadowBlur = 4.5;
+
+      g.beginPath();
+      g.moveTo(inset, -outR + inset);
+      g.lineTo(outR - inset, -inset);
+      g.moveTo(outR - inset, inset);
+      g.lineTo(inset, outR - inset);
+      g.moveTo(-inset, outR - inset);
+      g.lineTo(-outR + inset, inset);
+      g.moveTo(-outR + inset, -inset);
+      g.lineTo(-inset, -outR + inset);
+      g.stroke();
+
+      var verts = [[0, -outR], [outR, 0], [0, outR], [-outR, 0]];
+      for (var v = 0; v < 4; v++) {
+        g.beginPath();
+        g.arc(verts[v][0], verts[v][1], ringR, 0, Math.PI * 2);
+        g.stroke();
+      }
+      g.restore();
+    }
+
+    g.restore();
+  }
+
+  function ensureSprites(scale) {
+    if (bakeDpr === scale && coreAtlas) return;
+    var t0 = performance.now();
+    bakeDpr = scale;
+    dotSprite = bakeDotSprite(scale);
+    shardSpriteSmall = bakeShardSprite(scale, 3.5);
+    shardSpriteLarge = bakeShardSprite(scale, 5.5);
+
+    var atlasW = ATLAS_COLS * CELL;
+    var atlasH = ATLAS_ROWS * CELL;
+    var atlasObj = makeOffscreen(atlasW, atlasH, scale);
+    var g = atlasObj.ctx;
+
+    for (var f = 0; f < ATLAS_FRAMES; f++) {
+      var col = f % ATLAS_COLS;
+      var row = Math.floor(f / ATLAS_COLS);
+      var ox = col * CELL;
+      var oy = row * CELL;
+      g.save();
+      g.beginPath();
+      g.rect(ox, oy, CELL, CELL);
+      g.clip();
+      g.translate(ox + HALF_CELL, oy + HALF_CELL);
+      drawCoreLayers(g, f / ATLAS_FRAMES, scale);
+      g.restore();
+    }
+    coreAtlas = atlasObj.canvas;
+    lastBakeMs = performance.now() - t0;
+  }
+
+  function resize() {
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    viewW = window.innerWidth;
+    viewH = window.innerHeight;
+    canvas.width = Math.max(1, Math.round(viewW * dpr));
+    canvas.height = Math.max(1, Math.round(viewH * dpr));
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ensureSprites(dpr);
+  }
+  resize();
+  window.addEventListener('resize', resize);
+
+  function rand(a, b) {
+    return a + Math.random() * (b - a);
+  }
+
+  function createShards(useRef) {
+    if (useRef) {
+      return [
+        { x0: 12.6, y0: -50.0, dx: 1.5, dy: -5.5, size: 9.4,  birth: 0.00, peakA: 0.82 },
+        { x0: 32.0, y0: 48.0,  dx: 2.5, dy: 4.0,  size: 16.5, birth: 0.00, peakA: 0.40 },
+        { x0: 39.8, y0: -38.5, dx: 4.0, dy: -3.8, size: 7.4,  birth: 0.08, peakA: 0.74 },
+        { x0: 49.5, y0: -11.5, dx: 4.5, dy: -1.5, size: 13.8, birth: 0.08, peakA: 0.44 }
+      ];
+    }
+
+    var baseAngle = rand(0, Math.PI * 2);
+    var offsets = [-0.85, -0.25, 0.35, 1.45];
+    var sizes = [7.4, 8.8, 13.2, 15.8];
+    var alphas = [0.86, 0.82, 0.62, 0.55];
+    var births = [0.00, 0.08, 0.08, 0.00];
+
+    for (var s = sizes.length - 1; s > 0; s--) {
+      var j = Math.floor(Math.random() * (s + 1));
+      var tmpS = sizes[s]; sizes[s] = sizes[j]; sizes[j] = tmpS;
+      var tmpA = alphas[s]; alphas[s] = alphas[j]; alphas[j] = tmpA;
+    }
+
+    var shards = [];
+    for (var i = 0; i < 4; i++) {
+      var ang = baseAngle + offsets[i] + rand(-0.22, 0.22);
+      var r0 = rand(47, 57);
+      var drift = rand(4.5, 8.5);
+      shards.push({
+        x0: Math.cos(ang) * r0,
+        y0: Math.sin(ang) * r0,
+        dx: Math.cos(ang) * drift,
+        dy: Math.sin(ang) * drift,
+        size: sizes[i] * rand(0.92, 1.08),
+        birth: births[i],
+        peakA: alphas[i]
+      });
+    }
+    return shards;
+  }
+
+  /* Ultra-lean runtime draw: 5 drawImage blits per effect, zero shadowBlur/gradients */
+  function drawEffect(fx, t, isFrozen) {
+    var frameIdx = isFrozen
+      ? Math.min(ATLAS_FRAMES - 1, Math.round(t * ATLAS_FRAMES))
+      : Math.min(ATLAS_FRAMES - 1, Math.floor(t * ATLAS_FRAMES));
+    var col = frameIdx % ATLAS_COLS;
+    var row = (frameIdx / ATLAS_COLS) | 0;
+    var srcCell = CELL * bakeDpr;
+
+    ctx.globalAlpha = 1;
+    ctx.drawImage(
+      coreAtlas,
+      col * srcCell, row * srcCell, srcCell, srcCell,
+      fx.x - HALF_CELL, fx.y - HALF_CELL, CELL, CELL
+    );
+
+    var shardSrc = SHARD_SPRITE_SIZE * bakeDpr;
+    var spriteScaleBase = SHARD_SPRITE_SIZE / (SHARD_UNIT_R * 2);
+    for (var k = 0; k < fx.shards.length; k++) {
+      var sh = fx.shards[k];
+      if (t < sh.birth) continue;
+      var lt = (t - sh.birth) / (1 - sh.birth);
+      var popIn = smoothstep(0.00, 0.08, lt);
+      var fadeOut = 1 - smoothstep(0.42, 0.82, lt);
+      var shA = sh.peakA * popIn * fadeOut;
+      if (shA <= 0.008) continue;
+
+      var move = easeOutQuad(clamp01(lt / 0.78));
+      var sxPos = fx.x + sh.x0 + sh.dx * move;
+      var syPos = fx.y + sh.y0 + sh.dy * move;
+      var scale = lerp(0.80, 1.0, easeOutCubic(clamp01(lt / 0.12)));
+      var drawSize = sh.size * scale * 2 * spriteScaleBase;
+      var halfDraw = drawSize * 0.5;
+      var sprite = sh.size > 12 ? shardSpriteLarge : shardSpriteSmall;
+
+      ctx.globalAlpha = shA;
+      ctx.drawImage(
+        sprite,
+        0, 0, shardSrc, shardSrc,
+        sxPos - halfDraw, syPos - halfDraw, drawSize, drawSize
+      );
+    }
+  }
+
+  function renderFrame(now) {
+    ctx.clearRect(0, 0, viewW, viewH);
+
+    if (effects.length > 0) {
+      ctx.save();
+      ctx.globalCompositeOperation = 'lighter';
+
+      var writeIdx = 0;
+      for (var i = 0; i < effects.length; i++) {
+        var fx = effects[i];
+        var isFrozen = fx.frozenT !== null;
+        var t = isFrozen ? fx.frozenT : (now - fx.startTime) / DURATION;
+        if (t < 1) {
+          drawEffect(fx, clamp01(t), isFrozen);
+          effects[writeIdx++] = fx;
+        }
+      }
+      effects.length = writeIdx;
+
+      ctx.restore();
+    }
+
+    if (effects.length > 0 && !isFrozenMode) {
+      rafId = requestAnimationFrame(renderFrame);
+    } else {
+      rafId = 0;
+    }
+  }
+
+  function spawn(x, y, frozenT, useRef) {
+    if (effects.length >= MAX_ALIVE) {
+      effects.shift();
+    }
+    effects.push({
+      x: x,
+      y: y,
+      startTime: performance.now(),
+      frozenT: frozenT !== undefined ? frozenT : null,
+      shards: createShards(!!useRef)
+    });
+    if (frozenT !== undefined) {
+      renderFrame(performance.now());
+    } else if (!rafId) {
+      rafId = requestAnimationFrame(renderFrame);
+    }
+  }
+
+  var params = new URLSearchParams(window.location.search);
+  var tParam = params.get('t');
+  var isFrozenMode = tParam !== null;
+
+  if (params.get('bg') === 'transparent') {
+    document.body.classList.add('transparent-bg');
+  } else if (params.get('bg') === 'black') {
+    document.body.classList.add('black-bg');
+  }
+
+  document.addEventListener('pointerdown', function (e) {
+    if (e.pointerType === 'mouse' && e.button !== 0) return;
+    spawn(e.clientX, e.clientY);
+  }, { passive: true });
+
+  if (params.get('bench') === '1') {
+    var runBench = function () {
+      effects.length = 0;
+      var tStart = performance.now();
+      for (var i = 0; i < MAX_ALIVE; i++) {
+        effects.push({
+          x: 100 + (i % 4) * 140,
+          y: 100 + Math.floor(i / 4) * 120,
+          startTime: tStart - (i * 28),
+          frozenT: null,
+          shards: createShards(false)
+        });
+      }
+      var fStart = performance.now();
+      var frames = 120;
+      for (var f = 0; f < frames; f++) {
+        var simNow = tStart + (f % 10) * 16;
+        for (var j = 0; j < effects.length; j++) {
+          effects[j].startTime = simNow - ((j * 28) % 360);
+        }
+        renderFrame(simNow);
+      }
+      var avgFrameMs = (performance.now() - fStart) / frames;
+      renderFrame(tStart + DURATION + 500);
+      return {
+        bakeMs: Number(lastBakeMs.toFixed(2)),
+        avgFrameMs12Active: Number(avgFrameMs.toFixed(3)),
+        aliveAfterExpiry: effects.length
+      };
+    };
+    window.__fxBench = runBench;
+    document.documentElement.dataset.bench = JSON.stringify(runBench());
+  }
+
+  if (isFrozenMode) {
+    var tVal = clamp01(parseFloat(tParam) || 0);
+    var cxParam = params.get('cx');
+    var cyParam = params.get('cy');
+    var useRef = params.get('ref') === '1';
+    var renderFrozen = function () {
+      resize();
+      effects.length = 0;
+      var x = cxParam !== null ? parseFloat(cxParam) : viewW * 0.5;
+      var y = cyParam !== null ? parseFloat(cyParam) : viewH * 0.5;
+      spawn(x, y, tVal, useRef);
+    };
+    renderFrozen();
+    window.addEventListener('resize', renderFrozen);
+    window.addEventListener('load', renderFrozen);
+  }
+})();
+</script>
+</body>
+</html>

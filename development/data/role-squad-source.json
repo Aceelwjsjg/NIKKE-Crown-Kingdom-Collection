@@ -1,0 +1,4561 @@
+{
+  "source": "https://nikke-api.pages.dev/api/nikkes/:id?fields=resourceId,details.squad",
+  "fetchedAt": "2026-12-01T22:33:25.9843262Z",
+  "rosterCount": 207,
+  "characters": [
+    {
+      "characterId": 201001,
+      "resourceId": 10,
+      "squad": {
+        "id": 31,
+        "key": "Counters",
+        "iconResource": "icn_counters",
+        "name": {
+          "ko": "카운터스",
+          "en": "Counters",
+          "ja": "カウンターズ",
+          "zh-TW": "反擊部隊"
+        },
+        "description": {
+          "ko": "사관학교를 막 졸업한 신입 지휘관이 맡게 된 오합지졸 스쿼드.\n전초 기지에 머물며 여러 가지 작전을 수행한다.",
+          "en": "A ragtag squad led by a rookie Commander who just graduated from the military academy. \nStationed in the Outpost, they take on all manner of assignments.",
+          "ja": "士官学校を卒業したばかりの新人指揮官が\\n担当することになった寄せ集めの部隊。\n前哨基地で様々な作戦を遂行する。",
+          "zh-TW": "從軍校剛畢業的新任指揮官所承接的烏合之眾部隊。\n駐紮在前哨基地，執行著各種作戰任務。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 201101,
+      "resourceId": 11,
+      "squad": {
+        "id": 31,
+        "key": "Counters",
+        "iconResource": "icn_counters",
+        "name": {
+          "ko": "카운터스",
+          "en": "Counters",
+          "ja": "カウンターズ",
+          "zh-TW": "反擊部隊"
+        },
+        "description": {
+          "ko": "사관학교를 막 졸업한 신입 지휘관이 맡게 된 오합지졸 스쿼드.\n전초 기지에 머물며 여러 가지 작전을 수행한다.",
+          "en": "A ragtag squad led by a rookie Commander who just graduated from the military academy. \nStationed in the Outpost, they take on all manner of assignments.",
+          "ja": "士官学校を卒業したばかりの新人指揮官が\\n担当することになった寄せ集めの部隊。\n前哨基地で様々な作戦を遂行する。",
+          "zh-TW": "從軍校剛畢業的新任指揮官所承接的烏合之眾部隊。\n駐紮在前哨基地，執行著各種作戰任務。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 301201,
+      "resourceId": 12,
+      "squad": {
+        "id": 31,
+        "key": "Counters",
+        "iconResource": "icn_counters",
+        "name": {
+          "ko": "카운터스",
+          "en": "Counters",
+          "ja": "カウンターズ",
+          "zh-TW": "反擊部隊"
+        },
+        "description": {
+          "ko": "사관학교를 막 졸업한 신입 지휘관이 맡게 된 오합지졸 스쿼드.\n전초 기지에 머물며 여러 가지 작전을 수행한다.",
+          "en": "A ragtag squad led by a rookie Commander who just graduated from the military academy. \nStationed in the Outpost, they take on all manner of assignments.",
+          "ja": "士官学校を卒業したばかりの新人指揮官が\\n担当することになった寄せ集めの部隊。\n前哨基地で様々な作戦を遂行する。",
+          "zh-TW": "從軍校剛畢業的新任指揮官所承接的烏合之眾部隊。\n駐紮在前哨基地，執行著各種作戰任務。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 201401,
+      "resourceId": 14,
+      "squad": {
+        "id": 31,
+        "key": "Counters",
+        "iconResource": "icn_counters",
+        "name": {
+          "ko": "카운터스",
+          "en": "Counters",
+          "ja": "カウンターズ",
+          "zh-TW": "反擊部隊"
+        },
+        "description": {
+          "ko": "사관학교를 막 졸업한 신입 지휘관이 맡게 된 오합지졸 스쿼드.\n전초 기지에 머물며 여러 가지 작전을 수행한다.",
+          "en": "A ragtag squad led by a rookie Commander who just graduated from the military academy. \nStationed in the Outpost, they take on all manner of assignments.",
+          "ja": "士官学校を卒業したばかりの新人指揮官が\\n担当することになった寄せ集めの部隊。\n前哨基地で様々な作戦を遂行する。",
+          "zh-TW": "從軍校剛畢業的新任指揮官所承接的烏合之眾部隊。\n駐紮在前哨基地，執行著各種作戰任務。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 301501,
+      "resourceId": 15,
+      "squad": {
+        "id": 31,
+        "key": "Counters",
+        "iconResource": "icn_counters",
+        "name": {
+          "ko": "카운터스",
+          "en": "Counters",
+          "ja": "カウンターズ",
+          "zh-TW": "反擊部隊"
+        },
+        "description": {
+          "ko": "사관학교를 막 졸업한 신입 지휘관이 맡게 된 오합지졸 스쿼드.\n전초 기지에 머물며 여러 가지 작전을 수행한다.",
+          "en": "A ragtag squad led by a rookie Commander who just graduated from the military academy. \nStationed in the Outpost, they take on all manner of assignments.",
+          "ja": "士官学校を卒業したばかりの新人指揮官が\\n担当することになった寄せ集めの部隊。\n前哨基地で様々な作戦を遂行する。",
+          "zh-TW": "從軍校剛畢業的新任指揮官所承接的烏合之眾部隊。\n駐紮在前哨基地，執行著各種作戰任務。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 201601,
+      "resourceId": 16,
+      "squad": {
+        "id": 31,
+        "key": "Counters",
+        "iconResource": "icn_counters",
+        "name": {
+          "ko": "카운터스",
+          "en": "Counters",
+          "ja": "カウンターズ",
+          "zh-TW": "反擊部隊"
+        },
+        "description": {
+          "ko": "사관학교를 막 졸업한 신입 지휘관이 맡게 된 오합지졸 스쿼드.\n전초 기지에 머물며 여러 가지 작전을 수행한다.",
+          "en": "A ragtag squad led by a rookie Commander who just graduated from the military academy. \nStationed in the Outpost, they take on all manner of assignments.",
+          "ja": "士官学校を卒業したばかりの新人指揮官が\\n担当することになった寄せ集めの部隊。\n前哨基地で様々な作戦を遂行する。",
+          "zh-TW": "從軍校剛畢業的新任指揮官所承接的烏合之眾部隊。\n駐紮在前哨基地，執行著各種作戰任務。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 301701,
+      "resourceId": 17,
+      "squad": {
+        "id": 31,
+        "key": "Counters",
+        "iconResource": "icn_counters",
+        "name": {
+          "ko": "카운터스",
+          "en": "Counters",
+          "ja": "カウンターズ",
+          "zh-TW": "反擊部隊"
+        },
+        "description": {
+          "ko": "사관학교를 막 졸업한 신입 지휘관이 맡게 된 오합지졸 스쿼드.\n전초 기지에 머물며 여러 가지 작전을 수행한다.",
+          "en": "A ragtag squad led by a rookie Commander who just graduated from the military academy. \nStationed in the Outpost, they take on all manner of assignments.",
+          "ja": "士官学校を卒業したばかりの新人指揮官が\\n担当することになった寄せ集めの部隊。\n前哨基地で様々な作戦を遂行する。",
+          "zh-TW": "從軍校剛畢業的新任指揮官所承接的烏合之眾部隊。\n駐紮在前哨基地，執行著各種作戰任務。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 101801,
+      "resourceId": 18,
+      "squad": {
+        "id": 31,
+        "key": "Counters",
+        "iconResource": "icn_counters",
+        "name": {
+          "ko": "카운터스",
+          "en": "Counters",
+          "ja": "カウンターズ",
+          "zh-TW": "反擊部隊"
+        },
+        "description": {
+          "ko": "사관학교를 막 졸업한 신입 지휘관이 맡게 된 오합지졸 스쿼드.\n전초 기지에 머물며 여러 가지 작전을 수행한다.",
+          "en": "A ragtag squad led by a rookie Commander who just graduated from the military academy. \nStationed in the Outpost, they take on all manner of assignments.",
+          "ja": "士官学校を卒業したばかりの新人指揮官が\\n担当することになった寄せ集めの部隊。\n前哨基地で様々な作戦を遂行する。",
+          "zh-TW": "從軍校剛畢業的新任指揮官所承接的烏合之眾部隊。\n駐紮在前哨基地，執行著各種作戰任務。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 401901,
+      "resourceId": 19,
+      "squad": {
+        "id": 31,
+        "key": "Counters",
+        "iconResource": "icn_counters",
+        "name": {
+          "ko": "카운터스",
+          "en": "Counters",
+          "ja": "カウンターズ",
+          "zh-TW": "反擊部隊"
+        },
+        "description": {
+          "ko": "사관학교를 막 졸업한 신입 지휘관이 맡게 된 오합지졸 스쿼드.\n전초 기지에 머물며 여러 가지 작전을 수행한다.",
+          "en": "A ragtag squad led by a rookie Commander who just graduated from the military academy. \nStationed in the Outpost, they take on all manner of assignments.",
+          "ja": "士官学校を卒業したばかりの新人指揮官が\\n担当することになった寄せ集めの部隊。\n前哨基地で様々な作戦を遂行する。",
+          "zh-TW": "從軍校剛畢業的新任指揮官所承接的烏合之眾部隊。\n駐紮在前哨基地，執行著各種作戰任務。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 202001,
+      "resourceId": 20,
+      "squad": {
+        "id": 13,
+        "key": "Scouting",
+        "iconResource": "icn_scouting",
+        "name": {
+          "ko": "스카우팅",
+          "en": "The Scouts",
+          "ja": "スカウティング",
+          "zh-TW": "偵察者部隊"
+        },
+        "description": {
+          "ko": "지상 위협 감지 부대. \n임무 시 앞장서기 때문에 통신, 수색과 경계 등에 유능한 정찰 부대이다.",
+          "en": "A surface reconnaissance squad who always remains at the forefront on assignments.\nCommunication, reconnaissance, and remaining alert are their fortes.",
+          "ja": "地上の危険感知部隊。\n任務の際に先頭に立つため、通信や捜索、警戒などに有能な偵察部隊だ。",
+          "zh-TW": "偵察地面威脅的部隊。\n執行任務時往往都會打頭陣，因此擅長通訊、搜索與警戒等。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 202201,
+      "resourceId": 22,
+      "squad": {
+        "id": 13,
+        "key": "Scouting",
+        "iconResource": "icn_scouting",
+        "name": {
+          "ko": "스카우팅",
+          "en": "The Scouts",
+          "ja": "スカウティング",
+          "zh-TW": "偵察者部隊"
+        },
+        "description": {
+          "ko": "지상 위협 감지 부대. \n임무 시 앞장서기 때문에 통신, 수색과 경계 등에 유능한 정찰 부대이다.",
+          "en": "A surface reconnaissance squad who always remains at the forefront on assignments.\nCommunication, reconnaissance, and remaining alert are their fortes.",
+          "ja": "地上の危険感知部隊。\n任務の際に先頭に立つため、通信や捜索、警戒などに有能な偵察部隊だ。",
+          "zh-TW": "偵察地面威脅的部隊。\n執行任務時往往都會打頭陣，因此擅長通訊、搜索與警戒等。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 502301,
+      "resourceId": 23,
+      "squad": {
+        "id": 13,
+        "key": "Scouting",
+        "iconResource": "icn_scouting",
+        "name": {
+          "ko": "스카우팅",
+          "en": "The Scouts",
+          "ja": "スカウティング",
+          "zh-TW": "偵察者部隊"
+        },
+        "description": {
+          "ko": "지상 위협 감지 부대. \n임무 시 앞장서기 때문에 통신, 수색과 경계 등에 유능한 정찰 부대이다.",
+          "en": "A surface reconnaissance squad who always remains at the forefront on assignments.\nCommunication, reconnaissance, and remaining alert are their fortes.",
+          "ja": "地上の危険感知部隊。\n任務の際に先頭に立つため、通信や捜索、警戒などに有能な偵察部隊だ。",
+          "zh-TW": "偵察地面威脅的部隊。\n執行任務時往往都會打頭陣，因此擅長通訊、搜索與警戒等。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 203001,
+      "resourceId": 30,
+      "squad": {
+        "id": 14,
+        "key": "ACPU",
+        "iconResource": "icn_acpu",
+        "name": {
+          "ko": "A.C.P.U.",
+          "en": "A.C.P.U.",
+          "ja": "A.C.P.U.",
+          "zh-TW": "A.C.P.U."
+        },
+        "description": {
+          "ko": "기동 순찰 부대. \n방주 내 치안을 담당하고 있다. 대외적으로 니케라는 사실은 알려져 있지 않다.",
+          "en": "A mobile patrol squad that is responsible for keeping the peace in the Ark. \nEven so, the public is not aware that they are Nikkes.",
+          "ja": "機動巡察部隊。\nアーク内の治安を守っている。\\nニケだという事実は公には知られていない。",
+          "zh-TW": "機動巡邏部隊。\n負責方舟內的治安。一般人不知道她們是妮姬。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 203201,
+      "resourceId": 32,
+      "squad": {
+        "id": 14,
+        "key": "ACPU",
+        "iconResource": "icn_acpu",
+        "name": {
+          "ko": "A.C.P.U.",
+          "en": "A.C.P.U.",
+          "ja": "A.C.P.U.",
+          "zh-TW": "A.C.P.U."
+        },
+        "description": {
+          "ko": "기동 순찰 부대. \n방주 내 치안을 담당하고 있다. 대외적으로 니케라는 사실은 알려져 있지 않다.",
+          "en": "A mobile patrol squad that is responsible for keeping the peace in the Ark. \nEven so, the public is not aware that they are Nikkes.",
+          "ja": "機動巡察部隊。\nアーク内の治安を守っている。\\nニケだという事実は公には知られていない。",
+          "zh-TW": "機動巡邏部隊。\n負責方舟內的治安。一般人不知道她們是妮姬。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 203301,
+      "resourceId": 33,
+      "squad": {
+        "id": 14,
+        "key": "ACPU",
+        "iconResource": "icn_acpu",
+        "name": {
+          "ko": "A.C.P.U.",
+          "en": "A.C.P.U.",
+          "ja": "A.C.P.U.",
+          "zh-TW": "A.C.P.U."
+        },
+        "description": {
+          "ko": "기동 순찰 부대. \n방주 내 치안을 담당하고 있다. 대외적으로 니케라는 사실은 알려져 있지 않다.",
+          "en": "A mobile patrol squad that is responsible for keeping the peace in the Ark. \nEven so, the public is not aware that they are Nikkes.",
+          "ja": "機動巡察部隊。\nアーク内の治安を守っている。\\nニケだという事実は公には知られていない。",
+          "zh-TW": "機動巡邏部隊。\n負責方舟內的治安。一般人不知道她們是妮姬。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 204001,
+      "resourceId": 40,
+      "squad": {
+        "id": 22,
+        "key": "SiegePerilous",
+        "iconResource": "icn_siegeperilous",
+        "name": {
+          "ko": "시지 패러리스",
+          "en": "Perilous Siege",
+          "ja": "シージペリラス",
+          "zh-TW": "危險席部隊"
+        },
+        "description": {
+          "ko": "방주와 인류에게 해가 되는 [인간]을 암살하기 위해 만들어진 비밀 스쿼드.\n[저지스]라는 기관에 의해 타겟이 결정된 후, 담당 니케가 [사실]에 대한 조사를 해 암살 여부를 결정한다.\n만약, 담당 니케의 판단이 옳지 않을 경우, 해당 니케의 목숨으로 그 대가를 치른다.",
+          "en": "A clandestine squad of assassins who take out targets deemed a threat to the Ark and mankind.\nAfter an organization known as The Judges designates a target, the assigned Nikke first gathers intel on the target, then determines whether they are deserving of their punishment.\nAny error in judgment comes at the cost of that Nikke's life.",
+          "ja": "アークと人類に害を及ぼす「人間」を暗殺\nするために作られた秘密部隊。「ジャッジス」\nという機関によりターゲットが決められた後、\n担当ニケが「事実」に対する調査を行い、\nその後暗殺するかどうか決定される。\nもし担当ニケの判断が間違っていた場合、\nそのニケの命で償うことになっている。",
+          "zh-TW": "為暗殺對方舟與人類有害之「人」而組成的祕密部隊。\n首先，名為「審判者」的機構將鎖定目標，再指派妮姬對相關「事實」進行調查，決定是否進行暗殺。\n若指派的妮姬判斷錯誤，將會付出生命的代價。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 204101,
+      "resourceId": 41,
+      "squad": {
+        "id": 22,
+        "key": "SiegePerilous",
+        "iconResource": "icn_siegeperilous",
+        "name": {
+          "ko": "시지 패러리스",
+          "en": "Perilous Siege",
+          "ja": "シージペリラス",
+          "zh-TW": "危險席部隊"
+        },
+        "description": {
+          "ko": "방주와 인류에게 해가 되는 [인간]을 암살하기 위해 만들어진 비밀 스쿼드.\n[저지스]라는 기관에 의해 타겟이 결정된 후, 담당 니케가 [사실]에 대한 조사를 해 암살 여부를 결정한다.\n만약, 담당 니케의 판단이 옳지 않을 경우, 해당 니케의 목숨으로 그 대가를 치른다.",
+          "en": "A clandestine squad of assassins who take out targets deemed a threat to the Ark and mankind.\nAfter an organization known as The Judges designates a target, the assigned Nikke first gathers intel on the target, then determines whether they are deserving of their punishment.\nAny error in judgment comes at the cost of that Nikke's life.",
+          "ja": "アークと人類に害を及ぼす「人間」を暗殺\nするために作られた秘密部隊。「ジャッジス」\nという機関によりターゲットが決められた後、\n担当ニケが「事実」に対する調査を行い、\nその後暗殺するかどうか決定される。\nもし担当ニケの判断が間違っていた場合、\nそのニケの命で償うことになっている。",
+          "zh-TW": "為暗殺對方舟與人類有害之「人」而組成的祕密部隊。\n首先，名為「審判者」的機構將鎖定目標，再指派妮姬對相關「事實」進行調查，決定是否進行暗殺。\n若指派的妮姬判斷錯誤，將會付出生命的代價。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 204301,
+      "resourceId": 43,
+      "squad": {
+        "id": 22,
+        "key": "SiegePerilous",
+        "iconResource": "icn_siegeperilous",
+        "name": {
+          "ko": "시지 패러리스",
+          "en": "Perilous Siege",
+          "ja": "シージペリラス",
+          "zh-TW": "危險席部隊"
+        },
+        "description": {
+          "ko": "방주와 인류에게 해가 되는 [인간]을 암살하기 위해 만들어진 비밀 스쿼드.\n[저지스]라는 기관에 의해 타겟이 결정된 후, 담당 니케가 [사실]에 대한 조사를 해 암살 여부를 결정한다.\n만약, 담당 니케의 판단이 옳지 않을 경우, 해당 니케의 목숨으로 그 대가를 치른다.",
+          "en": "A clandestine squad of assassins who take out targets deemed a threat to the Ark and mankind.\nAfter an organization known as The Judges designates a target, the assigned Nikke first gathers intel on the target, then determines whether they are deserving of their punishment.\nAny error in judgment comes at the cost of that Nikke's life.",
+          "ja": "アークと人類に害を及ぼす「人間」を暗殺\nするために作られた秘密部隊。「ジャッジス」\nという機関によりターゲットが決められた後、\n担当ニケが「事実」に対する調査を行い、\nその後暗殺するかどうか決定される。\nもし担当ニケの判断が間違っていた場合、\nそのニケの命で償うことになっている。",
+          "zh-TW": "為暗殺對方舟與人類有害之「人」而組成的祕密部隊。\n首先，名為「審判者」的機構將鎖定目標，再指派妮姬對相關「事實」進行調查，決定是否進行暗殺。\n若指派的妮姬判斷錯誤，將會付出生命的代價。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 306001,
+      "resourceId": 60,
+      "squad": {
+        "id": 33,
+        "key": "LittleCannon",
+        "iconResource": "icn_littlecannon",
+        "name": {
+          "ko": "리틀 캐논",
+          "en": "The Carronades",
+          "ja": "リトルキャノン",
+          "zh-TW": "小加農炮部隊"
+        },
+        "description": {
+          "ko": "강한 화력을 자랑하는 포병대. \n랩쳐들로부터 시설을 확보하고 안전이 확인되면 본부에 알리는 역할을 맡고 있다.",
+          "en": "An artillery unit that always goes in guns blazing.\nThey are responsible for reclaiming any facilities occupied by Raptures. Once the coast is clear, they then report back to HQ.",
+          "ja": "強い火力を誇る砲兵隊。\nラプチャーたちから施設を守り、安全が確認されたら本部に伝える役割を担っている。",
+          "zh-TW": "具有超強火力的炮兵隊。\n負責保護設施免遭萊徹破壞，一旦確認設施安全，即刻向總部報告。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 306101,
+      "resourceId": 61,
+      "squad": {
+        "id": 33,
+        "key": "LittleCannon",
+        "iconResource": "icn_littlecannon",
+        "name": {
+          "ko": "리틀 캐논",
+          "en": "The Carronades",
+          "ja": "リトルキャノン",
+          "zh-TW": "小加農炮部隊"
+        },
+        "description": {
+          "ko": "강한 화력을 자랑하는 포병대. \n랩쳐들로부터 시설을 확보하고 안전이 확인되면 본부에 알리는 역할을 맡고 있다.",
+          "en": "An artillery unit that always goes in guns blazing.\nThey are responsible for reclaiming any facilities occupied by Raptures. Once the coast is clear, they then report back to HQ.",
+          "ja": "強い火力を誇る砲兵隊。\nラプチャーたちから施設を守り、安全が確認されたら本部に伝える役割を担っている。",
+          "zh-TW": "具有超強火力的炮兵隊。\n負責保護設施免遭萊徹破壞，一旦確認設施安全，即刻向總部報告。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 306201,
+      "resourceId": 62,
+      "squad": {
+        "id": 33,
+        "key": "LittleCannon",
+        "iconResource": "icn_littlecannon",
+        "name": {
+          "ko": "리틀 캐논",
+          "en": "The Carronades",
+          "ja": "リトルキャノン",
+          "zh-TW": "小加農炮部隊"
+        },
+        "description": {
+          "ko": "강한 화력을 자랑하는 포병대. \n랩쳐들로부터 시설을 확보하고 안전이 확인되면 본부에 알리는 역할을 맡고 있다.",
+          "en": "An artillery unit that always goes in guns blazing.\nThey are responsible for reclaiming any facilities occupied by Raptures. Once the coast is clear, they then report back to HQ.",
+          "ja": "強い火力を誇る砲兵隊。\nラプチャーたちから施設を守り、安全が確認されたら本部に伝える役割を担っている。",
+          "zh-TW": "具有超強火力的炮兵隊。\n負責保護設施免遭萊徹破壞，一旦確認設施安全，即刻向總部報告。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 306301,
+      "resourceId": 63,
+      "squad": {
+        "id": 33,
+        "key": "LittleCannon",
+        "iconResource": "icn_littlecannon",
+        "name": {
+          "ko": "리틀 캐논",
+          "en": "The Carronades",
+          "ja": "リトルキャノン",
+          "zh-TW": "小加農炮部隊"
+        },
+        "description": {
+          "ko": "강한 화력을 자랑하는 포병대. \n랩쳐들로부터 시설을 확보하고 안전이 확인되면 본부에 알리는 역할을 맡고 있다.",
+          "en": "An artillery unit that always goes in guns blazing.\nThey are responsible for reclaiming any facilities occupied by Raptures. Once the coast is clear, they then report back to HQ.",
+          "ja": "強い火力を誇る砲兵隊。\nラプチャーたちから施設を守り、安全が確認されたら本部に伝える役割を担っている。",
+          "zh-TW": "具有超強火力的炮兵隊。\n負責保護設施免遭萊徹破壞，一旦確認設施安全，即刻向總部報告。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 207001,
+      "resourceId": 70,
+      "squad": {
+        "id": 15,
+        "key": "InfinityRail",
+        "iconResource": "icn_infinityrail",
+        "name": {
+          "ko": "인피니티 레일",
+          "en": "Infinity Rail",
+          "ja": "インフィニティレール",
+          "zh-TW": "無限軌道部隊"
+        },
+        "description": {
+          "ko": "방주 내 철도 운용 부서.\n열차 호위는 물론 열차의 운행 및 수리 또한 맡고 있다.",
+          "en": "The railroad unit of the Ark.\nOperating and maintaining the train are their main responsibilities, along with the occasional repairs.",
+          "ja": "アーク内の鉄道運用部署。\n列車の護衛だけでなく、\n列車の運行と修理も担当している。",
+          "zh-TW": "方舟內的鐵路應用部門。\n負責保護列車、運行及維修的任務。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 207101,
+      "resourceId": 71,
+      "squad": {
+        "id": 15,
+        "key": "InfinityRail",
+        "iconResource": "icn_infinityrail",
+        "name": {
+          "ko": "인피니티 레일",
+          "en": "Infinity Rail",
+          "ja": "インフィニティレール",
+          "zh-TW": "無限軌道部隊"
+        },
+        "description": {
+          "ko": "방주 내 철도 운용 부서.\n열차 호위는 물론 열차의 운행 및 수리 또한 맡고 있다.",
+          "en": "The railroad unit of the Ark.\nOperating and maintaining the train are their main responsibilities, along with the occasional repairs.",
+          "ja": "アーク内の鉄道運用部署。\n列車の護衛だけでなく、\n列車の運行と修理も担当している。",
+          "zh-TW": "方舟內的鐵路應用部門。\n負責保護列車、運行及維修的任務。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 207201,
+      "resourceId": 72,
+      "squad": {
+        "id": 15,
+        "key": "InfinityRail",
+        "iconResource": "icn_infinityrail",
+        "name": {
+          "ko": "인피니티 레일",
+          "en": "Infinity Rail",
+          "ja": "インフィニティレール",
+          "zh-TW": "無限軌道部隊"
+        },
+        "description": {
+          "ko": "방주 내 철도 운용 부서.\n열차 호위는 물론 열차의 운행 및 수리 또한 맡고 있다.",
+          "en": "The railroad unit of the Ark.\nOperating and maintaining the train are their main responsibilities, along with the occasional repairs.",
+          "ja": "アーク内の鉄道運用部署。\n列車の護衛だけでなく、\n列車の運行と修理も担当している。",
+          "zh-TW": "方舟內的鐵路應用部門。\n負責保護列車、運行及維修的任務。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 207301,
+      "resourceId": 73,
+      "squad": {
+        "id": 15,
+        "key": "InfinityRail",
+        "iconResource": "icn_infinityrail",
+        "name": {
+          "ko": "인피니티 레일",
+          "en": "Infinity Rail",
+          "ja": "インフィニティレール",
+          "zh-TW": "無限軌道部隊"
+        },
+        "description": {
+          "ko": "방주 내 철도 운용 부서.\n열차 호위는 물론 열차의 운행 및 수리 또한 맡고 있다.",
+          "en": "The railroad unit of the Ark.\nOperating and maintaining the train are their main responsibilities, along with the occasional repairs.",
+          "ja": "アーク内の鉄道運用部署。\n列車の護衛だけでなく、\n列車の運行と修理も担当している。",
+          "zh-TW": "方舟內的鐵路應用部門。\n負責保護列車、運行及維修的任務。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 207401,
+      "resourceId": 74,
+      "squad": {
+        "id": 15,
+        "key": "InfinityRail",
+        "iconResource": "icn_infinityrail",
+        "name": {
+          "ko": "인피니티 레일",
+          "en": "Infinity Rail",
+          "ja": "インフィニティレール",
+          "zh-TW": "無限軌道部隊"
+        },
+        "description": {
+          "ko": "방주 내 철도 운용 부서.\n열차 호위는 물론 열차의 운행 및 수리 또한 맡고 있다.",
+          "en": "The railroad unit of the Ark.\nOperating and maintaining the train are their main responsibilities, along with the occasional repairs.",
+          "ja": "アーク内の鉄道運用部署。\n列車の護衛だけでなく、\n列車の運行と修理も担当している。",
+          "zh-TW": "方舟內的鐵路應用部門。\n負責保護列車、運行及維修的任務。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 207501,
+      "resourceId": 75,
+      "squad": {
+        "id": 15,
+        "key": "InfinityRail",
+        "iconResource": "icn_infinityrail",
+        "name": {
+          "ko": "인피니티 레일",
+          "en": "Infinity Rail",
+          "ja": "インフィニティレール",
+          "zh-TW": "無限軌道部隊"
+        },
+        "description": {
+          "ko": "방주 내 철도 운용 부서.\n열차 호위는 물론 열차의 운행 및 수리 또한 맡고 있다.",
+          "en": "The railroad unit of the Ark.\nOperating and maintaining the train are their main responsibilities, along with the occasional repairs.",
+          "ja": "アーク内の鉄道運用部署。\n列車の護衛だけでなく、\n列車の運行と修理も担当している。",
+          "zh-TW": "方舟內的鐵路應用部門。\n負責保護列車、運行及維修的任務。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 108001,
+      "resourceId": 80,
+      "squad": {
+        "id": 9,
+        "key": "MightyTools",
+        "iconResource": "icn_mightytools",
+        "name": {
+          "ko": "마이티 툴즈",
+          "en": "Mighty Tools",
+          "ja": "マイティツールズ",
+          "zh-TW": "非凡工具部隊"
+        },
+        "description": {
+          "ko": "건설 지원 부대.\n방주 내 어떤 건설 현장도 마다하지 않고 지원을 나가 만능 일꾼 스쿼드라고도 불린다.",
+          "en": "A construction support unit that is also referred to as Almighty Workers. \nThey will provide assistance in virtually every construction site inside Ark.",
+          "ja": "建設支援部隊。\nアーク内のいかなる建設現場でも拒まず支援する、\\n万能な働き手部隊だと言われている。",
+          "zh-TW": "建設支援部隊。\n方舟內的任何建設現場都有她們的身影，被稱為萬能工作部隊。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 108201,
+      "resourceId": 82,
+      "squad": {
+        "id": 9,
+        "key": "MightyTools",
+        "iconResource": "icn_mightytools",
+        "name": {
+          "ko": "마이티 툴즈",
+          "en": "Mighty Tools",
+          "ja": "マイティツールズ",
+          "zh-TW": "非凡工具部隊"
+        },
+        "description": {
+          "ko": "건설 지원 부대.\n방주 내 어떤 건설 현장도 마다하지 않고 지원을 나가 만능 일꾼 스쿼드라고도 불린다.",
+          "en": "A construction support unit that is also referred to as Almighty Workers. \nThey will provide assistance in virtually every construction site inside Ark.",
+          "ja": "建設支援部隊。\nアーク内のいかなる建設現場でも拒まず支援する、\\n万能な働き手部隊だと言われている。",
+          "zh-TW": "建設支援部隊。\n方舟內的任何建設現場都有她們的身影，被稱為萬能工作部隊。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 209001,
+      "resourceId": 90,
+      "squad": {
+        "id": 5,
+        "key": "Absolute",
+        "iconResource": "icn_absolut",
+        "name": {
+          "ko": "앱솔루트",
+          "en": "Absolute",
+          "ja": "アブソルート",
+          "zh-TW": "特種部隊"
+        },
+        "description": {
+          "ko": "엘리시온 최강의 스쿼드. 대타격부대의 전설이자 베테랑 중의 베테랑이다. 한 번도 소속 니케가 파괴된 채로 귀환한 적이 없어, 기적의 스쿼드라고도 불린다.",
+          "en": "The strongest squad Elysion has to offer possesses the finest weaponry and most extensive experience. They are also called the Miracle Squad because not a single hair is out of place upon their return from any assignment.",
+          "ja": "エリシオン最強の部隊。\\n伝説であり、ベテラン中のベテラン。\\n所属ニケが破壊されたまま帰還したことは\\n一度もなく、奇跡の部隊と言われている。",
+          "zh-TW": "極樂淨土的最強部隊。戰鬥部隊中的傳奇，成員都是高手中的高手。每次從任務歸來時，成員的妮姬總是完好無損，因此也被稱為奇蹟部隊。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 209101,
+      "resourceId": 91,
+      "squad": {
+        "id": 5,
+        "key": "Absolute",
+        "iconResource": "icn_absolut",
+        "name": {
+          "ko": "앱솔루트",
+          "en": "Absolute",
+          "ja": "アブソルート",
+          "zh-TW": "特種部隊"
+        },
+        "description": {
+          "ko": "엘리시온 최강의 스쿼드. 대타격부대의 전설이자 베테랑 중의 베테랑이다. 한 번도 소속 니케가 파괴된 채로 귀환한 적이 없어, 기적의 스쿼드라고도 불린다.",
+          "en": "The strongest squad Elysion has to offer possesses the finest weaponry and most extensive experience. They are also called the Miracle Squad because not a single hair is out of place upon their return from any assignment.",
+          "ja": "エリシオン最強の部隊。\\n伝説であり、ベテラン中のベテラン。\\n所属ニケが破壊されたまま帰還したことは\\n一度もなく、奇跡の部隊と言われている。",
+          "zh-TW": "極樂淨土的最強部隊。戰鬥部隊中的傳奇，成員都是高手中的高手。每次從任務歸來時，成員的妮姬總是完好無損，因此也被稱為奇蹟部隊。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 209201,
+      "resourceId": 92,
+      "squad": {
+        "id": 5,
+        "key": "Absolute",
+        "iconResource": "icn_absolut",
+        "name": {
+          "ko": "앱솔루트",
+          "en": "Absolute",
+          "ja": "アブソルート",
+          "zh-TW": "特種部隊"
+        },
+        "description": {
+          "ko": "엘리시온 최강의 스쿼드. 대타격부대의 전설이자 베테랑 중의 베테랑이다. 한 번도 소속 니케가 파괴된 채로 귀환한 적이 없어, 기적의 스쿼드라고도 불린다.",
+          "en": "The strongest squad Elysion has to offer possesses the finest weaponry and most extensive experience. They are also called the Miracle Squad because not a single hair is out of place upon their return from any assignment.",
+          "ja": "エリシオン最強の部隊。\\n伝説であり、ベテラン中のベテラン。\\n所属ニケが破壊されたまま帰還したことは\\n一度もなく、奇跡の部隊と言われている。",
+          "zh-TW": "極樂淨土的最強部隊。戰鬥部隊中的傳奇，成員都是高手中的高手。每次從任務歸來時，成員的妮姬總是完好無損，因此也被稱為奇蹟部隊。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 209301,
+      "resourceId": 93,
+      "squad": {
+        "id": 5,
+        "key": "Absolute",
+        "iconResource": "icn_absolut",
+        "name": {
+          "ko": "앱솔루트",
+          "en": "Absolute",
+          "ja": "アブソルート",
+          "zh-TW": "特種部隊"
+        },
+        "description": {
+          "ko": "엘리시온 최강의 스쿼드. 대타격부대의 전설이자 베테랑 중의 베테랑이다. 한 번도 소속 니케가 파괴된 채로 귀환한 적이 없어, 기적의 스쿼드라고도 불린다.",
+          "en": "The strongest squad Elysion has to offer possesses the finest weaponry and most extensive experience. They are also called the Miracle Squad because not a single hair is out of place upon their return from any assignment.",
+          "ja": "エリシオン最強の部隊。\\n伝説であり、ベテラン中のベテラン。\\n所属ニケが破壊されたまま帰還したことは\\n一度もなく、奇跡の部隊と言われている。",
+          "zh-TW": "極樂淨土的最強部隊。戰鬥部隊中的傳奇，成員都是高手中的高手。每次從任務歸來時，成員的妮姬總是完好無損，因此也被稱為奇蹟部隊。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 209401,
+      "resourceId": 94,
+      "squad": {
+        "id": 5,
+        "key": "Absolute",
+        "iconResource": "icn_absolut",
+        "name": {
+          "ko": "앱솔루트",
+          "en": "Absolute",
+          "ja": "アブソルート",
+          "zh-TW": "特種部隊"
+        },
+        "description": {
+          "ko": "엘리시온 최강의 스쿼드. 대타격부대의 전설이자 베테랑 중의 베테랑이다. 한 번도 소속 니케가 파괴된 채로 귀환한 적이 없어, 기적의 스쿼드라고도 불린다.",
+          "en": "The strongest squad Elysion has to offer possesses the finest weaponry and most extensive experience. They are also called the Miracle Squad because not a single hair is out of place upon their return from any assignment.",
+          "ja": "エリシオン最強の部隊。\\n伝説であり、ベテラン中のベテラン。\\n所属ニケが破壊されたまま帰還したことは\\n一度もなく、奇跡の部隊と言われている。",
+          "zh-TW": "極樂淨土的最強部隊。戰鬥部隊中的傳奇，成員都是高手中的高手。每次從任務歸來時，成員的妮姬總是完好無損，因此也被稱為奇蹟部隊。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 209501,
+      "resourceId": 95,
+      "squad": {
+        "id": 5,
+        "key": "Absolute",
+        "iconResource": "icn_absolut",
+        "name": {
+          "ko": "앱솔루트",
+          "en": "Absolute",
+          "ja": "アブソルート",
+          "zh-TW": "特種部隊"
+        },
+        "description": {
+          "ko": "엘리시온 최강의 스쿼드. 대타격부대의 전설이자 베테랑 중의 베테랑이다. 한 번도 소속 니케가 파괴된 채로 귀환한 적이 없어, 기적의 스쿼드라고도 불린다.",
+          "en": "The strongest squad Elysion has to offer possesses the finest weaponry and most extensive experience. They are also called the Miracle Squad because not a single hair is out of place upon their return from any assignment.",
+          "ja": "エリシオン最強の部隊。\\n伝説であり、ベテラン中のベテラン。\\n所属ニケが破壊されたまま帰還したことは\\n一度もなく、奇跡の部隊と言われている。",
+          "zh-TW": "極樂淨土的最強部隊。戰鬥部隊中的傳奇，成員都是高手中的高手。每次從任務歸來時，成員的妮姬總是完好無損，因此也被稱為奇蹟部隊。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 110001,
+      "resourceId": 100,
+      "squad": {
+        "id": 1,
+        "key": "Matis",
+        "iconResource": "icn_matis",
+        "name": {
+          "ko": "메티스",
+          "en": "Matis",
+          "ja": "メティス",
+          "zh-TW": "墨提斯部隊"
+        },
+        "description": {
+          "ko": "오직 전투를 위해 만들어진 대타격부대.\n미실리스 최고의 기술력을 담아낸 니케들로, 세간에서 히어로로 불려진다.",
+          "en": "An elite squad explicitly created for battle. \nThese Nikkes are built with the most advanced tech in Missilis and are referred to as heroes by the public.",
+          "ja": "戦闘のためだけに作られた部隊。\nミシリス最高の技術力を集結させたニケたちで、\\n世間ではヒーローと呼ばれている。",
+          "zh-TW": "只為戰鬥而生的高戰力部隊。\n是凝聚了米西利斯尖端技術的一群妮姬，人們稱其為英雄。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 110101,
+      "resourceId": 101,
+      "squad": {
+        "id": 1,
+        "key": "Matis",
+        "iconResource": "icn_matis",
+        "name": {
+          "ko": "메티스",
+          "en": "Matis",
+          "ja": "メティス",
+          "zh-TW": "墨提斯部隊"
+        },
+        "description": {
+          "ko": "오직 전투를 위해 만들어진 대타격부대.\n미실리스 최고의 기술력을 담아낸 니케들로, 세간에서 히어로로 불려진다.",
+          "en": "An elite squad explicitly created for battle. \nThese Nikkes are built with the most advanced tech in Missilis and are referred to as heroes by the public.",
+          "ja": "戦闘のためだけに作られた部隊。\nミシリス最高の技術力を集結させたニケたちで、\\n世間ではヒーローと呼ばれている。",
+          "zh-TW": "只為戰鬥而生的高戰力部隊。\n是凝聚了米西利斯尖端技術的一群妮姬，人們稱其為英雄。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 110201,
+      "resourceId": 102,
+      "squad": {
+        "id": 1,
+        "key": "Matis",
+        "iconResource": "icn_matis",
+        "name": {
+          "ko": "메티스",
+          "en": "Matis",
+          "ja": "メティス",
+          "zh-TW": "墨提斯部隊"
+        },
+        "description": {
+          "ko": "오직 전투를 위해 만들어진 대타격부대.\n미실리스 최고의 기술력을 담아낸 니케들로, 세간에서 히어로로 불려진다.",
+          "en": "An elite squad explicitly created for battle. \nThese Nikkes are built with the most advanced tech in Missilis and are referred to as heroes by the public.",
+          "ja": "戦闘のためだけに作られた部隊。\nミシリス最高の技術力を集結させたニケたちで、\\n世間ではヒーローと呼ばれている。",
+          "zh-TW": "只為戰鬥而生的高戰力部隊。\n是凝聚了米西利斯尖端技術的一群妮姬，人們稱其為英雄。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 110301,
+      "resourceId": 103,
+      "squad": {
+        "id": 1,
+        "key": "Matis",
+        "iconResource": "icn_matis",
+        "name": {
+          "ko": "메티스",
+          "en": "Matis",
+          "ja": "メティス",
+          "zh-TW": "墨提斯部隊"
+        },
+        "description": {
+          "ko": "오직 전투를 위해 만들어진 대타격부대.\n미실리스 최고의 기술력을 담아낸 니케들로, 세간에서 히어로로 불려진다.",
+          "en": "An elite squad explicitly created for battle. \nThese Nikkes are built with the most advanced tech in Missilis and are referred to as heroes by the public.",
+          "ja": "戦闘のためだけに作られた部隊。\nミシリス最高の技術力を集結させたニケたちで、\\n世間ではヒーローと呼ばれている。",
+          "zh-TW": "只為戰鬥而生的高戰力部隊。\n是凝聚了米西利斯尖端技術的一群妮姬，人們稱其為英雄。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 110401,
+      "resourceId": 104,
+      "squad": {
+        "id": 1,
+        "key": "Matis",
+        "iconResource": "icn_matis",
+        "name": {
+          "ko": "메티스",
+          "en": "Matis",
+          "ja": "メティス",
+          "zh-TW": "墨提斯部隊"
+        },
+        "description": {
+          "ko": "오직 전투를 위해 만들어진 대타격부대.\n미실리스 최고의 기술력을 담아낸 니케들로, 세간에서 히어로로 불려진다.",
+          "en": "An elite squad explicitly created for battle. \nThese Nikkes are built with the most advanced tech in Missilis and are referred to as heroes by the public.",
+          "ja": "戦闘のためだけに作られた部隊。\nミシリス最高の技術力を集結させたニケたちで、\\n世間ではヒーローと呼ばれている。",
+          "zh-TW": "只為戰鬥而生的高戰力部隊。\n是凝聚了米西利斯尖端技術的一群妮姬，人們稱其為英雄。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 110501,
+      "resourceId": 105,
+      "squad": {
+        "id": 1,
+        "key": "Matis",
+        "iconResource": "icn_matis",
+        "name": {
+          "ko": "메티스",
+          "en": "Matis",
+          "ja": "メティス",
+          "zh-TW": "墨提斯部隊"
+        },
+        "description": {
+          "ko": "오직 전투를 위해 만들어진 대타격부대.\n미실리스 최고의 기술력을 담아낸 니케들로, 세간에서 히어로로 불려진다.",
+          "en": "An elite squad explicitly created for battle. \nThese Nikkes are built with the most advanced tech in Missilis and are referred to as heroes by the public.",
+          "ja": "戦闘のためだけに作られた部隊。\nミシリス最高の技術力を集結させたニケたちで、\\n世間ではヒーローと呼ばれている。",
+          "zh-TW": "只為戰鬥而生的高戰力部隊。\n是凝聚了米西利斯尖端技術的一群妮姬，人們稱其為英雄。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 111001,
+      "resourceId": 110,
+      "squad": {
+        "id": 16,
+        "key": "Exotic",
+        "iconResource": "icn_exotic",
+        "name": {
+          "ko": "이그조틱",
+          "en": "Exotic",
+          "ja": "エキゾチック",
+          "zh-TW": "外來者部隊"
+        },
+        "description": {
+          "ko": "방주의 외곽, 빈민가인 아우터 림 출신으로 구성된 갱 스쿼드. 구성원 모두가 목에 초커를 착용하고 있다. 유사시 내장된 폭탄을 터뜨리기 위해서다. \n공식적으로는 중앙 첩보 관리실 소속이다.",
+          "en": "A Nikke squad composed of ruffians from the slums at the outskirts of the Ark, the Outer Rim. As a contingency plan, all members must wear a choker that will self-destruct if deemed necessary.",
+          "ja": "アークの外縁部、貧民街である\\nアウターリム出身者で構成されたギャング部隊。\\n構成員全員が首にチョーカーをつけている。\\nもしもの際に内蔵された爆弾を爆発させるためだ。\n公式には中央諜報管理室所属となっている。",
+          "zh-TW": "由方舟的郊外——貧民窟外緣區人員組成的地下部隊。所有成員均佩戴項圈。一旦失手，就會引爆其內藏的炸彈。\n根據官方說法，她們隸屬於中央情報管理室。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 111101,
+      "resourceId": 111,
+      "squad": {
+        "id": 16,
+        "key": "Exotic",
+        "iconResource": "icn_exotic",
+        "name": {
+          "ko": "이그조틱",
+          "en": "Exotic",
+          "ja": "エキゾチック",
+          "zh-TW": "外來者部隊"
+        },
+        "description": {
+          "ko": "방주의 외곽, 빈민가인 아우터 림 출신으로 구성된 갱 스쿼드. 구성원 모두가 목에 초커를 착용하고 있다. 유사시 내장된 폭탄을 터뜨리기 위해서다. \n공식적으로는 중앙 첩보 관리실 소속이다.",
+          "en": "A Nikke squad composed of ruffians from the slums at the outskirts of the Ark, the Outer Rim. As a contingency plan, all members must wear a choker that will self-destruct if deemed necessary.",
+          "ja": "アークの外縁部、貧民街である\\nアウターリム出身者で構成されたギャング部隊。\\n構成員全員が首にチョーカーをつけている。\\nもしもの際に内蔵された爆弾を爆発させるためだ。\n公式には中央諜報管理室所属となっている。",
+          "zh-TW": "由方舟的郊外——貧民窟外緣區人員組成的地下部隊。所有成員均佩戴項圈。一旦失手，就會引爆其內藏的炸彈。\n根據官方說法，她們隸屬於中央情報管理室。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 311201,
+      "resourceId": 112,
+      "squad": {
+        "id": 16,
+        "key": "Exotic",
+        "iconResource": "icn_exotic",
+        "name": {
+          "ko": "이그조틱",
+          "en": "Exotic",
+          "ja": "エキゾチック",
+          "zh-TW": "外來者部隊"
+        },
+        "description": {
+          "ko": "방주의 외곽, 빈민가인 아우터 림 출신으로 구성된 갱 스쿼드. 구성원 모두가 목에 초커를 착용하고 있다. 유사시 내장된 폭탄을 터뜨리기 위해서다. \n공식적으로는 중앙 첩보 관리실 소속이다.",
+          "en": "A Nikke squad composed of ruffians from the slums at the outskirts of the Ark, the Outer Rim. As a contingency plan, all members must wear a choker that will self-destruct if deemed necessary.",
+          "ja": "アークの外縁部、貧民街である\\nアウターリム出身者で構成されたギャング部隊。\\n構成員全員が首にチョーカーをつけている。\\nもしもの際に内蔵された爆弾を爆発させるためだ。\n公式には中央諜報管理室所属となっている。",
+          "zh-TW": "由方舟的郊外——貧民窟外緣區人員組成的地下部隊。所有成員均佩戴項圈。一旦失手，就會引爆其內藏的炸彈。\n根據官方說法，她們隸屬於中央情報管理室。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 211301,
+      "resourceId": 113,
+      "squad": {
+        "id": 16,
+        "key": "Exotic",
+        "iconResource": "icn_exotic",
+        "name": {
+          "ko": "이그조틱",
+          "en": "Exotic",
+          "ja": "エキゾチック",
+          "zh-TW": "外來者部隊"
+        },
+        "description": {
+          "ko": "방주의 외곽, 빈민가인 아우터 림 출신으로 구성된 갱 스쿼드. 구성원 모두가 목에 초커를 착용하고 있다. 유사시 내장된 폭탄을 터뜨리기 위해서다. \n공식적으로는 중앙 첩보 관리실 소속이다.",
+          "en": "A Nikke squad composed of ruffians from the slums at the outskirts of the Ark, the Outer Rim. As a contingency plan, all members must wear a choker that will self-destruct if deemed necessary.",
+          "ja": "アークの外縁部、貧民街である\\nアウターリム出身者で構成されたギャング部隊。\\n構成員全員が首にチョーカーをつけている。\\nもしもの際に内蔵された爆弾を爆発させるためだ。\n公式には中央諜報管理室所属となっている。",
+          "zh-TW": "由方舟的郊外——貧民窟外緣區人員組成的地下部隊。所有成員均佩戴項圈。一旦失手，就會引爆其內藏的炸彈。\n根據官方說法，她們隸屬於中央情報管理室。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 112001,
+      "resourceId": 120,
+      "squad": {
+        "id": 32,
+        "key": "RecallRelease",
+        "iconResource": "icn_recallrelease",
+        "name": {
+          "ko": "리콜&릴리즈",
+          "en": "Recall & Release",
+          "ja": "リコール＆リリーズ",
+          "zh-TW": "召回釋放部隊"
+        },
+        "description": {
+          "ko": "기억 제어실 소속. \n니케의 기억은 어디까지 다뤄질 수 있는가를 확인하기 위해 만들어졌다. 소속 니케는 주기적으로 기억 소거를 받고 있다.",
+          "en": "A squad that is part of the memory control lab. \nThey were formed in order to study how a Nikke's memory can be controlled. More often than not, Nikkes who are sent there have their memories erased.",
+          "ja": "記憶制御室所属。\nニケの記憶をどこまで扱えるのか\\n確認するために作られた。\\n所属ニケは周期的に記憶を消去されている",
+          "zh-TW": "隸屬於記憶控制室。\n為了研究「妮姬的記憶邊界能觸及何處」而組成。所屬妮姬將被定期清除記憶。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 112101,
+      "resourceId": 121,
+      "squad": {
+        "id": 32,
+        "key": "RecallRelease",
+        "iconResource": "icn_recallrelease",
+        "name": {
+          "ko": "리콜&릴리즈",
+          "en": "Recall & Release",
+          "ja": "リコール＆リリーズ",
+          "zh-TW": "召回釋放部隊"
+        },
+        "description": {
+          "ko": "기억 제어실 소속. \n니케의 기억은 어디까지 다뤄질 수 있는가를 확인하기 위해 만들어졌다. 소속 니케는 주기적으로 기억 소거를 받고 있다.",
+          "en": "A squad that is part of the memory control lab. \nThey were formed in order to study how a Nikke's memory can be controlled. More often than not, Nikkes who are sent there have their memories erased.",
+          "ja": "記憶制御室所属。\nニケの記憶をどこまで扱えるのか\\n確認するために作られた。\\n所属ニケは周期的に記憶を消去されている",
+          "zh-TW": "隸屬於記憶控制室。\n為了研究「妮姬的記憶邊界能觸及何處」而組成。所屬妮姬將被定期清除記憶。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 313001,
+      "resourceId": 130,
+      "squad": {
+        "id": 17,
+        "key": "Seraphim",
+        "iconResource": "icn_seraphim",
+        "name": {
+          "ko": "세라핌",
+          "en": "Seraphim",
+          "ja": "セラフィム",
+          "zh-TW": "六翼天使部隊"
+        },
+        "description": {
+          "ko": "테트라에서 운영 중인 의료 지원 부대.\n유능하고 친절한 의료진들로 구성되어 있다.",
+          "en": "Tetra's medical support squad, full of caring and professional medical staff.",
+          "ja": "テトラで運営中の医療支援部隊。\n有能で親切な医療関係者で構成されている。",
+          "zh-TW": "由泰特拉營運的醫療支援部隊。\n由態度和善，能力不俗的醫療團隊組成。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 113101,
+      "resourceId": 131,
+      "squad": {
+        "id": 17,
+        "key": "Seraphim",
+        "iconResource": "icn_seraphim",
+        "name": {
+          "ko": "세라핌",
+          "en": "Seraphim",
+          "ja": "セラフィム",
+          "zh-TW": "六翼天使部隊"
+        },
+        "description": {
+          "ko": "테트라에서 운영 중인 의료 지원 부대.\n유능하고 친절한 의료진들로 구성되어 있다.",
+          "en": "Tetra's medical support squad, full of caring and professional medical staff.",
+          "ja": "テトラで運営中の医療支援部隊。\n有能で親切な医療関係者で構成されている。",
+          "zh-TW": "由泰特拉營運的醫療支援部隊。\n由態度和善，能力不俗的醫療團隊組成。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 313201,
+      "resourceId": 132,
+      "squad": {
+        "id": 17,
+        "key": "Seraphim",
+        "iconResource": "icn_seraphim",
+        "name": {
+          "ko": "세라핌",
+          "en": "Seraphim",
+          "ja": "セラフィム",
+          "zh-TW": "六翼天使部隊"
+        },
+        "description": {
+          "ko": "테트라에서 운영 중인 의료 지원 부대.\n유능하고 친절한 의료진들로 구성되어 있다.",
+          "en": "Tetra's medical support squad, full of caring and professional medical staff.",
+          "ja": "テトラで運営中の医療支援部隊。\n有能で親切な医療関係者で構成されている。",
+          "zh-TW": "由泰特拉營運的醫療支援部隊。\n由態度和善，能力不俗的醫療團隊組成。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 314001,
+      "resourceId": 140,
+      "squad": {
+        "id": 2,
+        "key": "CafeSweety",
+        "iconResource": "icn_cafesweety",
+        "name": {
+          "ko": "카페 스위티",
+          "en": "Cafe Sweety",
+          "ja": "カフェ・スウィーティー",
+          "zh-TW": "咖啡廳甜心部隊"
+        },
+        "description": {
+          "ko": "테트라에서 특별 운용하고 있는 해결사 스쿼드. 평소 카페에 머무르며 의뢰를 받고 있어 이들이 해결사라는 것을 아는 사람은 많지 않다.",
+          "en": "Tetra's problem-solving squad. Despite the fact they can be easily found in the cafe, few people are aware of their true occupations outside the shop.",
+          "ja": "テトラで特別運営している万屋部隊。普段はカフェにいて依頼を受けているため、彼女たちが万屋だということはあまり知られていない。",
+          "zh-TW": "泰特拉專屬的終結者部隊。平時待在咖啡廳裡承接委託，因此知道她們是終結者的人不多。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 314101,
+      "resourceId": 141,
+      "squad": {
+        "id": 2,
+        "key": "CafeSweety",
+        "iconResource": "icn_cafesweety",
+        "name": {
+          "ko": "카페 스위티",
+          "en": "Cafe Sweety",
+          "ja": "カフェ・スウィーティー",
+          "zh-TW": "咖啡廳甜心部隊"
+        },
+        "description": {
+          "ko": "테트라에서 특별 운용하고 있는 해결사 스쿼드. 평소 카페에 머무르며 의뢰를 받고 있어 이들이 해결사라는 것을 아는 사람은 많지 않다.",
+          "en": "Tetra's problem-solving squad. Despite the fact they can be easily found in the cafe, few people are aware of their true occupations outside the shop.",
+          "ja": "テトラで特別運営している万屋部隊。普段はカフェにいて依頼を受けているため、彼女たちが万屋だということはあまり知られていない。",
+          "zh-TW": "泰特拉專屬的終結者部隊。平時待在咖啡廳裡承接委託，因此知道她們是終結者的人不多。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 314201,
+      "resourceId": 142,
+      "squad": {
+        "id": 2,
+        "key": "CafeSweety",
+        "iconResource": "icn_cafesweety",
+        "name": {
+          "ko": "카페 스위티",
+          "en": "Cafe Sweety",
+          "ja": "カフェ・スウィーティー",
+          "zh-TW": "咖啡廳甜心部隊"
+        },
+        "description": {
+          "ko": "테트라에서 특별 운용하고 있는 해결사 스쿼드. 평소 카페에 머무르며 의뢰를 받고 있어 이들이 해결사라는 것을 아는 사람은 많지 않다.",
+          "en": "Tetra's problem-solving squad. Despite the fact they can be easily found in the cafe, few people are aware of their true occupations outside the shop.",
+          "ja": "テトラで特別運営している万屋部隊。普段はカフェにいて依頼を受けているため、彼女たちが万屋だということはあまり知られていない。",
+          "zh-TW": "泰特拉專屬的終結者部隊。平時待在咖啡廳裡承接委託，因此知道她們是終結者的人不多。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 314301,
+      "resourceId": 143,
+      "squad": {
+        "id": 2,
+        "key": "CafeSweety",
+        "iconResource": "icn_cafesweety",
+        "name": {
+          "ko": "카페 스위티",
+          "en": "Cafe Sweety",
+          "ja": "カフェ・スウィーティー",
+          "zh-TW": "咖啡廳甜心部隊"
+        },
+        "description": {
+          "ko": "테트라에서 특별 운용하고 있는 해결사 스쿼드. 평소 카페에 머무르며 의뢰를 받고 있어 이들이 해결사라는 것을 아는 사람은 많지 않다.",
+          "en": "Tetra's problem-solving squad. Despite the fact they can be easily found in the cafe, few people are aware of their true occupations outside the shop.",
+          "ja": "テトラで特別運営している万屋部隊。普段はカフェにいて依頼を受けているため、彼女たちが万屋だということはあまり知られていない。",
+          "zh-TW": "泰特拉專屬的終結者部隊。平時待在咖啡廳裡承接委託，因此知道她們是終結者的人不多。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 115001,
+      "resourceId": 150,
+      "squad": {
+        "id": 12,
+        "key": "MasterHand",
+        "iconResource": "icn_masterhand",
+        "name": {
+          "ko": "마스터 핸드",
+          "en": "Master Hand",
+          "ja": "マスターハンド",
+          "zh-TW": "大師之手部隊"
+        },
+        "description": {
+          "ko": "중앙 정부군 의장대.\n지상의 음악을 보존하고 방주의 풍류를 돋우기 위해 음악가로 활동하고 있다.",
+          "en": "The Central Government's ceremonial guard. \nThey are musicians who preserve the musical legacy of the surface.",
+          "ja": "中央政府軍の儀仗隊。\n地上の音楽を守り、アークの文化を盛り上げるために音楽家として活動している。",
+          "zh-TW": "中央政府軍的儀隊。\n為了保留、發揚地面音樂及提高方舟上的文化風雅，以音樂家的身分活躍著。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 116001,
+      "resourceId": 160,
+      "squad": {
+        "id": 6,
+        "key": "Wardress",
+        "iconResource": "icn_wardress",
+        "name": {
+          "ko": "워드리스",
+          "en": "Wardress",
+          "ja": "ワードレス",
+          "zh-TW": "警備衛士部隊"
+        },
+        "description": {
+          "ko": "랩쳐 포획을 위해 만들어진 특수 운용군. 지상에 있는 랩쳐를 최대한 온전히 포획하여 방주의 연구원들에게 전달한다.",
+          "en": "A special squad established for the sake of capturing Raptures.\nThey venture onto the surface to capture Raptures alive and have them sent back to the research labs in the Ark.",
+          "ja": "ラプチャー捕獲のために作られた特殊運用軍。\n地上にいるラプチャーをなるべく穏便に捕獲し、\nアークの研究員たちに渡している。",
+          "zh-TW": "為了捕獲萊徹而生產的特殊部隊。會盡力捕獲完整的萊徹並轉交給方舟的研究員。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 116101,
+      "resourceId": 161,
+      "squad": {
+        "id": 6,
+        "key": "Wardress",
+        "iconResource": "icn_wardress",
+        "name": {
+          "ko": "워드리스",
+          "en": "Wardress",
+          "ja": "ワードレス",
+          "zh-TW": "警備衛士部隊"
+        },
+        "description": {
+          "ko": "랩쳐 포획을 위해 만들어진 특수 운용군. 지상에 있는 랩쳐를 최대한 온전히 포획하여 방주의 연구원들에게 전달한다.",
+          "en": "A special squad established for the sake of capturing Raptures.\nThey venture onto the surface to capture Raptures alive and have them sent back to the research labs in the Ark.",
+          "ja": "ラプチャー捕獲のために作られた特殊運用軍。\n地上にいるラプチャーをなるべく穏便に捕獲し、\nアークの研究員たちに渡している。",
+          "zh-TW": "為了捕獲萊徹而生產的特殊部隊。會盡力捕獲完整的萊徹並轉交給方舟的研究員。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 116201,
+      "resourceId": 162,
+      "squad": {
+        "id": 6,
+        "key": "Wardress",
+        "iconResource": "icn_wardress",
+        "name": {
+          "ko": "워드리스",
+          "en": "Wardress",
+          "ja": "ワードレス",
+          "zh-TW": "警備衛士部隊"
+        },
+        "description": {
+          "ko": "랩쳐 포획을 위해 만들어진 특수 운용군. 지상에 있는 랩쳐를 최대한 온전히 포획하여 방주의 연구원들에게 전달한다.",
+          "en": "A special squad established for the sake of capturing Raptures.\nThey venture onto the surface to capture Raptures alive and have them sent back to the research labs in the Ark.",
+          "ja": "ラプチャー捕獲のために作られた特殊運用軍。\n地上にいるラプチャーをなるべく穏便に捕獲し、\nアークの研究員たちに渡している。",
+          "zh-TW": "為了捕獲萊徹而生產的特殊部隊。會盡力捕獲完整的萊徹並轉交給方舟的研究員。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 217001,
+      "resourceId": 170,
+      "squad": {
+        "id": 7,
+        "key": "Triangle",
+        "iconResource": "icn_triangle",
+        "name": {
+          "ko": "트라이앵글",
+          "en": "Triangle",
+          "ja": "トライアングル",
+          "zh-TW": "三角部隊"
+        },
+        "description": {
+          "ko": "방주 위협 제어 부대.\n중앙 정부군을 대표하는 이들로, 방주의 내부를 수호한다. 대외적으로 이들이 니케라는 것은 알려져 있지 않다.",
+          "en": "The squad responsible for maintaining order in Ark. \nThey act for the Central Government and keep Ark citizens safe from various threats. Even so, the public is not aware that they are Nikkes.",
+          "ja": "アークの危険をコントロールする部隊。\n中央政府軍を代表し、アークの内部を守る。彼女たちがニケだということは公には知られていない。",
+          "zh-TW": "方舟的威脅控制部隊。\n代表中央政府軍的她們守護著方舟的內部。除此之外沒有人知道她們是妮姬。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 317101,
+      "resourceId": 171,
+      "squad": {
+        "id": 7,
+        "key": "Triangle",
+        "iconResource": "icn_triangle",
+        "name": {
+          "ko": "트라이앵글",
+          "en": "Triangle",
+          "ja": "トライアングル",
+          "zh-TW": "三角部隊"
+        },
+        "description": {
+          "ko": "방주 위협 제어 부대.\n중앙 정부군을 대표하는 이들로, 방주의 내부를 수호한다. 대외적으로 이들이 니케라는 것은 알려져 있지 않다.",
+          "en": "The squad responsible for maintaining order in Ark. \nThey act for the Central Government and keep Ark citizens safe from various threats. Even so, the public is not aware that they are Nikkes.",
+          "ja": "アークの危険をコントロールする部隊。\n中央政府軍を代表し、アークの内部を守る。彼女たちがニケだということは公には知られていない。",
+          "zh-TW": "方舟的威脅控制部隊。\n代表中央政府軍的她們守護著方舟的內部。除此之外沒有人知道她們是妮姬。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 117201,
+      "resourceId": 172,
+      "squad": {
+        "id": 7,
+        "key": "Triangle",
+        "iconResource": "icn_triangle",
+        "name": {
+          "ko": "트라이앵글",
+          "en": "Triangle",
+          "ja": "トライアングル",
+          "zh-TW": "三角部隊"
+        },
+        "description": {
+          "ko": "방주 위협 제어 부대.\n중앙 정부군을 대표하는 이들로, 방주의 내부를 수호한다. 대외적으로 이들이 니케라는 것은 알려져 있지 않다.",
+          "en": "The squad responsible for maintaining order in Ark. \nThey act for the Central Government and keep Ark citizens safe from various threats. Even so, the public is not aware that they are Nikkes.",
+          "ja": "アークの危険をコントロールする部隊。\n中央政府軍を代表し、アークの内部を守る。彼女たちがニケだということは公には知られていない。",
+          "zh-TW": "方舟的威脅控制部隊。\n代表中央政府軍的她們守護著方舟的內部。除此之外沒有人知道她們是妮姬。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 218001,
+      "resourceId": 180,
+      "squad": {
+        "id": 18,
+        "key": "External",
+        "iconResource": "icn_external",
+        "name": {
+          "ko": "익스터너",
+          "en": "Extrinsic",
+          "ja": "エクスターナー",
+          "zh-TW": "外界部隊"
+        },
+        "description": {
+          "ko": "특수 진압대. 이레귤러를 무력 제압하는 임무를 수행한다. 이들의 존재는 비밀리에 붙여져, 니케들 사이에서도 괴담처럼 회자된다.",
+          "en": "A special enforcement squad who puts down Irregulars. Their entire existence is shrouded in secrecy, and rumors of them run rampant amongst Nikkes.",
+          "ja": "特殊鎮圧隊。\\nイレギュラーを武力で制圧する任務を\\n遂行している。存在は秘密とされていて、\\nニケたちの間でも怪談のように噂されている。",
+          "zh-TW": "特殊鎮壓部隊。負責以武力壓制異常者。她們的存在近乎機密，即使在妮姬之間也頗具神祕感。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 218101,
+      "resourceId": 181,
+      "squad": {
+        "id": 18,
+        "key": "External",
+        "iconResource": "icn_external",
+        "name": {
+          "ko": "익스터너",
+          "en": "Extrinsic",
+          "ja": "エクスターナー",
+          "zh-TW": "外界部隊"
+        },
+        "description": {
+          "ko": "특수 진압대. 이레귤러를 무력 제압하는 임무를 수행한다. 이들의 존재는 비밀리에 붙여져, 니케들 사이에서도 괴담처럼 회자된다.",
+          "en": "A special enforcement squad who puts down Irregulars. Their entire existence is shrouded in secrecy, and rumors of them run rampant amongst Nikkes.",
+          "ja": "特殊鎮圧隊。\\nイレギュラーを武力で制圧する任務を\\n遂行している。存在は秘密とされていて、\\nニケたちの間でも怪談のように噂されている。",
+          "zh-TW": "特殊鎮壓部隊。負責以武力壓制異常者。她們的存在近乎機密，即使在妮姬之間也頗具神祕感。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 218201,
+      "resourceId": 182,
+      "squad": {
+        "id": 18,
+        "key": "External",
+        "iconResource": "icn_external",
+        "name": {
+          "ko": "익스터너",
+          "en": "Extrinsic",
+          "ja": "エクスターナー",
+          "zh-TW": "外界部隊"
+        },
+        "description": {
+          "ko": "특수 진압대. 이레귤러를 무력 제압하는 임무를 수행한다. 이들의 존재는 비밀리에 붙여져, 니케들 사이에서도 괴담처럼 회자된다.",
+          "en": "A special enforcement squad who puts down Irregulars. Their entire existence is shrouded in secrecy, and rumors of them run rampant amongst Nikkes.",
+          "ja": "特殊鎮圧隊。\\nイレギュラーを武力で制圧する任務を\\n遂行している。存在は秘密とされていて、\\nニケたちの間でも怪談のように噂されている。",
+          "zh-TW": "特殊鎮壓部隊。負責以武力壓制異常者。她們的存在近乎機密，即使在妮姬之間也頗具神祕感。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 218301,
+      "resourceId": 183,
+      "squad": {
+        "id": 18,
+        "key": "External",
+        "iconResource": "icn_external",
+        "name": {
+          "ko": "익스터너",
+          "en": "Extrinsic",
+          "ja": "エクスターナー",
+          "zh-TW": "外界部隊"
+        },
+        "description": {
+          "ko": "특수 진압대. 이레귤러를 무력 제압하는 임무를 수행한다. 이들의 존재는 비밀리에 붙여져, 니케들 사이에서도 괴담처럼 회자된다.",
+          "en": "A special enforcement squad who puts down Irregulars. Their entire existence is shrouded in secrecy, and rumors of them run rampant amongst Nikkes.",
+          "ja": "特殊鎮圧隊。\\nイレギュラーを武力で制圧する任務を\\n遂行している。存在は秘密とされていて、\\nニケたちの間でも怪談のように噂されている。",
+          "zh-TW": "特殊鎮壓部隊。負責以武力壓制異常者。她們的存在近乎機密，即使在妮姬之間也頗具神祕感。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 319001,
+      "resourceId": 190,
+      "squad": {
+        "id": 4,
+        "key": "Unlimited",
+        "iconResource": "icn_unlimited",
+        "name": {
+          "ko": "언리미티드",
+          "en": "Unlimited",
+          "ja": "アンリミテッド",
+          "zh-TW": "無極限部隊"
+        },
+        "description": {
+          "ko": "극한 지대를 개척하고 수호하는 특수 운용군. 길을 잃어 극한 지대에 와버린 니케들을 구조하여 방주로 인도하는 임무를 맡는다.",
+          "en": "A special squad that explores and defends the northern area.\nThey rescue Nikkes, who have gotten lost, and guide them back to the Ark.",
+          "ja": "極寒地帯を開拓して守る特殊運用軍。\\n道に迷って極寒地帯に来てしまった\\nニケたちを救助し、アークへと導く\\n任務を担っている。",
+          "zh-TW": "開拓並守護極寒地帶的特殊部隊。她們的任務是營救迷路而深陷極寒地帶的妮姬，並指引其前往方舟。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 319101,
+      "resourceId": 191,
+      "squad": {
+        "id": 4,
+        "key": "Unlimited",
+        "iconResource": "icn_unlimited",
+        "name": {
+          "ko": "언리미티드",
+          "en": "Unlimited",
+          "ja": "アンリミテッド",
+          "zh-TW": "無極限部隊"
+        },
+        "description": {
+          "ko": "극한 지대를 개척하고 수호하는 특수 운용군. 길을 잃어 극한 지대에 와버린 니케들을 구조하여 방주로 인도하는 임무를 맡는다.",
+          "en": "A special squad that explores and defends the northern area.\nThey rescue Nikkes, who have gotten lost, and guide them back to the Ark.",
+          "ja": "極寒地帯を開拓して守る特殊運用軍。\\n道に迷って極寒地帯に来てしまった\\nニケたちを救助し、アークへと導く\\n任務を担っている。",
+          "zh-TW": "開拓並守護極寒地帶的特殊部隊。她們的任務是營救迷路而深陷極寒地帶的妮姬，並指引其前往方舟。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 119201,
+      "resourceId": 192,
+      "squad": {
+        "id": 4,
+        "key": "Unlimited",
+        "iconResource": "icn_unlimited",
+        "name": {
+          "ko": "언리미티드",
+          "en": "Unlimited",
+          "ja": "アンリミテッド",
+          "zh-TW": "無極限部隊"
+        },
+        "description": {
+          "ko": "극한 지대를 개척하고 수호하는 특수 운용군. 길을 잃어 극한 지대에 와버린 니케들을 구조하여 방주로 인도하는 임무를 맡는다.",
+          "en": "A special squad that explores and defends the northern area.\nThey rescue Nikkes, who have gotten lost, and guide them back to the Ark.",
+          "ja": "極寒地帯を開拓して守る特殊運用軍。\\n道に迷って極寒地帯に来てしまった\\nニケたちを救助し、アークへと導く\\n任務を担っている。",
+          "zh-TW": "開拓並守護極寒地帶的特殊部隊。她們的任務是營救迷路而深陷極寒地帶的妮姬，並指引其前往方舟。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 319301,
+      "resourceId": 193,
+      "squad": {
+        "id": 4,
+        "key": "Unlimited",
+        "iconResource": "icn_unlimited",
+        "name": {
+          "ko": "언리미티드",
+          "en": "Unlimited",
+          "ja": "アンリミテッド",
+          "zh-TW": "無極限部隊"
+        },
+        "description": {
+          "ko": "극한 지대를 개척하고 수호하는 특수 운용군. 길을 잃어 극한 지대에 와버린 니케들을 구조하여 방주로 인도하는 임무를 맡는다.",
+          "en": "A special squad that explores and defends the northern area.\nThey rescue Nikkes, who have gotten lost, and guide them back to the Ark.",
+          "ja": "極寒地帯を開拓して守る特殊運用軍。\\n道に迷って極寒地帯に来てしまった\\nニケたちを救助し、アークへと導く\\n任務を担っている。",
+          "zh-TW": "開拓並守護極寒地帶的特殊部隊。她們的任務是營救迷路而深陷極寒地帶的妮姬，並指引其前往方舟。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 319401,
+      "resourceId": 194,
+      "squad": {
+        "id": 4,
+        "key": "Unlimited",
+        "iconResource": "icn_unlimited",
+        "name": {
+          "ko": "언리미티드",
+          "en": "Unlimited",
+          "ja": "アンリミテッド",
+          "zh-TW": "無極限部隊"
+        },
+        "description": {
+          "ko": "극한 지대를 개척하고 수호하는 특수 운용군. 길을 잃어 극한 지대에 와버린 니케들을 구조하여 방주로 인도하는 임무를 맡는다.",
+          "en": "A special squad that explores and defends the northern area.\nThey rescue Nikkes, who have gotten lost, and guide them back to the Ark.",
+          "ja": "極寒地帯を開拓して守る特殊運用軍。\\n道に迷って極寒地帯に来てしまった\\nニケたちを救助し、アークへと導く\\n任務を担っている。",
+          "zh-TW": "開拓並守護極寒地帶的特殊部隊。她們的任務是營救迷路而深陷極寒地帶的妮姬，並指引其前往方舟。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 319501,
+      "resourceId": 195,
+      "squad": {
+        "id": 4,
+        "key": "Unlimited",
+        "iconResource": "icn_unlimited",
+        "name": {
+          "ko": "언리미티드",
+          "en": "Unlimited",
+          "ja": "アンリミテッド",
+          "zh-TW": "無極限部隊"
+        },
+        "description": {
+          "ko": "극한 지대를 개척하고 수호하는 특수 운용군. 길을 잃어 극한 지대에 와버린 니케들을 구조하여 방주로 인도하는 임무를 맡는다.",
+          "en": "A special squad that explores and defends the northern area.\nThey rescue Nikkes, who have gotten lost, and guide them back to the Ark.",
+          "ja": "極寒地帯を開拓して守る特殊運用軍。\\n道に迷って極寒地帯に来てしまった\\nニケたちを救助し、アークへと導く\\n任務を担っている。",
+          "zh-TW": "開拓並守護極寒地帶的特殊部隊。她們的任務是營救迷路而深陷極寒地帶的妮姬，並指引其前往方舟。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 320001,
+      "resourceId": 200,
+      "squad": {
+        "id": 19,
+        "key": "Talentum",
+        "iconResource": "icn_talentum",
+        "name": {
+          "ko": "달란트",
+          "en": "Talentum",
+          "ja": "タレント",
+          "zh-TW": "達蘭特部隊"
+        },
+        "description": {
+          "ko": "중앙 정부의 권고로 결성된 상인 연합 스쿼드. 각 분야의 유능한 사업가들로 구성되어 있으며, 방주 경제 활성화를 위해 다양한 활동들을 한다.",
+          "en": "A joint merchant squad formed at the urging of the Central Government. Merchants from different fields all host promotional activities in an attempt to kick start the Ark's economy.",
+          "ja": "中央政府の勧告で結成された商人連合部隊。\\n各分野の有能な事業家たちで構成されており、\\nアークの経済活性化に向けて様々な活動をしている。",
+          "zh-TW": "在中央政府的建議之下組成的商人聯盟部隊。由擅長各自領域的商界人士所組成，為了提升方舟的經濟活動進行各項任務。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 320101,
+      "resourceId": 201,
+      "squad": {
+        "id": 19,
+        "key": "Talentum",
+        "iconResource": "icn_talentum",
+        "name": {
+          "ko": "달란트",
+          "en": "Talentum",
+          "ja": "タレント",
+          "zh-TW": "達蘭特部隊"
+        },
+        "description": {
+          "ko": "중앙 정부의 권고로 결성된 상인 연합 스쿼드. 각 분야의 유능한 사업가들로 구성되어 있으며, 방주 경제 활성화를 위해 다양한 활동들을 한다.",
+          "en": "A joint merchant squad formed at the urging of the Central Government. Merchants from different fields all host promotional activities in an attempt to kick start the Ark's economy.",
+          "ja": "中央政府の勧告で結成された商人連合部隊。\\n各分野の有能な事業家たちで構成されており、\\nアークの経済活性化に向けて様々な活動をしている。",
+          "zh-TW": "在中央政府的建議之下組成的商人聯盟部隊。由擅長各自領域的商界人士所組成，為了提升方舟的經濟活動進行各項任務。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 320201,
+      "resourceId": 202,
+      "squad": {
+        "id": 19,
+        "key": "Talentum",
+        "iconResource": "icn_talentum",
+        "name": {
+          "ko": "달란트",
+          "en": "Talentum",
+          "ja": "タレント",
+          "zh-TW": "達蘭特部隊"
+        },
+        "description": {
+          "ko": "중앙 정부의 권고로 결성된 상인 연합 스쿼드. 각 분야의 유능한 사업가들로 구성되어 있으며, 방주 경제 활성화를 위해 다양한 활동들을 한다.",
+          "en": "A joint merchant squad formed at the urging of the Central Government. Merchants from different fields all host promotional activities in an attempt to kick start the Ark's economy.",
+          "ja": "中央政府の勧告で結成された商人連合部隊。\\n各分野の有能な事業家たちで構成されており、\\nアークの経済活性化に向けて様々な活動をしている。",
+          "zh-TW": "在中央政府的建議之下組成的商人聯盟部隊。由擅長各自領域的商界人士所組成，為了提升方舟的經濟活動進行各項任務。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 320301,
+      "resourceId": 203,
+      "squad": {
+        "id": 19,
+        "key": "Talentum",
+        "iconResource": "icn_talentum",
+        "name": {
+          "ko": "달란트",
+          "en": "Talentum",
+          "ja": "タレント",
+          "zh-TW": "達蘭特部隊"
+        },
+        "description": {
+          "ko": "중앙 정부의 권고로 결성된 상인 연합 스쿼드. 각 분야의 유능한 사업가들로 구성되어 있으며, 방주 경제 활성화를 위해 다양한 활동들을 한다.",
+          "en": "A joint merchant squad formed at the urging of the Central Government. Merchants from different fields all host promotional activities in an attempt to kick start the Ark's economy.",
+          "ja": "中央政府の勧告で結成された商人連合部隊。\\n各分野の有能な事業家たちで構成されており、\\nアークの経済活性化に向けて様々な活動をしている。",
+          "zh-TW": "在中央政府的建議之下組成的商人聯盟部隊。由擅長各自領域的商界人士所組成，為了提升方舟的經濟活動進行各項任務。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 321001,
+      "resourceId": 210,
+      "squad": {
+        "id": 3,
+        "key": "Protocol",
+        "iconResource": "icn_protocol",
+        "name": {
+          "ko": "프로토콜",
+          "en": "Protocol",
+          "ja": "プロトコール",
+          "zh-TW": "協議部隊"
+        },
+        "description": {
+          "ko": "중앙 전략 정보국 소속의 스쿼드.\n방주 내 정보 수집 임무를 가지며, 그 수단은 직접 발로 뛰거나 해킹을 하는 것.",
+          "en": "A squad that belongs to the Central Office of Strategic Services.\nThey gather intelligence in the Ark by acquiring it through hacking or on-site.",
+          "ja": "中央戦略情報局所属の部隊。\nアーク内の情報収集任務を担う。\\nその手段は自分の足で駆け回るか、ハッキングだ。",
+          "zh-TW": "隸屬於中央戰略情報局的部隊。\n負責方舟內的資訊收集任務，有直接出動，也有駭客等手段。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 321201,
+      "resourceId": 212,
+      "squad": {
+        "id": 3,
+        "key": "Protocol",
+        "iconResource": "icn_protocol",
+        "name": {
+          "ko": "프로토콜",
+          "en": "Protocol",
+          "ja": "プロトコール",
+          "zh-TW": "協議部隊"
+        },
+        "description": {
+          "ko": "중앙 전략 정보국 소속의 스쿼드.\n방주 내 정보 수집 임무를 가지며, 그 수단은 직접 발로 뛰거나 해킹을 하는 것.",
+          "en": "A squad that belongs to the Central Office of Strategic Services.\nThey gather intelligence in the Ark by acquiring it through hacking or on-site.",
+          "ja": "中央戦略情報局所属の部隊。\nアーク内の情報収集任務を担う。\\nその手段は自分の足で駆け回るか、ハッキングだ。",
+          "zh-TW": "隸屬於中央戰略情報局的部隊。\n負責方舟內的資訊收集任務，有直接出動，也有駭客等手段。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 422001,
+      "resourceId": 220,
+      "squad": {
+        "id": 10,
+        "key": "Pioneer",
+        "iconResource": "icn_pioneer",
+        "name": {
+          "ko": "파이오니아",
+          "en": "Pioneer",
+          "ja": "パイオニア",
+          "zh-TW": "開拓者部隊"
+        },
+        "description": {
+          "ko": "지상을 떠도는 니케들. 순례자라고도 불린다.\n각자 다른 목적을 위해 지상을 떠돌며 인류를 수호하고 있다.",
+          "en": "Nikkes, who wander on the surface, are also called Pilgrims.\nWhile they all stay on the surface for different purposes, they have sworn to protect humans.",
+          "ja": "地上を彷徨うニケたちで、巡礼者とも呼ばれる。\nそれぞれ異なる目的を持って地上を彷徨い、\n人類を守っている。",
+          "zh-TW": "遊走在地面之上的妮姬。也被稱為朝聖者。\n各自為了不同的目的遊走在地面並守護著人類。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 422101,
+      "resourceId": 221,
+      "squad": {
+        "id": 10,
+        "key": "Pioneer",
+        "iconResource": "icn_pioneer",
+        "name": {
+          "ko": "파이오니아",
+          "en": "Pioneer",
+          "ja": "パイオニア",
+          "zh-TW": "開拓者部隊"
+        },
+        "description": {
+          "ko": "지상을 떠도는 니케들. 순례자라고도 불린다.\n각자 다른 목적을 위해 지상을 떠돌며 인류를 수호하고 있다.",
+          "en": "Nikkes, who wander on the surface, are also called Pilgrims.\nWhile they all stay on the surface for different purposes, they have sworn to protect humans.",
+          "ja": "地上を彷徨うニケたちで、巡礼者とも呼ばれる。\nそれぞれ異なる目的を持って地上を彷徨い、\n人類を守っている。",
+          "zh-TW": "遊走在地面之上的妮姬。也被稱為朝聖者。\n各自為了不同的目的遊走在地面並守護著人類。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 422201,
+      "resourceId": 222,
+      "squad": {
+        "id": 10,
+        "key": "Pioneer",
+        "iconResource": "icn_pioneer",
+        "name": {
+          "ko": "파이오니아",
+          "en": "Pioneer",
+          "ja": "パイオニア",
+          "zh-TW": "開拓者部隊"
+        },
+        "description": {
+          "ko": "지상을 떠도는 니케들. 순례자라고도 불린다.\n각자 다른 목적을 위해 지상을 떠돌며 인류를 수호하고 있다.",
+          "en": "Nikkes, who wander on the surface, are also called Pilgrims.\nWhile they all stay on the surface for different purposes, they have sworn to protect humans.",
+          "ja": "地上を彷徨うニケたちで、巡礼者とも呼ばれる。\nそれぞれ異なる目的を持って地上を彷徨い、\n人類を守っている。",
+          "zh-TW": "遊走在地面之上的妮姬。也被稱為朝聖者。\n各自為了不同的目的遊走在地面並守護著人類。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 422301,
+      "resourceId": 223,
+      "squad": {
+        "id": 10,
+        "key": "Pioneer",
+        "iconResource": "icn_pioneer",
+        "name": {
+          "ko": "파이오니아",
+          "en": "Pioneer",
+          "ja": "パイオニア",
+          "zh-TW": "開拓者部隊"
+        },
+        "description": {
+          "ko": "지상을 떠도는 니케들. 순례자라고도 불린다.\n각자 다른 목적을 위해 지상을 떠돌며 인류를 수호하고 있다.",
+          "en": "Nikkes, who wander on the surface, are also called Pilgrims.\nWhile they all stay on the surface for different purposes, they have sworn to protect humans.",
+          "ja": "地上を彷徨うニケたちで、巡礼者とも呼ばれる。\nそれぞれ異なる目的を持って地上を彷徨い、\n人類を守っている。",
+          "zh-TW": "遊走在地面之上的妮姬。也被稱為朝聖者。\n各自為了不同的目的遊走在地面並守護著人類。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 422401,
+      "resourceId": 224,
+      "squad": {
+        "id": 48,
+        "key": "Goddess",
+        "iconResource": "icn_goddess",
+        "name": {
+          "ko": "갓데스",
+          "en": "Goddess",
+          "ja": "ゴッデス",
+          "zh-TW": "女神部隊"
+        },
+        "description": {
+          "ko": "승리의 여신. 인류의 희망.\n그 이름만으로도 모든 것을 설명할 수 있는 명실공히 역사상 최강의 스쿼드.",
+          "en": "The Goddesses of Victory. The hope of mankind.\nThe most formidable squad of all time, and one that lives up to its name.",
+          "ja": "勝利の女神。人類の希望。\nその名前だけですべて説明がつく、名実共に史上最強の部隊。",
+          "zh-TW": "勝利女神，人類的希望。\n僅憑名字已經能說明，\n她們是名副其實的史上最強部隊。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 422501,
+      "resourceId": 225,
+      "squad": {
+        "id": 48,
+        "key": "Goddess",
+        "iconResource": "icn_goddess",
+        "name": {
+          "ko": "갓데스",
+          "en": "Goddess",
+          "ja": "ゴッデス",
+          "zh-TW": "女神部隊"
+        },
+        "description": {
+          "ko": "승리의 여신. 인류의 희망.\n그 이름만으로도 모든 것을 설명할 수 있는 명실공히 역사상 최강의 스쿼드.",
+          "en": "The Goddesses of Victory. The hope of mankind.\nThe most formidable squad of all time, and one that lives up to its name.",
+          "ja": "勝利の女神。人類の希望。\nその名前だけですべて説明がつく、名実共に史上最強の部隊。",
+          "zh-TW": "勝利女神，人類的希望。\n僅憑名字已經能說明，\n她們是名副其實的史上最強部隊。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 422601,
+      "resourceId": 226,
+      "squad": {
+        "id": 48,
+        "key": "Goddess",
+        "iconResource": "icn_goddess",
+        "name": {
+          "ko": "갓데스",
+          "en": "Goddess",
+          "ja": "ゴッデス",
+          "zh-TW": "女神部隊"
+        },
+        "description": {
+          "ko": "승리의 여신. 인류의 희망.\n그 이름만으로도 모든 것을 설명할 수 있는 명실공히 역사상 최강의 스쿼드.",
+          "en": "The Goddesses of Victory. The hope of mankind.\nThe most formidable squad of all time, and one that lives up to its name.",
+          "ja": "勝利の女神。人類の希望。\nその名前だけですべて説明がつく、名実共に史上最強の部隊。",
+          "zh-TW": "勝利女神，人類的希望。\n僅憑名字已經能說明，\n她們是名副其實的史上最強部隊。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 423001,
+      "resourceId": 230,
+      "squad": {
+        "id": 11,
+        "key": "Inherit",
+        "iconResource": "icn_inherit",
+        "name": {
+          "ko": "인헤르트",
+          "en": "Inherit",
+          "ja": "インヘルト",
+          "zh-TW": "繼承者部隊"
+        },
+        "description": {
+          "ko": "아득한 고도의 기술을 탑재한 필그림. 지상 탈환을 위해 싸우지만 인류를 섬기지는 않는다. 지상에 남은 인류의 마지막 희망이자, 가장 큰 위협이라고 할 수 있다.",
+          "en": "The Pilgrims with the most advanced technology. They fight to reclaim the surface, but not for humanity's sake. As such, they are both mankind's last hope and biggest threat.",
+          "ja": "はるかに高度な技術を搭載したピルグリム。\n地上奪還のために戦うが、\n人類に仕えることはない。\n地上に残された人類の最後の希望であり、\n最も大きな危険だと言える。",
+          "zh-TW": "搭載尖端技術的朝聖者。為奪回地面而戰鬥，但不聽從人類的指揮。算是地面人類的最後希望，同時也是最大的威脅。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 423101,
+      "resourceId": 231,
+      "squad": {
+        "id": 11,
+        "key": "Inherit",
+        "iconResource": "icn_inherit",
+        "name": {
+          "ko": "인헤르트",
+          "en": "Inherit",
+          "ja": "インヘルト",
+          "zh-TW": "繼承者部隊"
+        },
+        "description": {
+          "ko": "아득한 고도의 기술을 탑재한 필그림. 지상 탈환을 위해 싸우지만 인류를 섬기지는 않는다. 지상에 남은 인류의 마지막 희망이자, 가장 큰 위협이라고 할 수 있다.",
+          "en": "The Pilgrims with the most advanced technology. They fight to reclaim the surface, but not for humanity's sake. As such, they are both mankind's last hope and biggest threat.",
+          "ja": "はるかに高度な技術を搭載したピルグリム。\n地上奪還のために戦うが、\n人類に仕えることはない。\n地上に残された人類の最後の希望であり、\n最も大きな危険だと言える。",
+          "zh-TW": "搭載尖端技術的朝聖者。為奪回地面而戰鬥，但不聽從人類的指揮。算是地面人類的最後希望，同時也是最大的威脅。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 423201,
+      "resourceId": 232,
+      "squad": {
+        "id": 11,
+        "key": "Inherit",
+        "iconResource": "icn_inherit",
+        "name": {
+          "ko": "인헤르트",
+          "en": "Inherit",
+          "ja": "インヘルト",
+          "zh-TW": "繼承者部隊"
+        },
+        "description": {
+          "ko": "아득한 고도의 기술을 탑재한 필그림. 지상 탈환을 위해 싸우지만 인류를 섬기지는 않는다. 지상에 남은 인류의 마지막 희망이자, 가장 큰 위협이라고 할 수 있다.",
+          "en": "The Pilgrims with the most advanced technology. They fight to reclaim the surface, but not for humanity's sake. As such, they are both mankind's last hope and biggest threat.",
+          "ja": "はるかに高度な技術を搭載したピルグリム。\n地上奪還のために戦うが、\n人類に仕えることはない。\n地上に残された人類の最後の希望であり、\n最も大きな危険だと言える。",
+          "zh-TW": "搭載尖端技術的朝聖者。為奪回地面而戰鬥，但不聽從人類的指揮。算是地面人類的最後希望，同時也是最大的威脅。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 423301,
+      "resourceId": 233,
+      "squad": {
+        "id": 11,
+        "key": "Inherit",
+        "iconResource": "icn_inherit",
+        "name": {
+          "ko": "인헤르트",
+          "en": "Inherit",
+          "ja": "インヘルト",
+          "zh-TW": "繼承者部隊"
+        },
+        "description": {
+          "ko": "아득한 고도의 기술을 탑재한 필그림. 지상 탈환을 위해 싸우지만 인류를 섬기지는 않는다. 지상에 남은 인류의 마지막 희망이자, 가장 큰 위협이라고 할 수 있다.",
+          "en": "The Pilgrims with the most advanced technology. They fight to reclaim the surface, but not for humanity's sake. As such, they are both mankind's last hope and biggest threat.",
+          "ja": "はるかに高度な技術を搭載したピルグリム。\n地上奪還のために戦うが、\n人類に仕えることはない。\n地上に残された人類の最後の希望であり、\n最も大きな危険だと言える。",
+          "zh-TW": "搭載尖端技術的朝聖者。為奪回地面而戰鬥，但不聽從人類的指揮。算是地面人類的最後希望，同時也是最大的威脅。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 423401,
+      "resourceId": 234,
+      "squad": {
+        "id": 11,
+        "key": "Inherit",
+        "iconResource": "icn_inherit",
+        "name": {
+          "ko": "인헤르트",
+          "en": "Inherit",
+          "ja": "インヘルト",
+          "zh-TW": "繼承者部隊"
+        },
+        "description": {
+          "ko": "아득한 고도의 기술을 탑재한 필그림. 지상 탈환을 위해 싸우지만 인류를 섬기지는 않는다. 지상에 남은 인류의 마지막 희망이자, 가장 큰 위협이라고 할 수 있다.",
+          "en": "The Pilgrims with the most advanced technology. They fight to reclaim the surface, but not for humanity's sake. As such, they are both mankind's last hope and biggest threat.",
+          "ja": "はるかに高度な技術を搭載したピルグリム。\n地上奪還のために戦うが、\n人類に仕えることはない。\n地上に残された人類の最後の希望であり、\n最も大きな危険だと言える。",
+          "zh-TW": "搭載尖端技術的朝聖者。為奪回地面而戰鬥，但不聽從人類的指揮。算是地面人類的最後希望，同時也是最大的威脅。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 324001,
+      "resourceId": 240,
+      "squad": {
+        "id": 20,
+        "key": "LifeTonic",
+        "iconResource": "icn_lifetonic",
+        "name": {
+          "ko": "라이프 토닉",
+          "en": "Nepenthe",
+          "ja": "ライフトニック",
+          "zh-TW": "生命補藥部隊"
+        },
+        "description": {
+          "ko": "테트라가 특별 운용하는 생활 체육 부서.\n전투보다 인류의 삶의 질적 향상을 목적으로 한다.",
+          "en": "A recreational activities unit under Tetra's operation.\nThey are not intended for combat, but rather for improving humans' quality of life.",
+          "ja": "テトラが特別に運営している生活体育部署。\n戦闘よりも人類の生活の質を\n高めることに目的を置いている。",
+          "zh-TW": "泰特拉專屬的生活體育部門。\n相較於戰鬥，目標是提高人類生活品質。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 324101,
+      "resourceId": 241,
+      "squad": {
+        "id": 20,
+        "key": "LifeTonic",
+        "iconResource": "icn_lifetonic",
+        "name": {
+          "ko": "라이프 토닉",
+          "en": "Nepenthe",
+          "ja": "ライフトニック",
+          "zh-TW": "生命補藥部隊"
+        },
+        "description": {
+          "ko": "테트라가 특별 운용하는 생활 체육 부서.\n전투보다 인류의 삶의 질적 향상을 목적으로 한다.",
+          "en": "A recreational activities unit under Tetra's operation.\nThey are not intended for combat, but rather for improving humans' quality of life.",
+          "ja": "テトラが特別に運営している生活体育部署。\n戦闘よりも人類の生活の質を\n高めることに目的を置いている。",
+          "zh-TW": "泰特拉專屬的生活體育部門。\n相較於戰鬥，目標是提高人類生活品質。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 324201,
+      "resourceId": 242,
+      "squad": {
+        "id": 20,
+        "key": "LifeTonic",
+        "iconResource": "icn_lifetonic",
+        "name": {
+          "ko": "라이프 토닉",
+          "en": "Nepenthe",
+          "ja": "ライフトニック",
+          "zh-TW": "生命補藥部隊"
+        },
+        "description": {
+          "ko": "테트라가 특별 운용하는 생활 체육 부서.\n전투보다 인류의 삶의 질적 향상을 목적으로 한다.",
+          "en": "A recreational activities unit under Tetra's operation.\nThey are not intended for combat, but rather for improving humans' quality of life.",
+          "ja": "テトラが特別に運営している生活体育部署。\n戦闘よりも人類の生活の質を\n高めることに目的を置いている。",
+          "zh-TW": "泰特拉專屬的生活體育部門。\n相較於戰鬥，目標是提高人類生活品質。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 426001,
+      "resourceId": 260,
+      "squad": {
+        "id": 38,
+        "key": "Heretic",
+        "iconResource": "icn_heretic",
+        "name": {
+          "ko": "헬레틱",
+          "en": "Heretic",
+          "ja": "ヘレティック",
+          "zh-TW": "異端者"
+        },
+        "description": {
+          "ko": "인류의 배신자.\n랩쳐 퀸의 정예들로, 랩쳐가 되어버린 니케들을 통칭한다.",
+          "en": "The betrayers of mankind, who are all elites of the Queen. Yet, they were once Nikkes.",
+          "ja": "人類の裏切り者。\nラプチャークイーンの精鋭たちで、ラプチャーと\\nなってしまったニケたちの通称である。",
+          "zh-TW": "人類的叛徒。\n萊徹女王的精銳部隊，\n是對變成萊徹的妮姬們的統稱。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 426101,
+      "resourceId": 261,
+      "squad": {
+        "id": 38,
+        "key": "Heretic",
+        "iconResource": "icn_heretic",
+        "name": {
+          "ko": "헬레틱",
+          "en": "Heretic",
+          "ja": "ヘレティック",
+          "zh-TW": "異端者"
+        },
+        "description": {
+          "ko": "인류의 배신자.\n랩쳐 퀸의 정예들로, 랩쳐가 되어버린 니케들을 통칭한다.",
+          "en": "The betrayers of mankind, who are all elites of the Queen. Yet, they were once Nikkes.",
+          "ja": "人類の裏切り者。\nラプチャークイーンの精鋭たちで、ラプチャーと\\nなってしまったニケたちの通称である。",
+          "zh-TW": "人類的叛徒。\n萊徹女王的精銳部隊，\n是對變成萊徹的妮姬們的統稱。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 426201,
+      "resourceId": 262,
+      "squad": {
+        "id": 38,
+        "key": "Heretic",
+        "iconResource": "icn_heretic",
+        "name": {
+          "ko": "헬레틱",
+          "en": "Heretic",
+          "ja": "ヘレティック",
+          "zh-TW": "異端者"
+        },
+        "description": {
+          "ko": "인류의 배신자.\n랩쳐 퀸의 정예들로, 랩쳐가 되어버린 니케들을 통칭한다.",
+          "en": "The betrayers of mankind, who are all elites of the Queen. Yet, they were once Nikkes.",
+          "ja": "人類の裏切り者。\nラプチャークイーンの精鋭たちで、ラプチャーと\\nなってしまったニケたちの通称である。",
+          "zh-TW": "人類的叛徒。\n萊徹女王的精銳部隊，\n是對變成萊徹的妮姬們的統稱。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 327001,
+      "resourceId": 270,
+      "squad": {
+        "id": 8,
+        "key": "777",
+        "iconResource": "icn_777",
+        "name": {
+          "ko": "-",
+          "en": "777",
+          "ja": "777",
+          "zh-TW": "777部隊"
+        },
+        "description": {
+          "ko": "방주에서 가장 큰 규모의 게임 센터 [코인 러시]에서 근무하는 니케 스쿼드.\n오늘의 행운을 시험하기 위해 방문하는 시민들을 위해 최고의 서비스를 제공하고 있다.",
+          "en": "A squad that works at Coin Rush, the Ark's largest casino and entertainment center.\nCitizens who come here to put their luck to the test will get to experience the top-tier service on offer.",
+          "ja": "アークで最も大規模なゲームセンター\n「コインラッシュ」に勤務している部隊。\n運試しに訪れる市民のために\n最高のサービスを提供している。",
+          "zh-TW": "在方舟內規模最大的遊戲中心「金幣之戰」工作的妮姬部隊。\n為每天前來碰碰運氣的市民們提供最高品質的服務。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 327101,
+      "resourceId": 271,
+      "squad": {
+        "id": 8,
+        "key": "777",
+        "iconResource": "icn_777",
+        "name": {
+          "ko": "-",
+          "en": "777",
+          "ja": "777",
+          "zh-TW": "777部隊"
+        },
+        "description": {
+          "ko": "방주에서 가장 큰 규모의 게임 센터 [코인 러시]에서 근무하는 니케 스쿼드.\n오늘의 행운을 시험하기 위해 방문하는 시민들을 위해 최고의 서비스를 제공하고 있다.",
+          "en": "A squad that works at Coin Rush, the Ark's largest casino and entertainment center.\nCitizens who come here to put their luck to the test will get to experience the top-tier service on offer.",
+          "ja": "アークで最も大規模なゲームセンター\n「コインラッシュ」に勤務している部隊。\n運試しに訪れる市民のために\n最高のサービスを提供している。",
+          "zh-TW": "在方舟內規模最大的遊戲中心「金幣之戰」工作的妮姬部隊。\n為每天前來碰碰運氣的市民們提供最高品質的服務。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 327201,
+      "resourceId": 272,
+      "squad": {
+        "id": 8,
+        "key": "777",
+        "iconResource": "icn_777",
+        "name": {
+          "ko": "-",
+          "en": "777",
+          "ja": "777",
+          "zh-TW": "777部隊"
+        },
+        "description": {
+          "ko": "방주에서 가장 큰 규모의 게임 센터 [코인 러시]에서 근무하는 니케 스쿼드.\n오늘의 행운을 시험하기 위해 방문하는 시민들을 위해 최고의 서비스를 제공하고 있다.",
+          "en": "A squad that works at Coin Rush, the Ark's largest casino and entertainment center.\nCitizens who come here to put their luck to the test will get to experience the top-tier service on offer.",
+          "ja": "アークで最も大規模なゲームセンター\n「コインラッシュ」に勤務している部隊。\n運試しに訪れる市民のために\n最高のサービスを提供している。",
+          "zh-TW": "在方舟內規模最大的遊戲中心「金幣之戰」工作的妮姬部隊。\n為每天前來碰碰運氣的市民們提供最高品質的服務。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 228001,
+      "resourceId": 280,
+      "squad": {
+        "id": 23,
+        "key": "UnderworldQueen",
+        "iconResource": "icn_underworldqueen",
+        "name": {
+          "ko": "언더월드 퀸",
+          "en": "Underworld Queen",
+          "ja": "アンダーワールドクイーン",
+          "zh-TW": "黑道女王部隊"
+        },
+        "description": {
+          "ko": "테트라에서 [음지]라 불리는 방주의 어둠을 제어하기 위해 만든 스쿼드.\n방주 뒷세계 3대 조직, 세이메이카이, 모란회, 헤도니아의 보스들로 구성되어 있다.",
+          "en": "A squad formed by Tetra to oversee the criminal underworld in the Ark.\nIts members run the biggest gangs in the Ark: Seimeikai, Peony Association, and Hedonia.",
+          "ja": "テトラで「日陰」と呼ばれるアークの闇を\n制御するために作られた部隊。\nアーク裏社会の三大組織、清明会、牡丹会、\nヘッドニアのボスで構成されている。",
+          "zh-TW": "泰特拉為控制有「陰暗地帶」之稱的方舟黑暗面所組建的部隊。\n由方舟的黑社會三大組織——清明會、牡丹會、赫多尼亞的幾位領袖所組成。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 328101,
+      "resourceId": 281,
+      "squad": {
+        "id": 23,
+        "key": "UnderworldQueen",
+        "iconResource": "icn_underworldqueen",
+        "name": {
+          "ko": "언더월드 퀸",
+          "en": "Underworld Queen",
+          "ja": "アンダーワールドクイーン",
+          "zh-TW": "黑道女王部隊"
+        },
+        "description": {
+          "ko": "테트라에서 [음지]라 불리는 방주의 어둠을 제어하기 위해 만든 스쿼드.\n방주 뒷세계 3대 조직, 세이메이카이, 모란회, 헤도니아의 보스들로 구성되어 있다.",
+          "en": "A squad formed by Tetra to oversee the criminal underworld in the Ark.\nIts members run the biggest gangs in the Ark: Seimeikai, Peony Association, and Hedonia.",
+          "ja": "テトラで「日陰」と呼ばれるアークの闇を\n制御するために作られた部隊。\nアーク裏社会の三大組織、清明会、牡丹会、\nヘッドニアのボスで構成されている。",
+          "zh-TW": "泰特拉為控制有「陰暗地帶」之稱的方舟黑暗面所組建的部隊。\n由方舟的黑社會三大組織——清明會、牡丹會、赫多尼亞的幾位領袖所組成。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 328201,
+      "resourceId": 282,
+      "squad": {
+        "id": 23,
+        "key": "UnderworldQueen",
+        "iconResource": "icn_underworldqueen",
+        "name": {
+          "ko": "언더월드 퀸",
+          "en": "Underworld Queen",
+          "ja": "アンダーワールドクイーン",
+          "zh-TW": "黑道女王部隊"
+        },
+        "description": {
+          "ko": "테트라에서 [음지]라 불리는 방주의 어둠을 제어하기 위해 만든 스쿼드.\n방주 뒷세계 3대 조직, 세이메이카이, 모란회, 헤도니아의 보스들로 구성되어 있다.",
+          "en": "A squad formed by Tetra to oversee the criminal underworld in the Ark.\nIts members run the biggest gangs in the Ark: Seimeikai, Peony Association, and Hedonia.",
+          "ja": "テトラで「日陰」と呼ばれるアークの闇を\n制御するために作られた部隊。\nアーク裏社会の三大組織、清明会、牡丹会、\nヘッドニアのボスで構成されている。",
+          "zh-TW": "泰特拉為控制有「陰暗地帶」之稱的方舟黑暗面所組建的部隊。\n由方舟的黑社會三大組織——清明會、牡丹會、赫多尼亞的幾位領袖所組成。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 328301,
+      "resourceId": 283,
+      "squad": {
+        "id": 23,
+        "key": "UnderworldQueen",
+        "iconResource": "icn_underworldqueen",
+        "name": {
+          "ko": "언더월드 퀸",
+          "en": "Underworld Queen",
+          "ja": "アンダーワールドクイーン",
+          "zh-TW": "黑道女王部隊"
+        },
+        "description": {
+          "ko": "테트라에서 [음지]라 불리는 방주의 어둠을 제어하기 위해 만든 스쿼드.\n방주 뒷세계 3대 조직, 세이메이카이, 모란회, 헤도니아의 보스들로 구성되어 있다.",
+          "en": "A squad formed by Tetra to oversee the criminal underworld in the Ark.\nIts members run the biggest gangs in the Ark: Seimeikai, Peony Association, and Hedonia.",
+          "ja": "テトラで「日陰」と呼ばれるアークの闇を\n制御するために作られた部隊。\nアーク裏社会の三大組織、清明会、牡丹会、\nヘッドニアのボスで構成されている。",
+          "zh-TW": "泰特拉為控制有「陰暗地帶」之稱的方舟黑暗面所組建的部隊。\n由方舟的黑社會三大組織——清明會、牡丹會、赫多尼亞的幾位領袖所組成。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 328401,
+      "resourceId": 284,
+      "squad": {
+        "id": 23,
+        "key": "UnderworldQueen",
+        "iconResource": "icn_underworldqueen",
+        "name": {
+          "ko": "언더월드 퀸",
+          "en": "Underworld Queen",
+          "ja": "アンダーワールドクイーン",
+          "zh-TW": "黑道女王部隊"
+        },
+        "description": {
+          "ko": "테트라에서 [음지]라 불리는 방주의 어둠을 제어하기 위해 만든 스쿼드.\n방주 뒷세계 3대 조직, 세이메이카이, 모란회, 헤도니아의 보스들로 구성되어 있다.",
+          "en": "A squad formed by Tetra to oversee the criminal underworld in the Ark.\nIts members run the biggest gangs in the Ark: Seimeikai, Peony Association, and Hedonia.",
+          "ja": "テトラで「日陰」と呼ばれるアークの闇を\n制御するために作られた部隊。\nアーク裏社会の三大組織、清明会、牡丹会、\nヘッドニアのボスで構成されている。",
+          "zh-TW": "泰特拉為控制有「陰暗地帶」之稱的方舟黑暗面所組建的部隊。\n由方舟的黑社會三大組織——清明會、牡丹會、赫多尼亞的幾位領袖所組成。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 129001,
+      "resourceId": 290,
+      "squad": {
+        "id": 21,
+        "key": "MMR",
+        "iconResource": "icn_mmr",
+        "name": {
+          "ko": "M.M.R.",
+          "en": "M.M.R.",
+          "ja": "M.M.R.",
+          "zh-TW": "M.M.R."
+        },
+        "description": {
+          "ko": "미실리스의 기술력을 지원받아 운용하는 중앙 정부군의 방주 병기 개발 부서.\n정식 명칭은 Missilis Military Research Center이며, 약칭은 M.M.R.로 미미르라고 읽는다.",
+          "en": "The Central Government's Ark weapon research unit, which utilizes Missilis technology. Its formal name is the Missilis Military Research Center, or M.M.R. for short.",
+          "ja": "ミシリスの技術力を借りて運営する\\n中央政府軍のアーク兵器開発部署\n正式名称はMissilis Military Research Centerで、略称はM.M.R.である",
+          "zh-TW": "中央政府軍的方舟武器開發部門，得到了米西利斯的技術支援。\n正式名稱為Missilis Military Research Center，簡稱M.M.R.部隊。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 129101,
+      "resourceId": 291,
+      "squad": {
+        "id": 21,
+        "key": "MMR",
+        "iconResource": "icn_mmr",
+        "name": {
+          "ko": "M.M.R.",
+          "en": "M.M.R.",
+          "ja": "M.M.R.",
+          "zh-TW": "M.M.R."
+        },
+        "description": {
+          "ko": "미실리스의 기술력을 지원받아 운용하는 중앙 정부군의 방주 병기 개발 부서.\n정식 명칭은 Missilis Military Research Center이며, 약칭은 M.M.R.로 미미르라고 읽는다.",
+          "en": "The Central Government's Ark weapon research unit, which utilizes Missilis technology. Its formal name is the Missilis Military Research Center, or M.M.R. for short.",
+          "ja": "ミシリスの技術力を借りて運営する\\n中央政府軍のアーク兵器開発部署\n正式名称はMissilis Military Research Centerで、略称はM.M.R.である",
+          "zh-TW": "中央政府軍的方舟武器開發部門，得到了米西利斯的技術支援。\n正式名稱為Missilis Military Research Center，簡稱M.M.R.部隊。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 230001,
+      "resourceId": 300,
+      "squad": {
+        "id": 34,
+        "key": "Replace",
+        "iconResource": "icn_replace",
+        "name": {
+          "ko": "리플레이스",
+          "en": "Replace",
+          "ja": "リプレイス",
+          "zh-TW": "替代者部隊"
+        },
+        "description": {
+          "ko": "중앙 정부에서 3대 회사에 요청해 만들어낸 양산형 니케들. 방주 내의 테러를 방지하고 제압할 용도로 사용하기 위해 만들어졌다.",
+          "en": "The Central Government's mass-produced Nikkes manufactured by the Big Three. \nThey are used to both prevent and suppress terrorist attacks.",
+          "ja": "中央政府が三大企業に要請して\n作り出した量産型ニケ。\nアーク内のテロを防ぎ、制圧するために作られた。",
+          "zh-TW": "由中央政府委託三大公司所生產的量產型妮姬。為了防止並鎮壓方舟內的恐怖攻擊而生產。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 230101,
+      "resourceId": 301,
+      "squad": {
+        "id": 34,
+        "key": "Replace",
+        "iconResource": "icn_replace",
+        "name": {
+          "ko": "리플레이스",
+          "en": "Replace",
+          "ja": "リプレイス",
+          "zh-TW": "替代者部隊"
+        },
+        "description": {
+          "ko": "중앙 정부에서 3대 회사에 요청해 만들어낸 양산형 니케들. 방주 내의 테러를 방지하고 제압할 용도로 사용하기 위해 만들어졌다.",
+          "en": "The Central Government's mass-produced Nikkes manufactured by the Big Three. \nThey are used to both prevent and suppress terrorist attacks.",
+          "ja": "中央政府が三大企業に要請して\n作り出した量産型ニケ。\nアーク内のテロを防ぎ、制圧するために作られた。",
+          "zh-TW": "由中央政府委託三大公司所生產的量產型妮姬。為了防止並鎮壓方舟內的恐怖攻擊而生產。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 130201,
+      "resourceId": 302,
+      "squad": {
+        "id": 34,
+        "key": "Replace",
+        "iconResource": "icn_replace",
+        "name": {
+          "ko": "리플레이스",
+          "en": "Replace",
+          "ja": "リプレイス",
+          "zh-TW": "替代者部隊"
+        },
+        "description": {
+          "ko": "중앙 정부에서 3대 회사에 요청해 만들어낸 양산형 니케들. 방주 내의 테러를 방지하고 제압할 용도로 사용하기 위해 만들어졌다.",
+          "en": "The Central Government's mass-produced Nikkes manufactured by the Big Three. \nThey are used to both prevent and suppress terrorist attacks.",
+          "ja": "中央政府が三大企業に要請して\n作り出した量産型ニケ。\nアーク内のテロを防ぎ、制圧するために作られた。",
+          "zh-TW": "由中央政府委託三大公司所生產的量產型妮姬。為了防止並鎮壓方舟內的恐怖攻擊而生產。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 130301,
+      "resourceId": 303,
+      "squad": {
+        "id": 34,
+        "key": "Replace",
+        "iconResource": "icn_replace",
+        "name": {
+          "ko": "리플레이스",
+          "en": "Replace",
+          "ja": "リプレイス",
+          "zh-TW": "替代者部隊"
+        },
+        "description": {
+          "ko": "중앙 정부에서 3대 회사에 요청해 만들어낸 양산형 니케들. 방주 내의 테러를 방지하고 제압할 용도로 사용하기 위해 만들어졌다.",
+          "en": "The Central Government's mass-produced Nikkes manufactured by the Big Three. \nThey are used to both prevent and suppress terrorist attacks.",
+          "ja": "中央政府が三大企業に要請して\n作り出した量産型ニケ。\nアーク内のテロを防ぎ、制圧するために作られた。",
+          "zh-TW": "由中央政府委託三大公司所生產的量產型妮姬。為了防止並鎮壓方舟內的恐怖攻擊而生產。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 330401,
+      "resourceId": 304,
+      "squad": {
+        "id": 34,
+        "key": "Replace",
+        "iconResource": "icn_replace",
+        "name": {
+          "ko": "리플레이스",
+          "en": "Replace",
+          "ja": "リプレイス",
+          "zh-TW": "替代者部隊"
+        },
+        "description": {
+          "ko": "중앙 정부에서 3대 회사에 요청해 만들어낸 양산형 니케들. 방주 내의 테러를 방지하고 제압할 용도로 사용하기 위해 만들어졌다.",
+          "en": "The Central Government's mass-produced Nikkes manufactured by the Big Three. \nThey are used to both prevent and suppress terrorist attacks.",
+          "ja": "中央政府が三大企業に要請して\n作り出した量産型ニケ。\nアーク内のテロを防ぎ、制圧するために作られた。",
+          "zh-TW": "由中央政府委託三大公司所生產的量產型妮姬。為了防止並鎮壓方舟內的恐怖攻擊而生產。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 330501,
+      "resourceId": 305,
+      "squad": {
+        "id": 34,
+        "key": "Replace",
+        "iconResource": "icn_replace",
+        "name": {
+          "ko": "리플레이스",
+          "en": "Replace",
+          "ja": "リプレイス",
+          "zh-TW": "替代者部隊"
+        },
+        "description": {
+          "ko": "중앙 정부에서 3대 회사에 요청해 만들어낸 양산형 니케들. 방주 내의 테러를 방지하고 제압할 용도로 사용하기 위해 만들어졌다.",
+          "en": "The Central Government's mass-produced Nikkes manufactured by the Big Three. \nThey are used to both prevent and suppress terrorist attacks.",
+          "ja": "中央政府が三大企業に要請して\n作り出した量産型ニケ。\nアーク内のテロを防ぎ、制圧するために作られた。",
+          "zh-TW": "由中央政府委託三大公司所生產的量產型妮姬。為了防止並鎮壓方舟內的恐怖攻擊而生產。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 230601,
+      "resourceId": 306,
+      "squad": {
+        "id": 34,
+        "key": "Replace",
+        "iconResource": "icn_replace",
+        "name": {
+          "ko": "리플레이스",
+          "en": "Replace",
+          "ja": "リプレイス",
+          "zh-TW": "替代者部隊"
+        },
+        "description": {
+          "ko": "중앙 정부에서 3대 회사에 요청해 만들어낸 양산형 니케들. 방주 내의 테러를 방지하고 제압할 용도로 사용하기 위해 만들어졌다.",
+          "en": "The Central Government's mass-produced Nikkes manufactured by the Big Three. \nThey are used to both prevent and suppress terrorist attacks.",
+          "ja": "中央政府が三大企業に要請して\n作り出した量産型ニケ。\nアーク内のテロを防ぎ、制圧するために作られた。",
+          "zh-TW": "由中央政府委託三大公司所生產的量產型妮姬。為了防止並鎮壓方舟內的恐怖攻擊而生產。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 130701,
+      "resourceId": 307,
+      "squad": {
+        "id": 34,
+        "key": "Replace",
+        "iconResource": "icn_replace",
+        "name": {
+          "ko": "리플레이스",
+          "en": "Replace",
+          "ja": "リプレイス",
+          "zh-TW": "替代者部隊"
+        },
+        "description": {
+          "ko": "중앙 정부에서 3대 회사에 요청해 만들어낸 양산형 니케들. 방주 내의 테러를 방지하고 제압할 용도로 사용하기 위해 만들어졌다.",
+          "en": "The Central Government's mass-produced Nikkes manufactured by the Big Three. \nThey are used to both prevent and suppress terrorist attacks.",
+          "ja": "中央政府が三大企業に要請して\n作り出した量産型ニケ。\nアーク内のテロを防ぎ、制圧するために作られた。",
+          "zh-TW": "由中央政府委託三大公司所生產的量產型妮姬。為了防止並鎮壓方舟內的恐怖攻擊而生產。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 330801,
+      "resourceId": 308,
+      "squad": {
+        "id": 34,
+        "key": "Replace",
+        "iconResource": "icn_replace",
+        "name": {
+          "ko": "리플레이스",
+          "en": "Replace",
+          "ja": "リプレイス",
+          "zh-TW": "替代者部隊"
+        },
+        "description": {
+          "ko": "중앙 정부에서 3대 회사에 요청해 만들어낸 양산형 니케들. 방주 내의 테러를 방지하고 제압할 용도로 사용하기 위해 만들어졌다.",
+          "en": "The Central Government's mass-produced Nikkes manufactured by the Big Three. \nThey are used to both prevent and suppress terrorist attacks.",
+          "ja": "中央政府が三大企業に要請して\n作り出した量産型ニケ。\nアーク内のテロを防ぎ、制圧するために作られた。",
+          "zh-TW": "由中央政府委託三大公司所生產的量產型妮姬。為了防止並鎮壓方舟內的恐怖攻擊而生產。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 331001,
+      "resourceId": 310,
+      "squad": {
+        "id": 25,
+        "key": "MaidForYou",
+        "iconResource": "icn_maidforyou",
+        "name": {
+          "ko": "메이드 포 유",
+          "en": "Maid For You",
+          "ja": "メイド・フォー・ユー",
+          "zh-TW": "專屬女僕部隊"
+        },
+        "description": {
+          "ko": "테트라에서 인류의 삶의 질을 높이기 위해 만든, 가사 도움용 생활 보조 스쿼드.\n청소, 요리, 빨래 등등 각기 특화된 분야를 맡고 있으며, 방주 시민이라면 누구나 그녀들을 파견해달라고 신청할 수 있다.",
+          "en": "A squad of domestic service workers developed by Tetra Line, aimed at improving the quality of human life.\nEach member has their own area of expertise, such as sweeping, cooking, and washing. Anyone who is an Ark citizen and requires assistance can apply for their services.",
+          "ja": "テトラが人類の生活の質の向上のために作った、\\n家事支援用の生活補助部隊。\n掃除、料理、洗濯などそれぞれ専門とする分野を\\n担当し、アーク市民なら誰でも彼女たちを\\n派遣してほしいと申し込むことができる。",
+          "zh-TW": "泰特拉為提高人類的生活品質而製造的，用於家務輔助的生活型部隊。\n每個成員都在打掃、烹飪、洗衣等方面各有所長。任何方舟市民都能夠申請調用她們。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 331101,
+      "resourceId": 311,
+      "squad": {
+        "id": 25,
+        "key": "MaidForYou",
+        "iconResource": "icn_maidforyou",
+        "name": {
+          "ko": "메이드 포 유",
+          "en": "Maid For You",
+          "ja": "メイド・フォー・ユー",
+          "zh-TW": "專屬女僕部隊"
+        },
+        "description": {
+          "ko": "테트라에서 인류의 삶의 질을 높이기 위해 만든, 가사 도움용 생활 보조 스쿼드.\n청소, 요리, 빨래 등등 각기 특화된 분야를 맡고 있으며, 방주 시민이라면 누구나 그녀들을 파견해달라고 신청할 수 있다.",
+          "en": "A squad of domestic service workers developed by Tetra Line, aimed at improving the quality of human life.\nEach member has their own area of expertise, such as sweeping, cooking, and washing. Anyone who is an Ark citizen and requires assistance can apply for their services.",
+          "ja": "テトラが人類の生活の質の向上のために作った、\\n家事支援用の生活補助部隊。\n掃除、料理、洗濯などそれぞれ専門とする分野を\\n担当し、アーク市民なら誰でも彼女たちを\\n派遣してほしいと申し込むことができる。",
+          "zh-TW": "泰特拉為提高人類的生活品質而製造的，用於家務輔助的生活型部隊。\n每個成員都在打掃、烹飪、洗衣等方面各有所長。任何方舟市民都能夠申請調用她們。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 331201,
+      "resourceId": 312,
+      "squad": {
+        "id": 25,
+        "key": "MaidForYou",
+        "iconResource": "icn_maidforyou",
+        "name": {
+          "ko": "메이드 포 유",
+          "en": "Maid For You",
+          "ja": "メイド・フォー・ユー",
+          "zh-TW": "專屬女僕部隊"
+        },
+        "description": {
+          "ko": "테트라에서 인류의 삶의 질을 높이기 위해 만든, 가사 도움용 생활 보조 스쿼드.\n청소, 요리, 빨래 등등 각기 특화된 분야를 맡고 있으며, 방주 시민이라면 누구나 그녀들을 파견해달라고 신청할 수 있다.",
+          "en": "A squad of domestic service workers developed by Tetra Line, aimed at improving the quality of human life.\nEach member has their own area of expertise, such as sweeping, cooking, and washing. Anyone who is an Ark citizen and requires assistance can apply for their services.",
+          "ja": "テトラが人類の生活の質の向上のために作った、\\n家事支援用の生活補助部隊。\n掃除、料理、洗濯などそれぞれ専門とする分野を\\n担当し、アーク市民なら誰でも彼女たちを\\n派遣してほしいと申し込むことができる。",
+          "zh-TW": "泰特拉為提高人類的生活品質而製造的，用於家務輔助的生活型部隊。\n每個成員都在打掃、烹飪、洗衣等方面各有所長。任何方舟市民都能夠申請調用她們。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 231301,
+      "resourceId": 313,
+      "squad": {
+        "id": 25,
+        "key": "MaidForYou",
+        "iconResource": "icn_maidforyou",
+        "name": {
+          "ko": "메이드 포 유",
+          "en": "Maid For You",
+          "ja": "メイド・フォー・ユー",
+          "zh-TW": "專屬女僕部隊"
+        },
+        "description": {
+          "ko": "테트라에서 인류의 삶의 질을 높이기 위해 만든, 가사 도움용 생활 보조 스쿼드.\n청소, 요리, 빨래 등등 각기 특화된 분야를 맡고 있으며, 방주 시민이라면 누구나 그녀들을 파견해달라고 신청할 수 있다.",
+          "en": "A squad of domestic service workers developed by Tetra Line, aimed at improving the quality of human life.\nEach member has their own area of expertise, such as sweeping, cooking, and washing. Anyone who is an Ark citizen and requires assistance can apply for their services.",
+          "ja": "テトラが人類の生活の質の向上のために作った、\\n家事支援用の生活補助部隊。\n掃除、料理、洗濯などそれぞれ専門とする分野を\\n担当し、アーク市民なら誰でも彼女たちを\\n派遣してほしいと申し込むことができる。",
+          "zh-TW": "泰特拉為提高人類的生活品質而製造的，用於家務輔助的生活型部隊。\n每個成員都在打掃、烹飪、洗衣等方面各有所長。任何方舟市民都能夠申請調用她們。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 331401,
+      "resourceId": 314,
+      "squad": {
+        "id": 25,
+        "key": "MaidForYou",
+        "iconResource": "icn_maidforyou",
+        "name": {
+          "ko": "메이드 포 유",
+          "en": "Maid For You",
+          "ja": "メイド・フォー・ユー",
+          "zh-TW": "專屬女僕部隊"
+        },
+        "description": {
+          "ko": "테트라에서 인류의 삶의 질을 높이기 위해 만든, 가사 도움용 생활 보조 스쿼드.\n청소, 요리, 빨래 등등 각기 특화된 분야를 맡고 있으며, 방주 시민이라면 누구나 그녀들을 파견해달라고 신청할 수 있다.",
+          "en": "A squad of domestic service workers developed by Tetra Line, aimed at improving the quality of human life.\nEach member has their own area of expertise, such as sweeping, cooking, and washing. Anyone who is an Ark citizen and requires assistance can apply for their services.",
+          "ja": "テトラが人類の生活の質の向上のために作った、\\n家事支援用の生活補助部隊。\n掃除、料理、洗濯などそれぞれ専門とする分野を\\n担当し、アーク市民なら誰でも彼女たちを\\n派遣してほしいと申し込むことができる。",
+          "zh-TW": "泰特拉為提高人類的生活品質而製造的，用於家務輔助的生活型部隊。\n每個成員都在打掃、烹飪、洗衣等方面各有所長。任何方舟市民都能夠申請調用她們。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 331501,
+      "resourceId": 315,
+      "squad": {
+        "id": 25,
+        "key": "MaidForYou",
+        "iconResource": "icn_maidforyou",
+        "name": {
+          "ko": "메이드 포 유",
+          "en": "Maid For You",
+          "ja": "メイド・フォー・ユー",
+          "zh-TW": "專屬女僕部隊"
+        },
+        "description": {
+          "ko": "테트라에서 인류의 삶의 질을 높이기 위해 만든, 가사 도움용 생활 보조 스쿼드.\n청소, 요리, 빨래 등등 각기 특화된 분야를 맡고 있으며, 방주 시민이라면 누구나 그녀들을 파견해달라고 신청할 수 있다.",
+          "en": "A squad of domestic service workers developed by Tetra Line, aimed at improving the quality of human life.\nEach member has their own area of expertise, such as sweeping, cooking, and washing. Anyone who is an Ark citizen and requires assistance can apply for their services.",
+          "ja": "テトラが人類の生活の質の向上のために作った、\\n家事支援用の生活補助部隊。\n掃除、料理、洗濯などそれぞれ専門とする分野を\\n担当し、アーク市民なら誰でも彼女たちを\\n派遣してほしいと申し込むことができる。",
+          "zh-TW": "泰特拉為提高人類的生活品質而製造的，用於家務輔助的生活型部隊。\n每個成員都在打掃、烹飪、洗衣等方面各有所長。任何方舟市民都能夠申請調用她們。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 331601,
+      "resourceId": 316,
+      "squad": {
+        "id": 25,
+        "key": "MaidForYou",
+        "iconResource": "icn_maidforyou",
+        "name": {
+          "ko": "메이드 포 유",
+          "en": "Maid For You",
+          "ja": "メイド・フォー・ユー",
+          "zh-TW": "專屬女僕部隊"
+        },
+        "description": {
+          "ko": "테트라에서 인류의 삶의 질을 높이기 위해 만든, 가사 도움용 생활 보조 스쿼드.\n청소, 요리, 빨래 등등 각기 특화된 분야를 맡고 있으며, 방주 시민이라면 누구나 그녀들을 파견해달라고 신청할 수 있다.",
+          "en": "A squad of domestic service workers developed by Tetra Line, aimed at improving the quality of human life.\nEach member has their own area of expertise, such as sweeping, cooking, and washing. Anyone who is an Ark citizen and requires assistance can apply for their services.",
+          "ja": "テトラが人類の生活の質の向上のために作った、\\n家事支援用の生活補助部隊。\n掃除、料理、洗濯などそれぞれ専門とする分野を\\n担当し、アーク市民なら誰でも彼女たちを\\n派遣してほしいと申し込むことができる。",
+          "zh-TW": "泰特拉為提高人類的生活品質而製造的，用於家務輔助的生活型部隊。\n每個成員都在打掃、烹飪、洗衣等方面各有所長。任何方舟市民都能夠申請調用她們。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 232101,
+      "resourceId": 321,
+      "squad": {
+        "id": 46,
+        "key": "Akademeia",
+        "iconResource": "icn_academia",
+        "name": {
+          "ko": "아카데미아",
+          "en": "Academia",
+          "ja": "アカデミア",
+          "zh-TW": "學術界部隊"
+        },
+        "description": {
+          "ko": "미미르 부속 고등학교의 가능성을 보고 엘리시온이 제작한 교육에 특화된 니케 스쿼드.\n지상 탈환을 위해 뛰어난 니케를 교육해 내는 역할을 맡고 있다.",
+          "en": "A Nikke squad specially manufactured by Elysion for educational purposes after the company noticed the potential of the M.M.R. Vocational School.\nThey are responsible for taking Nikkes that show promise and honing their skills so that they can reclaim the surface one day.",
+          "ja": "M.M.R.附属高校の可能性を見て、\nエリシオンが製作した教育に特化したニケ部隊。\n地上奪還のために、優秀なニケを教育するという\n役割を担っている。",
+          "zh-TW": "注意到M.M.R.附屬高中的可能性後，\n由極樂淨土所開發，專門用來培訓的妮姬部隊。\n為了奪回地面，她們擔負著培訓優秀妮姬的重任。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 232201,
+      "resourceId": 322,
+      "squad": {
+        "id": 46,
+        "key": "Akademeia",
+        "iconResource": "icn_academia",
+        "name": {
+          "ko": "아카데미아",
+          "en": "Academia",
+          "ja": "アカデミア",
+          "zh-TW": "學術界部隊"
+        },
+        "description": {
+          "ko": "미미르 부속 고등학교의 가능성을 보고 엘리시온이 제작한 교육에 특화된 니케 스쿼드.\n지상 탈환을 위해 뛰어난 니케를 교육해 내는 역할을 맡고 있다.",
+          "en": "A Nikke squad specially manufactured by Elysion for educational purposes after the company noticed the potential of the M.M.R. Vocational School.\nThey are responsible for taking Nikkes that show promise and honing their skills so that they can reclaim the surface one day.",
+          "ja": "M.M.R.附属高校の可能性を見て、\nエリシオンが製作した教育に特化したニケ部隊。\n地上奪還のために、優秀なニケを教育するという\n役割を担っている。",
+          "zh-TW": "注意到M.M.R.附屬高中的可能性後，\n由極樂淨土所開發，專門用來培訓的妮姬部隊。\n為了奪回地面，她們擔負著培訓優秀妮姬的重任。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 433001,
+      "resourceId": 330,
+      "squad": {
+        "id": 27,
+        "key": "Weissritter",
+        "iconResource": "icn_weissritter",
+        "name": {
+          "ko": "바이스리터",
+          "en": "White Knight",
+          "ja": "ヴァイスリッター",
+          "zh-TW": "白騎士部隊"
+        },
+        "description": {
+          "ko": "통칭 백기사.\n지상에 위치한 어느 고성을 [크라운 왕국]이라 칭한 후, 본거지로 삼고 있는 필그림.\n왕국의 백성을 늘리는 것에 열을 올리고 있다.",
+          "en": "Pilgrims who named an old castle on the surface \"Crown Kingdom\" and made it their stronghold. They're passionate about increasing the kingdom's population.",
+          "ja": "通称・白騎士。\n地上に位置する、とある古城を\n「クラウン王国」と定めた後、\nそこを本拠地としているピルグリム。\n王国の民を増やすことに情熱を注いでいる。",
+          "zh-TW": "統稱為白騎士。\n將位於地面的某座古堡稱作「皇冠王國」，並將其作為根據地的朝聖者。\n目前熱衷於招募更多的王國子民。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 433101,
+      "resourceId": 331,
+      "squad": {
+        "id": 27,
+        "key": "Weissritter",
+        "iconResource": "icn_weissritter",
+        "name": {
+          "ko": "바이스리터",
+          "en": "White Knight",
+          "ja": "ヴァイスリッター",
+          "zh-TW": "白騎士部隊"
+        },
+        "description": {
+          "ko": "통칭 백기사.\n지상에 위치한 어느 고성을 [크라운 왕국]이라 칭한 후, 본거지로 삼고 있는 필그림.\n왕국의 백성을 늘리는 것에 열을 올리고 있다.",
+          "en": "Pilgrims who named an old castle on the surface \"Crown Kingdom\" and made it their stronghold. They're passionate about increasing the kingdom's population.",
+          "ja": "通称・白騎士。\n地上に位置する、とある古城を\n「クラウン王国」と定めた後、\nそこを本拠地としているピルグリム。\n王国の民を増やすことに情熱を注いでいる。",
+          "zh-TW": "統稱為白騎士。\n將位於地面的某座古堡稱作「皇冠王國」，並將其作為根據地的朝聖者。\n目前熱衷於招募更多的王國子民。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 235001,
+      "resourceId": 350,
+      "squad": {
+        "id": 39,
+        "key": "Aegis",
+        "iconResource": "icn_aegis",
+        "name": {
+          "ko": "이지스",
+          "en": "Aegis",
+          "ja": "イージス",
+          "zh-TW": "宙斯盾部隊"
+        },
+        "description": {
+          "ko": "해상전을 위해 특수 조직된 해군 스쿼드. 스쿼드 내 모든 니케가 수영이 가능하며 대 랩쳐용 전함 어드마이어 호를 보유하고 있다.\n그러나 지하에 위치하고 있는 방주에 바다는 있을 수 없기에, 늘 수영장 위에 어드마이어 호를 띄워놓고 훈련만 하고 있어 많은 이들의 조롱을 당하고 있다.",
+          "en": "A squad built for naval combat, whose members are capable swimmers. They own a warship named the \"Admire,\" which was captured from the Raptures. \nThe lack of open water in the subterranean Ark forces Aegis to conduct training exercises in the local swimming pool, making them somewhat of a laughingstock.",
+          "ja": "海上戦に備え、特別に組織された海軍部隊。\n部隊内のニケは全員泳ぐことができ、対ラプチャー\n用戦艦であるアドマイアー号を保有する。\nしかし地下に位置するアークに海などあるはずが\nなく、プールにアドマイアー号を浮かべ、訓練\nばかりしているため、皆から鼻で笑われている。",
+          "zh-TW": "專為海戰而組建的海軍部隊。部隊內的所有妮姬均會游泳，並擁有萊徹用戰艦：讚美號。\n但是位於地下的方舟內不可能有大海，讚美號只能在泳池進行訓練，因此受到許多人的嘲笑。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 235101,
+      "resourceId": 351,
+      "squad": {
+        "id": 39,
+        "key": "Aegis",
+        "iconResource": "icn_aegis",
+        "name": {
+          "ko": "이지스",
+          "en": "Aegis",
+          "ja": "イージス",
+          "zh-TW": "宙斯盾部隊"
+        },
+        "description": {
+          "ko": "해상전을 위해 특수 조직된 해군 스쿼드. 스쿼드 내 모든 니케가 수영이 가능하며 대 랩쳐용 전함 어드마이어 호를 보유하고 있다.\n그러나 지하에 위치하고 있는 방주에 바다는 있을 수 없기에, 늘 수영장 위에 어드마이어 호를 띄워놓고 훈련만 하고 있어 많은 이들의 조롱을 당하고 있다.",
+          "en": "A squad built for naval combat, whose members are capable swimmers. They own a warship named the \"Admire,\" which was captured from the Raptures. \nThe lack of open water in the subterranean Ark forces Aegis to conduct training exercises in the local swimming pool, making them somewhat of a laughingstock.",
+          "ja": "海上戦に備え、特別に組織された海軍部隊。\n部隊内のニケは全員泳ぐことができ、対ラプチャー\n用戦艦であるアドマイアー号を保有する。\nしかし地下に位置するアークに海などあるはずが\nなく、プールにアドマイアー号を浮かべ、訓練\nばかりしているため、皆から鼻で笑われている。",
+          "zh-TW": "專為海戰而組建的海軍部隊。部隊內的所有妮姬均會游泳，並擁有萊徹用戰艦：讚美號。\n但是位於地下的方舟內不可能有大海，讚美號只能在泳池進行訓練，因此受到許多人的嘲笑。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 235201,
+      "resourceId": 352,
+      "squad": {
+        "id": 39,
+        "key": "Aegis",
+        "iconResource": "icn_aegis",
+        "name": {
+          "ko": "이지스",
+          "en": "Aegis",
+          "ja": "イージス",
+          "zh-TW": "宙斯盾部隊"
+        },
+        "description": {
+          "ko": "해상전을 위해 특수 조직된 해군 스쿼드. 스쿼드 내 모든 니케가 수영이 가능하며 대 랩쳐용 전함 어드마이어 호를 보유하고 있다.\n그러나 지하에 위치하고 있는 방주에 바다는 있을 수 없기에, 늘 수영장 위에 어드마이어 호를 띄워놓고 훈련만 하고 있어 많은 이들의 조롱을 당하고 있다.",
+          "en": "A squad built for naval combat, whose members are capable swimmers. They own a warship named the \"Admire,\" which was captured from the Raptures. \nThe lack of open water in the subterranean Ark forces Aegis to conduct training exercises in the local swimming pool, making them somewhat of a laughingstock.",
+          "ja": "海上戦に備え、特別に組織された海軍部隊。\n部隊内のニケは全員泳ぐことができ、対ラプチャー\n用戦艦であるアドマイアー号を保有する。\nしかし地下に位置するアークに海などあるはずが\nなく、プールにアドマイアー号を浮かべ、訓練\nばかりしているため、皆から鼻で笑われている。",
+          "zh-TW": "專為海戰而組建的海軍部隊。部隊內的所有妮姬均會游泳，並擁有萊徹用戰艦：讚美號。\n但是位於地下的方舟內不可能有大海，讚美號只能在泳池進行訓練，因此受到許多人的嘲笑。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 235301,
+      "resourceId": 353,
+      "squad": {
+        "id": 39,
+        "key": "Aegis",
+        "iconResource": "icn_aegis",
+        "name": {
+          "ko": "이지스",
+          "en": "Aegis",
+          "ja": "イージス",
+          "zh-TW": "宙斯盾部隊"
+        },
+        "description": {
+          "ko": "해상전을 위해 특수 조직된 해군 스쿼드. 스쿼드 내 모든 니케가 수영이 가능하며 대 랩쳐용 전함 어드마이어 호를 보유하고 있다.\n그러나 지하에 위치하고 있는 방주에 바다는 있을 수 없기에, 늘 수영장 위에 어드마이어 호를 띄워놓고 훈련만 하고 있어 많은 이들의 조롱을 당하고 있다.",
+          "en": "A squad built for naval combat, whose members are capable swimmers. They own a warship named the \"Admire,\" which was captured from the Raptures. \nThe lack of open water in the subterranean Ark forces Aegis to conduct training exercises in the local swimming pool, making them somewhat of a laughingstock.",
+          "ja": "海上戦に備え、特別に組織された海軍部隊。\n部隊内のニケは全員泳ぐことができ、対ラプチャー\n用戦艦であるアドマイアー号を保有する。\nしかし地下に位置するアークに海などあるはずが\nなく、プールにアドマイアー号を浮かべ、訓練\nばかりしているため、皆から鼻で笑われている。",
+          "zh-TW": "專為海戰而組建的海軍部隊。部隊內的所有妮姬均會游泳，並擁有萊徹用戰艦：讚美號。\n但是位於地下的方舟內不可能有大海，讚美號只能在泳池進行訓練，因此受到許多人的嘲笑。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 235401,
+      "resourceId": 354,
+      "squad": {
+        "id": 39,
+        "key": "Aegis",
+        "iconResource": "icn_aegis",
+        "name": {
+          "ko": "이지스",
+          "en": "Aegis",
+          "ja": "イージス",
+          "zh-TW": "宙斯盾部隊"
+        },
+        "description": {
+          "ko": "해상전을 위해 특수 조직된 해군 스쿼드. 스쿼드 내 모든 니케가 수영이 가능하며 대 랩쳐용 전함 어드마이어 호를 보유하고 있다.\n그러나 지하에 위치하고 있는 방주에 바다는 있을 수 없기에, 늘 수영장 위에 어드마이어 호를 띄워놓고 훈련만 하고 있어 많은 이들의 조롱을 당하고 있다.",
+          "en": "A squad built for naval combat, whose members are capable swimmers. They own a warship named the \"Admire,\" which was captured from the Raptures. \nThe lack of open water in the subterranean Ark forces Aegis to conduct training exercises in the local swimming pool, making them somewhat of a laughingstock.",
+          "ja": "海上戦に備え、特別に組織された海軍部隊。\n部隊内のニケは全員泳ぐことができ、対ラプチャー\n用戦艦であるアドマイアー号を保有する。\nしかし地下に位置するアークに海などあるはずが\nなく、プールにアドマイアー号を浮かべ、訓練\nばかりしているため、皆から鼻で笑われている。",
+          "zh-TW": "專為海戰而組建的海軍部隊。部隊內的所有妮姬均會游泳，並擁有萊徹用戰艦：讚美號。\n但是位於地下的方舟內不可能有大海，讚美號只能在泳池進行訓練，因此受到許多人的嘲笑。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 235501,
+      "resourceId": 355,
+      "squad": {
+        "id": 39,
+        "key": "Aegis",
+        "iconResource": "icn_aegis",
+        "name": {
+          "ko": "이지스",
+          "en": "Aegis",
+          "ja": "イージス",
+          "zh-TW": "宙斯盾部隊"
+        },
+        "description": {
+          "ko": "해상전을 위해 특수 조직된 해군 스쿼드. 스쿼드 내 모든 니케가 수영이 가능하며 대 랩쳐용 전함 어드마이어 호를 보유하고 있다.\n그러나 지하에 위치하고 있는 방주에 바다는 있을 수 없기에, 늘 수영장 위에 어드마이어 호를 띄워놓고 훈련만 하고 있어 많은 이들의 조롱을 당하고 있다.",
+          "en": "A squad built for naval combat, whose members are capable swimmers. They own a warship named the \"Admire,\" which was captured from the Raptures. \nThe lack of open water in the subterranean Ark forces Aegis to conduct training exercises in the local swimming pool, making them somewhat of a laughingstock.",
+          "ja": "海上戦に備え、特別に組織された海軍部隊。\n部隊内のニケは全員泳ぐことができ、対ラプチャー\n用戦艦であるアドマイアー号を保有する。\nしかし地下に位置するアークに海などあるはずが\nなく、プールにアドマイアー号を浮かべ、訓練\nばかりしているため、皆から鼻で笑われている。",
+          "zh-TW": "專為海戰而組建的海軍部隊。部隊內的所有妮姬均會游泳，並擁有萊徹用戰艦：讚美號。\n但是位於地下的方舟內不可能有大海，讚美號只能在泳池進行訓練，因此受到許多人的嘲笑。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 136101,
+      "resourceId": 361,
+      "squad": {
+        "id": 28,
+        "key": "HeavyGram",
+        "iconResource": "icn_heavygram",
+        "name": {
+          "ko": "헤비그램",
+          "en": "Heavy Gram",
+          "ja": "ヘビーグラム",
+          "zh-TW": "克重部隊"
+        },
+        "description": {
+          "ko": "미실리스 인더스트리에서 추진하고 있는 니케용 탑승 장비 T.A.V:H. 운용 스쿼드 중 하나.\n탑승 가능한 인간형 로봇과 파일럿인 니케가 스쿼드 멤버 하나로 취급된다.\n성능과 범용성 면에서 두각을 드러내고 있지만, 생산 코스트가 너무 높다는 단점이 있다.",
+          "en": "One of the T.A.V:H squads that use piloted mechs developed by Missilis Industry for Nikkes.\nThe piloted humanoid robot and the Nikke piloting it are considered as one squad member.\nAlthough the mech has garnered some reputation for its performance and versatility, one drawback is its excessively high production cost.",
+          "ja": "ミシリス・インダストリーで推進している\nニケ用搭乗装備T.A.V:H.運用部隊の1つ。\n搭乗可能なヒト型ロボットとパイロットであるニケが\n一組で1人の部隊メンバーとして扱われる。\n性能と汎用性の面で頭角を現しているが、\n生産コストが高すぎるという短所がある。",
+          "zh-TW": "米西利斯工業正在研發的妮姬專用載具T.A.V:H.的試用部隊之一。\n可乘坐的人形機器人和駕駛員妮姬被視為一個部隊的成員。\n雖然在性能和通用性上嶄露頭角，但缺點是生產成本太高。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 338001,
+      "resourceId": 380,
+      "squad": {
+        "id": 29,
+        "key": "HappyZoo",
+        "iconResource": "icn_happyzoo",
+        "name": {
+          "ko": "해피 주",
+          "en": "Happy Zoo",
+          "ja": "ハッピーズー",
+          "zh-TW": "快樂動物園部隊"
+        },
+        "description": {
+          "ko": "방주 내 모든 동물들을 관리하는 스쿼드.\n동물에 관한 일에서는 누구보다 열정적이고 희생적이다.\n지상을 탈환하여 자연 속에서 인간과 동물들이 함께 뛰어놀기를 간절히 희망하고 있다.",
+          "en": "The Ark's animal management squad.\nThey have incredible empathy for animals, and devote every fiber of their being to bettering the lives of animals.\nTheir greatest desire is to run wild in nature amongst the animals after reclaiming the surface.",
+          "ja": "アークの動物をすべて管理している部隊。\n動物に関することには誰よりも情熱を注ぎ、\\n献身的。\n地上を奪還して自然の中で人間と動物が\\n一緒に遊び回る日が来ることを切実に願っている。",
+          "zh-TW": "管理方舟內動物的部隊。\n凡是與動物相關的事，該部隊比任何人都充滿熱情、勇於犧牲。\n她們渴望人類奪回地面，夢想是人類與動物能夠在大自然中嬉戲玩耍。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 338101,
+      "resourceId": 381,
+      "squad": {
+        "id": 29,
+        "key": "HappyZoo",
+        "iconResource": "icn_happyzoo",
+        "name": {
+          "ko": "해피 주",
+          "en": "Happy Zoo",
+          "ja": "ハッピーズー",
+          "zh-TW": "快樂動物園部隊"
+        },
+        "description": {
+          "ko": "방주 내 모든 동물들을 관리하는 스쿼드.\n동물에 관한 일에서는 누구보다 열정적이고 희생적이다.\n지상을 탈환하여 자연 속에서 인간과 동물들이 함께 뛰어놀기를 간절히 희망하고 있다.",
+          "en": "The Ark's animal management squad.\nThey have incredible empathy for animals, and devote every fiber of their being to bettering the lives of animals.\nTheir greatest desire is to run wild in nature amongst the animals after reclaiming the surface.",
+          "ja": "アークの動物をすべて管理している部隊。\n動物に関することには誰よりも情熱を注ぎ、\\n献身的。\n地上を奪還して自然の中で人間と動物が\\n一緒に遊び回る日が来ることを切実に願っている。",
+          "zh-TW": "管理方舟內動物的部隊。\n凡是與動物相關的事，該部隊比任何人都充滿熱情、勇於犧牲。\n她們渴望人類奪回地面，夢想是人類與動物能夠在大自然中嬉戲玩耍。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 338201,
+      "resourceId": 382,
+      "squad": {
+        "id": 29,
+        "key": "HappyZoo",
+        "iconResource": "icn_happyzoo",
+        "name": {
+          "ko": "해피 주",
+          "en": "Happy Zoo",
+          "ja": "ハッピーズー",
+          "zh-TW": "快樂動物園部隊"
+        },
+        "description": {
+          "ko": "방주 내 모든 동물들을 관리하는 스쿼드.\n동물에 관한 일에서는 누구보다 열정적이고 희생적이다.\n지상을 탈환하여 자연 속에서 인간과 동물들이 함께 뛰어놀기를 간절히 희망하고 있다.",
+          "en": "The Ark's animal management squad.\nThey have incredible empathy for animals, and devote every fiber of their being to bettering the lives of animals.\nTheir greatest desire is to run wild in nature amongst the animals after reclaiming the surface.",
+          "ja": "アークの動物をすべて管理している部隊。\n動物に関することには誰よりも情熱を注ぎ、\\n献身的。\n地上を奪還して自然の中で人間と動物が\\n一緒に遊び回る日が来ることを切実に願っている。",
+          "zh-TW": "管理方舟內動物的部隊。\n凡是與動物相關的事，該部隊比任何人都充滿熱情、勇於犧牲。\n她們渴望人類奪回地面，夢想是人類與動物能夠在大自然中嬉戲玩耍。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 239001,
+      "resourceId": 390,
+      "squad": {
+        "id": 37,
+        "key": "SchoolCircle",
+        "iconResource": "icn_schoolcircle",
+        "name": {
+          "ko": "스쿨 서클",
+          "en": "School Circle",
+          "ja": "スクールサークル",
+          "zh-TW": "校園社團部隊"
+        },
+        "description": {
+          "ko": "후천적인 교육으로 니케들의 성능을 향상시키기 위해 만들어진 미미르 부속 고등학교의 학생들.\n우수한 성적을 거둔 학생들이 모여 실전 체험을 목적으로 한 방과 후 활동을 하기 위해 만들어졌다.",
+          "en": "A group of students from the M.M.R. Vocational School, an educational institution established to improve a Nikke's performance.\nThis squad comprises students who have excelled in their studies, and its members are placed in genuine combat situations outside of school hours.",
+          "ja": "後天的な教育でニケたちの性能を向上させるために\n作られたM.M.R.附属高校の学生たち。\n優秀な成績を収めた学生が放課後に集まって\n実践を体験するため作られた。",
+          "zh-TW": "M.M.R.附屬高中的學生團體，M.M.R.附屬高中是一所致力於透過後天教育提升妮姬性能而設立的學校。\n裡面匯集了許多成績優異的學生，也有以體驗實戰為目的的課外活動。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 139101,
+      "resourceId": 391,
+      "squad": {
+        "id": 37,
+        "key": "SchoolCircle",
+        "iconResource": "icn_schoolcircle",
+        "name": {
+          "ko": "스쿨 서클",
+          "en": "School Circle",
+          "ja": "スクールサークル",
+          "zh-TW": "校園社團部隊"
+        },
+        "description": {
+          "ko": "후천적인 교육으로 니케들의 성능을 향상시키기 위해 만들어진 미미르 부속 고등학교의 학생들.\n우수한 성적을 거둔 학생들이 모여 실전 체험을 목적으로 한 방과 후 활동을 하기 위해 만들어졌다.",
+          "en": "A group of students from the M.M.R. Vocational School, an educational institution established to improve a Nikke's performance.\nThis squad comprises students who have excelled in their studies, and its members are placed in genuine combat situations outside of school hours.",
+          "ja": "後天的な教育でニケたちの性能を向上させるために\n作られたM.M.R.附属高校の学生たち。\n優秀な成績を収めた学生が放課後に集まって\n実践を体験するため作られた。",
+          "zh-TW": "M.M.R.附屬高中的學生團體，M.M.R.附屬高中是一所致力於透過後天教育提升妮姬性能而設立的學校。\n裡面匯集了許多成績優異的學生，也有以體驗實戰為目的的課外活動。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 339201,
+      "resourceId": 392,
+      "squad": {
+        "id": 37,
+        "key": "SchoolCircle",
+        "iconResource": "icn_schoolcircle",
+        "name": {
+          "ko": "스쿨 서클",
+          "en": "School Circle",
+          "ja": "スクールサークル",
+          "zh-TW": "校園社團部隊"
+        },
+        "description": {
+          "ko": "후천적인 교육으로 니케들의 성능을 향상시키기 위해 만들어진 미미르 부속 고등학교의 학생들.\n우수한 성적을 거둔 학생들이 모여 실전 체험을 목적으로 한 방과 후 활동을 하기 위해 만들어졌다.",
+          "en": "A group of students from the M.M.R. Vocational School, an educational institution established to improve a Nikke's performance.\nThis squad comprises students who have excelled in their studies, and its members are placed in genuine combat situations outside of school hours.",
+          "ja": "後天的な教育でニケたちの性能を向上させるために\n作られたM.M.R.附属高校の学生たち。\n優秀な成績を収めた学生が放課後に集まって\n実践を体験するため作られた。",
+          "zh-TW": "M.M.R.附屬高中的學生團體，M.M.R.附屬高中是一所致力於透過後天教育提升妮姬性能而設立的學校。\n裡面匯集了許多成績優異的學生，也有以體驗實戰為目的的課外活動。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 140001,
+      "resourceId": 400,
+      "squad": {
+        "id": 30,
+        "key": "RealKindness",
+        "iconResource": "icn_realkindness",
+        "name": {
+          "ko": "리얼 카인드니스",
+          "en": "Real Kindness",
+          "ja": "リアルカインドネス",
+          "zh-TW": "真善美部隊"
+        },
+        "description": {
+          "ko": "흉악 범죄자를 가둬놓는 감옥, 갱생관에 갇혀있는 니케들의 스쿼드.\n미실리스 인더스트리의 실험작들로 구성되어 있으며, 이 덕에 각각이 유니크한 능력을 가지고 있다.\n모두가 흉악 범죄를 저지른 것은 아니지만 능력의 위험성이 높다고 판단하여 갱생관에 가둬져 있다.",
+          "en": "A Squad made up of Nikkes who are held in the Rehabilitation Center, which, despite its name, is closer to a prison that houses vicious criminals.\nAll of its members are experiments of the Missilis Industry, and each has their own unique ability.\nNot all of them are guilty of atrocious crimes. Some of them have been detained merely because of their presumed danger to society.",
+          "ja": "凶悪犯罪者を収容する監獄、更生館に\\n閉じ込められているニケたちの部隊。\nミシリス・インダストリーの実験作で\\n構成されており、それぞれ独特な能力を持つ。\n全員が凶悪犯罪を犯したわけではないが、\\n能力の危険性が高いという判断のもと\\n更生館に収容されている。",
+          "zh-TW": "被囚禁在專門關押重刑犯的監獄——\n更生館中的妮姬部隊。\n由米西利斯工業的實驗品組成，各自具備獨特的能力。\n並非所有人都因犯下惡性重罪而被拘禁；有些是因其本身能力非常危險，所以才被關在更生館裡。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 140101,
+      "resourceId": 401,
+      "squad": {
+        "id": 30,
+        "key": "RealKindness",
+        "iconResource": "icn_realkindness",
+        "name": {
+          "ko": "리얼 카인드니스",
+          "en": "Real Kindness",
+          "ja": "リアルカインドネス",
+          "zh-TW": "真善美部隊"
+        },
+        "description": {
+          "ko": "흉악 범죄자를 가둬놓는 감옥, 갱생관에 갇혀있는 니케들의 스쿼드.\n미실리스 인더스트리의 실험작들로 구성되어 있으며, 이 덕에 각각이 유니크한 능력을 가지고 있다.\n모두가 흉악 범죄를 저지른 것은 아니지만 능력의 위험성이 높다고 판단하여 갱생관에 가둬져 있다.",
+          "en": "A Squad made up of Nikkes who are held in the Rehabilitation Center, which, despite its name, is closer to a prison that houses vicious criminals.\nAll of its members are experiments of the Missilis Industry, and each has their own unique ability.\nNot all of them are guilty of atrocious crimes. Some of them have been detained merely because of their presumed danger to society.",
+          "ja": "凶悪犯罪者を収容する監獄、更生館に\\n閉じ込められているニケたちの部隊。\nミシリス・インダストリーの実験作で\\n構成されており、それぞれ独特な能力を持つ。\n全員が凶悪犯罪を犯したわけではないが、\\n能力の危険性が高いという判断のもと\\n更生館に収容されている。",
+          "zh-TW": "被囚禁在專門關押重刑犯的監獄——\n更生館中的妮姬部隊。\n由米西利斯工業的實驗品組成，各自具備獨特的能力。\n並非所有人都因犯下惡性重罪而被拘禁；有些是因其本身能力非常危險，所以才被關在更生館裡。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 140201,
+      "resourceId": 402,
+      "squad": {
+        "id": 30,
+        "key": "RealKindness",
+        "iconResource": "icn_realkindness",
+        "name": {
+          "ko": "리얼 카인드니스",
+          "en": "Real Kindness",
+          "ja": "リアルカインドネス",
+          "zh-TW": "真善美部隊"
+        },
+        "description": {
+          "ko": "흉악 범죄자를 가둬놓는 감옥, 갱생관에 갇혀있는 니케들의 스쿼드.\n미실리스 인더스트리의 실험작들로 구성되어 있으며, 이 덕에 각각이 유니크한 능력을 가지고 있다.\n모두가 흉악 범죄를 저지른 것은 아니지만 능력의 위험성이 높다고 판단하여 갱생관에 가둬져 있다.",
+          "en": "A Squad made up of Nikkes who are held in the Rehabilitation Center, which, despite its name, is closer to a prison that houses vicious criminals.\nAll of its members are experiments of the Missilis Industry, and each has their own unique ability.\nNot all of them are guilty of atrocious crimes. Some of them have been detained merely because of their presumed danger to society.",
+          "ja": "凶悪犯罪者を収容する監獄、更生館に\\n閉じ込められているニケたちの部隊。\nミシリス・インダストリーの実験作で\\n構成されており、それぞれ独特な能力を持つ。\n全員が凶悪犯罪を犯したわけではないが、\\n能力の危険性が高いという判断のもと\\n更生館に収容されている。",
+          "zh-TW": "被囚禁在專門關押重刑犯的監獄——\n更生館中的妮姬部隊。\n由米西利斯工業的實驗品組成，各自具備獨特的能力。\n並非所有人都因犯下惡性重罪而被拘禁；有些是因其本身能力非常危險，所以才被關在更生館裡。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 140301,
+      "resourceId": 403,
+      "squad": {
+        "id": 30,
+        "key": "RealKindness",
+        "iconResource": "icn_realkindness",
+        "name": {
+          "ko": "리얼 카인드니스",
+          "en": "Real Kindness",
+          "ja": "リアルカインドネス",
+          "zh-TW": "真善美部隊"
+        },
+        "description": {
+          "ko": "흉악 범죄자를 가둬놓는 감옥, 갱생관에 갇혀있는 니케들의 스쿼드.\n미실리스 인더스트리의 실험작들로 구성되어 있으며, 이 덕에 각각이 유니크한 능력을 가지고 있다.\n모두가 흉악 범죄를 저지른 것은 아니지만 능력의 위험성이 높다고 판단하여 갱생관에 가둬져 있다.",
+          "en": "A Squad made up of Nikkes who are held in the Rehabilitation Center, which, despite its name, is closer to a prison that houses vicious criminals.\nAll of its members are experiments of the Missilis Industry, and each has their own unique ability.\nNot all of them are guilty of atrocious crimes. Some of them have been detained merely because of their presumed danger to society.",
+          "ja": "凶悪犯罪者を収容する監獄、更生館に\\n閉じ込められているニケたちの部隊。\nミシリス・インダストリーの実験作で\\n構成されており、それぞれ独特な能力を持つ。\n全員が凶悪犯罪を犯したわけではないが、\\n能力の危険性が高いという判断のもと\\n更生館に収容されている。",
+          "zh-TW": "被囚禁在專門關押重刑犯的監獄——\n更生館中的妮姬部隊。\n由米西利斯工業的實驗品組成，各自具備獨特的能力。\n並非所有人都因犯下惡性重罪而被拘禁；有些是因其本身能力非常危險，所以才被關在更生館裡。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 140401,
+      "resourceId": 404,
+      "squad": {
+        "id": 30,
+        "key": "RealKindness",
+        "iconResource": "icn_realkindness",
+        "name": {
+          "ko": "리얼 카인드니스",
+          "en": "Real Kindness",
+          "ja": "リアルカインドネス",
+          "zh-TW": "真善美部隊"
+        },
+        "description": {
+          "ko": "흉악 범죄자를 가둬놓는 감옥, 갱생관에 갇혀있는 니케들의 스쿼드.\n미실리스 인더스트리의 실험작들로 구성되어 있으며, 이 덕에 각각이 유니크한 능력을 가지고 있다.\n모두가 흉악 범죄를 저지른 것은 아니지만 능력의 위험성이 높다고 판단하여 갱생관에 가둬져 있다.",
+          "en": "A Squad made up of Nikkes who are held in the Rehabilitation Center, which, despite its name, is closer to a prison that houses vicious criminals.\nAll of its members are experiments of the Missilis Industry, and each has their own unique ability.\nNot all of them are guilty of atrocious crimes. Some of them have been detained merely because of their presumed danger to society.",
+          "ja": "凶悪犯罪者を収容する監獄、更生館に\\n閉じ込められているニケたちの部隊。\nミシリス・インダストリーの実験作で\\n構成されており、それぞれ独特な能力を持つ。\n全員が凶悪犯罪を犯したわけではないが、\\n能力の危険性が高いという判断のもと\\n更生館に収容されている。",
+          "zh-TW": "被囚禁在專門關押重刑犯的監獄——\n更生館中的妮姬部隊。\n由米西利斯工業的實驗品組成，各自具備獨特的能力。\n並非所有人都因犯下惡性重罪而被拘禁；有些是因其本身能力非常危險，所以才被關在更生館裡。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 140501,
+      "resourceId": 405,
+      "squad": {
+        "id": 30,
+        "key": "RealKindness",
+        "iconResource": "icn_realkindness",
+        "name": {
+          "ko": "리얼 카인드니스",
+          "en": "Real Kindness",
+          "ja": "リアルカインドネス",
+          "zh-TW": "真善美部隊"
+        },
+        "description": {
+          "ko": "흉악 범죄자를 가둬놓는 감옥, 갱생관에 갇혀있는 니케들의 스쿼드.\n미실리스 인더스트리의 실험작들로 구성되어 있으며, 이 덕에 각각이 유니크한 능력을 가지고 있다.\n모두가 흉악 범죄를 저지른 것은 아니지만 능력의 위험성이 높다고 판단하여 갱생관에 가둬져 있다.",
+          "en": "A Squad made up of Nikkes who are held in the Rehabilitation Center, which, despite its name, is closer to a prison that houses vicious criminals.\nAll of its members are experiments of the Missilis Industry, and each has their own unique ability.\nNot all of them are guilty of atrocious crimes. Some of them have been detained merely because of their presumed danger to society.",
+          "ja": "凶悪犯罪者を収容する監獄、更生館に\\n閉じ込められているニケたちの部隊。\nミシリス・インダストリーの実験作で\\n構成されており、それぞれ独特な能力を持つ。\n全員が凶悪犯罪を犯したわけではないが、\\n能力の危険性が高いという判断のもと\\n更生館に収容されている。",
+          "zh-TW": "被囚禁在專門關押重刑犯的監獄——\n更生館中的妮姬部隊。\n由米西利斯工業的實驗品組成，各自具備獨特的能力。\n並非所有人都因犯下惡性重罪而被拘禁；有些是因其本身能力非常危險，所以才被關在更生館裡。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 141101,
+      "resourceId": 411,
+      "squad": {
+        "id": 35,
+        "key": "BotanicGarden",
+        "iconResource": "icn_botanicgarden",
+        "name": {
+          "ko": "보타닉 가든",
+          "en": "Botanic Garden",
+          "ja": "ボタニックガーデン",
+          "zh-TW": "植物園部隊"
+        },
+        "description": {
+          "ko": "방주 내 정원에서 식물들을 관리하는 스쿼드.\n지상에서 가져온 식물은 전용의 정원에서 유지하고 보존한다.",
+          "en": "The squad responsible for managing all plant life in the Ark's garden.\nThey cultivate and preserve plants brought from the surface in their garden, which is reserved specially for their own use.",
+          "ja": "アーク内の庭園で植物を管理する部隊。\n地上から運んだ植物を、専用の庭園で管理している。",
+          "zh-TW": "在方舟內的花園栽培植物的部隊。\n在專用花園裡養護及保存從地面帶回的植物。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 141201,
+      "resourceId": 412,
+      "squad": {
+        "id": 35,
+        "key": "BotanicGarden",
+        "iconResource": "icn_botanicgarden",
+        "name": {
+          "ko": "보타닉 가든",
+          "en": "Botanic Garden",
+          "ja": "ボタニックガーデン",
+          "zh-TW": "植物園部隊"
+        },
+        "description": {
+          "ko": "방주 내 정원에서 식물들을 관리하는 스쿼드.\n지상에서 가져온 식물은 전용의 정원에서 유지하고 보존한다.",
+          "en": "The squad responsible for managing all plant life in the Ark's garden.\nThey cultivate and preserve plants brought from the surface in their garden, which is reserved specially for their own use.",
+          "ja": "アーク内の庭園で植物を管理する部隊。\n地上から運んだ植物を、専用の庭園で管理している。",
+          "zh-TW": "在方舟內的花園栽培植物的部隊。\n在專用花園裡養護及保存從地面帶回的植物。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 343001,
+      "resourceId": 430,
+      "squad": {
+        "id": 36,
+        "key": "PrimaDonna",
+        "iconResource": "icn_primadonna",
+        "name": {
+          "ko": "프리마돈나",
+          "en": "Prima Donna",
+          "ja": "プリマドンナ",
+          "zh-TW": "首席女歌手部隊"
+        },
+        "description": {
+          "ko": "테트라에서 운용 중인 대중 음악 가수들의 스쿼드. \n각자 맡은 영역에서 큰 영향력을 행사하고 있는 거물들이며, 대중 문화에 대한 침투력 또한 지대해 중앙 정부에서 특별 관리 중이다.",
+          "en": "A hit music squad run by Tetra. Everyone in the squad is a massive superstar in their respective genre. They all exert a significant influence on pop culture, so the Central Government personally oversees them.",
+          "ja": "テトラが運用している人気歌手たちによる部隊。\nそれぞれ担当する分野で絶大な影響力を振るう\\n大物たちであり、大衆文化に対する\\n浸透力もすさまじいため\\n中央政府の特別管理対象となっている。",
+          "zh-TW": "泰特拉的流行音樂歌手部隊。\n每個人都是各自領域的翹楚，由於對大眾文化有強大的影響力，因此受到中央政府的特別管理。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 343101,
+      "resourceId": 431,
+      "squad": {
+        "id": 36,
+        "key": "PrimaDonna",
+        "iconResource": "icn_primadonna",
+        "name": {
+          "ko": "프리마돈나",
+          "en": "Prima Donna",
+          "ja": "プリマドンナ",
+          "zh-TW": "首席女歌手部隊"
+        },
+        "description": {
+          "ko": "테트라에서 운용 중인 대중 음악 가수들의 스쿼드. \n각자 맡은 영역에서 큰 영향력을 행사하고 있는 거물들이며, 대중 문화에 대한 침투력 또한 지대해 중앙 정부에서 특별 관리 중이다.",
+          "en": "A hit music squad run by Tetra. Everyone in the squad is a massive superstar in their respective genre. They all exert a significant influence on pop culture, so the Central Government personally oversees them.",
+          "ja": "テトラが運用している人気歌手たちによる部隊。\nそれぞれ担当する分野で絶大な影響力を振るう\\n大物たちであり、大衆文化に対する\\n浸透力もすさまじいため\\n中央政府の特別管理対象となっている。",
+          "zh-TW": "泰特拉的流行音樂歌手部隊。\n每個人都是各自領域的翹楚，由於對大眾文化有強大的影響力，因此受到中央政府的特別管理。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 343201,
+      "resourceId": 432,
+      "squad": {
+        "id": 36,
+        "key": "PrimaDonna",
+        "iconResource": "icn_primadonna",
+        "name": {
+          "ko": "프리마돈나",
+          "en": "Prima Donna",
+          "ja": "プリマドンナ",
+          "zh-TW": "首席女歌手部隊"
+        },
+        "description": {
+          "ko": "테트라에서 운용 중인 대중 음악 가수들의 스쿼드. \n각자 맡은 영역에서 큰 영향력을 행사하고 있는 거물들이며, 대중 문화에 대한 침투력 또한 지대해 중앙 정부에서 특별 관리 중이다.",
+          "en": "A hit music squad run by Tetra. Everyone in the squad is a massive superstar in their respective genre. They all exert a significant influence on pop culture, so the Central Government personally oversees them.",
+          "ja": "テトラが運用している人気歌手たちによる部隊。\nそれぞれ担当する分野で絶大な影響力を振るう\\n大物たちであり、大衆文化に対する\\n浸透力もすさまじいため\\n中央政府の特別管理対象となっている。",
+          "zh-TW": "泰特拉的流行音樂歌手部隊。\n每個人都是各自領域的翹楚，由於對大眾文化有強大的影響力，因此受到中央政府的特別管理。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 244101,
+      "resourceId": 441,
+      "squad": {
+        "id": 45,
+        "key": "Overseer",
+        "iconResource": "icn_overseer",
+        "name": {
+          "ko": "오버시어",
+          "en": "Overseer",
+          "ja": "オーバーシアー",
+          "zh-TW": "監督者部隊"
+        },
+        "description": {
+          "ko": "감찰 부대.\n방주 내에서 일어나는 자금, 인선의 흐름 안에서 누군가 부당한 이득을 취했는지 감사하는 일을 맡고 있다.\n[털어서 먼지 안 나오는 사람은 없다!] 를 신조로 삼아 활동 중.\n보통 니케들에 비해 훨씬 큰 기록 열람 권한을 가지고 있다.",
+          "en": "An inspection unit responsible for monitoring the flow of funds and personnel within the Ark to ensure no illicit deals are being made. They have much greater access to records than the average Nikke, and operate under the motto, \"Everyone has some skeletons in their closet!\"",
+          "ja": "監察部隊。\nアーク内で発生する資金や人の流れの中で\n不当な利益を得た者がいないかを監視する\n業務を担っている。\n「誰でも叩けばホコリが出る！」をモットーに\n活動中。通常のニケたちに比べ、\nより広範な記録の閲覧権限を持っている",
+          "zh-TW": "監察部隊。\n負責審查方舟內資金與人事流動中，\n是否有人從中獲取不當利益。\n以「沒有一個人是完全乾淨的！」為信條行動。\n相較一般妮姬，擁有更高層級的資料閱覽權限。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 145001,
+      "resourceId": 450,
+      "squad": {
+        "id": 47,
+        "key": "DazzlingPearl",
+        "iconResource": "icn_dazzlingpearl",
+        "name": {
+          "ko": "다즐링 펄",
+          "en": "Dazzling Pearl",
+          "ja": "ダージリンパール",
+          "zh-TW": "耀眼珍珠部隊"
+        },
+        "description": {
+          "ko": "미미르 부속 고등학교의 졸업반으로 구성된 스쿼드.\n수많은 경쟁을 뚫고 졸업반이 된 만큼 발군의 기량을 자랑한다.",
+          "en": "A squad made up of M.M.R. Vocational School graduates.\nThey stood out in the midst of fierce competition and entered the graduating class, showcasing outstanding capabilities.",
+          "ja": "M.M.R.附属高校の最終学年の生徒で構成された部隊。\n激しい競争を勝ち抜いて最終学年になっただけあり、\n抜群の能力を誇る。",
+          "zh-TW": "由M.M.R.附屬高中畢業班的學生所組成的部隊。\n只有百里挑一、出類拔萃的妮姬才能進入畢業班。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 145101,
+      "resourceId": 451,
+      "squad": {
+        "id": 47,
+        "key": "DazzlingPearl",
+        "iconResource": "icn_dazzlingpearl",
+        "name": {
+          "ko": "다즐링 펄",
+          "en": "Dazzling Pearl",
+          "ja": "ダージリンパール",
+          "zh-TW": "耀眼珍珠部隊"
+        },
+        "description": {
+          "ko": "미미르 부속 고등학교의 졸업반으로 구성된 스쿼드.\n수많은 경쟁을 뚫고 졸업반이 된 만큼 발군의 기량을 자랑한다.",
+          "en": "A squad made up of M.M.R. Vocational School graduates.\nThey stood out in the midst of fierce competition and entered the graduating class, showcasing outstanding capabilities.",
+          "ja": "M.M.R.附属高校の最終学年の生徒で構成された部隊。\n激しい競争を勝ち抜いて最終学年になっただけあり、\n抜群の能力を誇る。",
+          "zh-TW": "由M.M.R.附屬高中畢業班的學生所組成的部隊。\n只有百里挑一、出類拔萃的妮姬才能進入畢業班。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 447001,
+      "resourceId": 470,
+      "squad": {
+        "id": 48,
+        "key": "Goddess",
+        "iconResource": "icn_goddess",
+        "name": {
+          "ko": "갓데스",
+          "en": "Goddess",
+          "ja": "ゴッデス",
+          "zh-TW": "女神部隊"
+        },
+        "description": {
+          "ko": "승리의 여신. 인류의 희망.\n그 이름만으로도 모든 것을 설명할 수 있는 명실공히 역사상 최강의 스쿼드.",
+          "en": "The Goddesses of Victory. The hope of mankind.\nThe most formidable squad of all time, and one that lives up to its name.",
+          "ja": "勝利の女神。人類の希望。\nその名前だけですべて説明がつく、名実共に史上最強の部隊。",
+          "zh-TW": "勝利女神，人類的希望。\n僅憑名字已經能說明，\n她們是名副其實的史上最強部隊。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 447101,
+      "resourceId": 471,
+      "squad": {
+        "id": 48,
+        "key": "Goddess",
+        "iconResource": "icn_goddess",
+        "name": {
+          "ko": "갓데스",
+          "en": "Goddess",
+          "ja": "ゴッデス",
+          "zh-TW": "女神部隊"
+        },
+        "description": {
+          "ko": "승리의 여신. 인류의 희망.\n그 이름만으로도 모든 것을 설명할 수 있는 명실공히 역사상 최강의 스쿼드.",
+          "en": "The Goddesses of Victory. The hope of mankind.\nThe most formidable squad of all time, and one that lives up to its name.",
+          "ja": "勝利の女神。人類の希望。\nその名前だけですべて説明がつく、名実共に史上最強の部隊。",
+          "zh-TW": "勝利女神，人類的希望。\n僅憑名字已經能說明，\n她們是名副其實的史上最強部隊。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 447201,
+      "resourceId": 472,
+      "squad": {
+        "id": 48,
+        "key": "Goddess",
+        "iconResource": "icn_goddess",
+        "name": {
+          "ko": "갓데스",
+          "en": "Goddess",
+          "ja": "ゴッデス",
+          "zh-TW": "女神部隊"
+        },
+        "description": {
+          "ko": "승리의 여신. 인류의 희망.\n그 이름만으로도 모든 것을 설명할 수 있는 명실공히 역사상 최강의 스쿼드.",
+          "en": "The Goddesses of Victory. The hope of mankind.\nThe most formidable squad of all time, and one that lives up to its name.",
+          "ja": "勝利の女神。人類の希望。\nその名前だけですべて説明がつく、名実共に史上最強の部隊。",
+          "zh-TW": "勝利女神，人類的希望。\n僅憑名字已經能說明，\n她們是名副其實的史上最強部隊。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 447301,
+      "resourceId": 473,
+      "squad": {
+        "id": 48,
+        "key": "Goddess",
+        "iconResource": "icn_goddess",
+        "name": {
+          "ko": "갓데스",
+          "en": "Goddess",
+          "ja": "ゴッデス",
+          "zh-TW": "女神部隊"
+        },
+        "description": {
+          "ko": "승리의 여신. 인류의 희망.\n그 이름만으로도 모든 것을 설명할 수 있는 명실공히 역사상 최강의 스쿼드.",
+          "en": "The Goddesses of Victory. The hope of mankind.\nThe most formidable squad of all time, and one that lives up to its name.",
+          "ja": "勝利の女神。人類の希望。\nその名前だけですべて説明がつく、名実共に史上最強の部隊。",
+          "zh-TW": "勝利女神，人類的希望。\n僅憑名字已經能說明，\n她們是名副其實的史上最強部隊。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 150001,
+      "resourceId": 500,
+      "squad": {
+        "id": 49,
+        "key": "ElectricShock",
+        "iconResource": "icn_electricshock",
+        "name": {
+          "ko": "일렉트릭 쇼크",
+          "en": "Electric Shock",
+          "ja": "エレクトリックショック",
+          "zh-TW": "電力衝擊部隊"
+        },
+        "description": {
+          "ko": "전자 기기 연구개발에 주력하는 스쿼드.\nM.M.R.과 협력하여 각종 전자 기기를 개발해 방주 인프라 확장에 크게 기여했다.",
+          "en": "A squad dedicated to the R&D of electronic instruments.\nTogether with M.M.R., they have invented various instruments which have made invaluable contributions to the Ark's infrastructure.",
+          "ja": "電子機器の研究開発を専門とする部隊。\nM.M.R.と協力して様々な電子機器を開発し、\nアークのインフラ拡張に大きく貢献した。",
+          "zh-TW": "致力於電子裝置的研究和開發的部隊。\n與M.M.R.合作開發出了各種電子裝置，對擴建方舟的基礎設施有巨大的貢獻。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 150101,
+      "resourceId": 501,
+      "squad": {
+        "id": 49,
+        "key": "ElectricShock",
+        "iconResource": "icn_electricshock",
+        "name": {
+          "ko": "일렉트릭 쇼크",
+          "en": "Electric Shock",
+          "ja": "エレクトリックショック",
+          "zh-TW": "電力衝擊部隊"
+        },
+        "description": {
+          "ko": "전자 기기 연구개발에 주력하는 스쿼드.\nM.M.R.과 협력하여 각종 전자 기기를 개발해 방주 인프라 확장에 크게 기여했다.",
+          "en": "A squad dedicated to the R&D of electronic instruments.\nTogether with M.M.R., they have invented various instruments which have made invaluable contributions to the Ark's infrastructure.",
+          "ja": "電子機器の研究開発を専門とする部隊。\nM.M.R.と協力して様々な電子機器を開発し、\nアークのインフラ拡張に大きく貢献した。",
+          "zh-TW": "致力於電子裝置的研究和開發的部隊。\n與M.M.R.合作開發出了各種電子裝置，對擴建方舟的基礎設施有巨大的貢獻。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 150201,
+      "resourceId": 502,
+      "squad": {
+        "id": 49,
+        "key": "ElectricShock",
+        "iconResource": "icn_electricshock",
+        "name": {
+          "ko": "일렉트릭 쇼크",
+          "en": "Electric Shock",
+          "ja": "エレクトリックショック",
+          "zh-TW": "電力衝擊部隊"
+        },
+        "description": {
+          "ko": "전자 기기 연구개발에 주력하는 스쿼드.\nM.M.R.과 협력하여 각종 전자 기기를 개발해 방주 인프라 확장에 크게 기여했다.",
+          "en": "A squad dedicated to the R&D of electronic instruments.\nTogether with M.M.R., they have invented various instruments which have made invaluable contributions to the Ark's infrastructure.",
+          "ja": "電子機器の研究開発を専門とする部隊。\nM.M.R.と協力して様々な電子機器を開発し、\nアークのインフラ拡張に大きく貢献した。",
+          "zh-TW": "致力於電子裝置的研究和開發的部隊。\n與M.M.R.合作開發出了各種電子裝置，對擴建方舟的基礎設施有巨大的貢獻。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 451101,
+      "resourceId": 511,
+      "squad": {
+        "id": 54,
+        "key": "OldTales",
+        "iconResource": "icn_oldtales",
+        "name": {
+          "ko": "올드 테일즈",
+          "en": "Old Tales",
+          "ja": "オールドテイルズ",
+          "zh-TW": "遠古故事部隊"
+        },
+        "description": {
+          "ko": "2세대 페어리 테일 모델. 갓데스 스쿼드, 즉 페어리 테일 모델을 압도하는 스펙으로 제작되었다.\n하지만 어떠한 사정으로 인해 공식적인 실전 참가 기록은 단 1회도 없었다.",
+          "en": "A group of second-generation Grimms Model Nikkes created with specifications that surpass those of the first generation, known as the Goddess Squad.\nHowever, for reasons that remain unclear, they have yet to be officially deployed into battle.",
+          "ja": "第2世代のフェアリーテールモデル部隊。\nゴッデス部隊のフェアリーテールモデルを\n圧倒するスペックで製作された。\nしかし何らかの事情により\n公式な実戦参加記録は1回もない。",
+          "zh-TW": "第二代童話型號，顧名思義是以超越童話型號女神部隊的規格製成。\n但由於某種原因，正式的實戰參加紀錄為零。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 451301,
+      "resourceId": 513,
+      "squad": {
+        "id": 54,
+        "key": "OldTales",
+        "iconResource": "icn_oldtales",
+        "name": {
+          "ko": "올드 테일즈",
+          "en": "Old Tales",
+          "ja": "オールドテイルズ",
+          "zh-TW": "遠古故事部隊"
+        },
+        "description": {
+          "ko": "2세대 페어리 테일 모델. 갓데스 스쿼드, 즉 페어리 테일 모델을 압도하는 스펙으로 제작되었다.\n하지만 어떠한 사정으로 인해 공식적인 실전 참가 기록은 단 1회도 없었다.",
+          "en": "A group of second-generation Grimms Model Nikkes created with specifications that surpass those of the first generation, known as the Goddess Squad.\nHowever, for reasons that remain unclear, they have yet to be officially deployed into battle.",
+          "ja": "第2世代のフェアリーテールモデル部隊。\nゴッデス部隊のフェアリーテールモデルを\n圧倒するスペックで製作された。\nしかし何らかの事情により\n公式な実戦参加記録は1回もない。",
+          "zh-TW": "第二代童話型號，顧名思義是以超越童話型號女神部隊的規格製成。\n但由於某種原因，正式的實戰參加紀錄為零。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 451401,
+      "resourceId": 514,
+      "squad": {
+        "id": 54,
+        "key": "OldTales",
+        "iconResource": "icn_oldtales",
+        "name": {
+          "ko": "올드 테일즈",
+          "en": "Old Tales",
+          "ja": "オールドテイルズ",
+          "zh-TW": "遠古故事部隊"
+        },
+        "description": {
+          "ko": "2세대 페어리 테일 모델. 갓데스 스쿼드, 즉 페어리 테일 모델을 압도하는 스펙으로 제작되었다.\n하지만 어떠한 사정으로 인해 공식적인 실전 참가 기록은 단 1회도 없었다.",
+          "en": "A group of second-generation Grimms Model Nikkes created with specifications that surpass those of the first generation, known as the Goddess Squad.\nHowever, for reasons that remain unclear, they have yet to be officially deployed into battle.",
+          "ja": "第2世代のフェアリーテールモデル部隊。\nゴッデス部隊のフェアリーテールモデルを\n圧倒するスペックで製作された。\nしかし何らかの事情により\n公式な実戦参加記録は1回もない。",
+          "zh-TW": "第二代童話型號，顧名思義是以超越童話型號女神部隊的規格製成。\n但由於某種原因，正式的實戰參加紀錄為零。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 451501,
+      "resourceId": 515,
+      "squad": {
+        "id": 54,
+        "key": "OldTales",
+        "iconResource": "icn_oldtales",
+        "name": {
+          "ko": "올드 테일즈",
+          "en": "Old Tales",
+          "ja": "オールドテイルズ",
+          "zh-TW": "遠古故事部隊"
+        },
+        "description": {
+          "ko": "2세대 페어리 테일 모델. 갓데스 스쿼드, 즉 페어리 테일 모델을 압도하는 스펙으로 제작되었다.\n하지만 어떠한 사정으로 인해 공식적인 실전 참가 기록은 단 1회도 없었다.",
+          "en": "A group of second-generation Grimms Model Nikkes created with specifications that surpass those of the first generation, known as the Goddess Squad.\nHowever, for reasons that remain unclear, they have yet to be officially deployed into battle.",
+          "ja": "第2世代のフェアリーテールモデル部隊。\nゴッデス部隊のフェアリーテールモデルを\n圧倒するスペックで製作された。\nしかし何らかの事情により\n公式な実戦参加記録は1回もない。",
+          "zh-TW": "第二代童話型號，顧名思義是以超越童話型號女神部隊的規格製成。\n但由於某種原因，正式的實戰參加紀錄為零。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 352001,
+      "resourceId": 520,
+      "squad": {
+        "id": 56,
+        "key": "CookingOil",
+        "iconResource": "icn_cookingoil",
+        "name": {
+          "ko": "쿠킹오일",
+          "en": "Cooking Oil",
+          "ja": "クッキングオイル",
+          "zh-TW": "食用油部隊"
+        },
+        "description": {
+          "ko": "지상의 식용이 가능한 음식을 수집, 분석 및 연구하는 스쿼드.\n브래디는 구하기 어려운 지상의 음식들을 낭비하지 않고, 한 번 맛을 보는 것으로 분석하며, 크러스트는 그 데이터로 대체 식품을 연구하여 만들어 낸다. \n최근에는 방주 시민들의 삶의 질을 높이기 위해 퍼펙트를 더 다양한, 완벽한 맛이 나는 음식으로 연구하는 것에 초점을 두고 있다.",
+          "en": "A squad that collects, analyzes, and researches edible food from the surface.\nBready is responsible for tasting and analyzing hard-to-find food from the surface without waste, while Crust uses that data to research and recreate them.\nLately, they're focused on improving the quality of life of the Ark's citizens, by producing more diverse and delicious food using Splendamin.",
+          "ja": "地上の食用可能な食べ物を\n収集・分析・研究する部隊。\nブレッディは入手困難な地上の食材を\n無駄にすることなく一度味見するだけで分析できる。\nクラストはそのデータを基に\n代替食品の研究・開発を行っている。\n最近ではアーク市民の生活の質を高めるため、\nパーフェクトでさらに多彩かつ完璧な味がする料理を\n研究することに重きを置いている。",
+          "zh-TW": "收集、分析並研究地面可食用食物的部隊。\n布蕾德不會浪費難以尋得的地面食物，並會在品嚐一次後進行分析；克勞斯特則會利用這些數據資料研究並製作替代食品。\n最近為了提升方舟市民的生活品質，正在專注於研究更多樣化、味道更加完美的食物。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 352101,
+      "resourceId": 521,
+      "squad": {
+        "id": 56,
+        "key": "CookingOil",
+        "iconResource": "icn_cookingoil",
+        "name": {
+          "ko": "쿠킹오일",
+          "en": "Cooking Oil",
+          "ja": "クッキングオイル",
+          "zh-TW": "食用油部隊"
+        },
+        "description": {
+          "ko": "지상의 식용이 가능한 음식을 수집, 분석 및 연구하는 스쿼드.\n브래디는 구하기 어려운 지상의 음식들을 낭비하지 않고, 한 번 맛을 보는 것으로 분석하며, 크러스트는 그 데이터로 대체 식품을 연구하여 만들어 낸다. \n최근에는 방주 시민들의 삶의 질을 높이기 위해 퍼펙트를 더 다양한, 완벽한 맛이 나는 음식으로 연구하는 것에 초점을 두고 있다.",
+          "en": "A squad that collects, analyzes, and researches edible food from the surface.\nBready is responsible for tasting and analyzing hard-to-find food from the surface without waste, while Crust uses that data to research and recreate them.\nLately, they're focused on improving the quality of life of the Ark's citizens, by producing more diverse and delicious food using Splendamin.",
+          "ja": "地上の食用可能な食べ物を\n収集・分析・研究する部隊。\nブレッディは入手困難な地上の食材を\n無駄にすることなく一度味見するだけで分析できる。\nクラストはそのデータを基に\n代替食品の研究・開発を行っている。\n最近ではアーク市民の生活の質を高めるため、\nパーフェクトでさらに多彩かつ完璧な味がする料理を\n研究することに重きを置いている。",
+          "zh-TW": "收集、分析並研究地面可食用食物的部隊。\n布蕾德不會浪費難以尋得的地面食物，並會在品嚐一次後進行分析；克勞斯特則會利用這些數據資料研究並製作替代食品。\n最近為了提升方舟市民的生活品質，正在專注於研究更多樣化、味道更加完美的食物。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 253001,
+      "resourceId": 530,
+      "squad": {
+        "id": 61,
+        "key": "OverTheHorizon",
+        "iconResource": "icn_overthehorizon",
+        "name": {
+          "ko": "오버 더 호라이즌",
+          "en": "Over the Horizon",
+          "ja": "オーバー・ザ・ホライズン",
+          "zh-TW": "超地平線部隊"
+        },
+        "description": {
+          "ko": "공중전을 위해 특수 조직된 공군 스쿼드.\n하지만 타일런트 급 랩쳐인 스톰 브링어로 인해 지상에서는 한 시간 이상 비행하기 힘든 상황이라서,\n현재는 자원 채취 부대의 수송 임무 정도를 주력으로 하고 있는 상황이다.",
+          "en": "An air force squad specially formed for aerial combat.\nBut due to the presence of the Tyrant-class Rapture, Storm Bringer, they are unable to fly for more than one hour on the surface.\nCurrently, their primary role is to carry out the delivery tasks of resource-gathering squads.",
+          "ja": "空中戦のために編成された特殊空軍部隊。\nしかし、タイラント級ラプチャーの\nストームブリンガーのせいで\n地上では1時間以上の飛行が困難な状況であるため、\n現在は主に資源採集部隊の輸送任務を担っている。",
+          "zh-TW": "專為空戰而組建的空軍部隊。\n但受到暴君級萊徹嵐災的影響，難以在地面飛行超過一小時以上，\n因此目前致力於資源採集部隊的運輸任務。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 253201,
+      "resourceId": 532,
+      "squad": {
+        "id": 61,
+        "key": "OverTheHorizon",
+        "iconResource": "icn_overthehorizon",
+        "name": {
+          "ko": "오버 더 호라이즌",
+          "en": "Over the Horizon",
+          "ja": "オーバー・ザ・ホライズン",
+          "zh-TW": "超地平線部隊"
+        },
+        "description": {
+          "ko": "공중전을 위해 특수 조직된 공군 스쿼드.\n하지만 타일런트 급 랩쳐인 스톰 브링어로 인해 지상에서는 한 시간 이상 비행하기 힘든 상황이라서,\n현재는 자원 채취 부대의 수송 임무 정도를 주력으로 하고 있는 상황이다.",
+          "en": "An air force squad specially formed for aerial combat.\nBut due to the presence of the Tyrant-class Rapture, Storm Bringer, they are unable to fly for more than one hour on the surface.\nCurrently, their primary role is to carry out the delivery tasks of resource-gathering squads.",
+          "ja": "空中戦のために編成された特殊空軍部隊。\nしかし、タイラント級ラプチャーの\nストームブリンガーのせいで\n地上では1時間以上の飛行が困難な状況であるため、\n現在は主に資源採集部隊の輸送任務を担っている。",
+          "zh-TW": "專為空戰而組建的空軍部隊。\n但受到暴君級萊徹嵐災的影響，難以在地面飛行超過一小時以上，\n因此目前致力於資源採集部隊的運輸任務。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 355001,
+      "resourceId": 550,
+      "squad": {
+        "id": 51,
+        "key": "Rewind",
+        "iconResource": "icn_rewind",
+        "name": {
+          "ko": "리와인드",
+          "en": "Rewind",
+          "ja": "リワインド",
+          "zh-TW": "倒帶部隊"
+        },
+        "description": {
+          "ko": "각종 스포츠 경기나 축제에서 치어리딩을 하는 스쿼드.\n자신들의 힘찬 응원이 방주에 널리 퍼지길 원하며,\n응원이 많은 걸 바꿀 수 있다고 생각한다.",
+          "en": "A cheerleading squad specialized in bringing energy to sports events and celebrations aboard the Ark.\nThey aspire for their spirited cheers to reverberate throughout the Ark, believing in the transformative power of support.",
+          "ja": "スポーツ競技やフェスティバルで\nチアリーディングをする部隊。\n自分たちの力強い応援が\nアーク中に広まることを願っている。\n応援は変化をもたらすと信じている。",
+          "zh-TW": "在各種體育比賽或是慶典上進行啦啦隊表演的部隊。\n希望自己充滿力量的應援可以傳遍整個方舟，\n並相信能透過應援改變很多事情。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 355101,
+      "resourceId": 551,
+      "squad": {
+        "id": 51,
+        "key": "Rewind",
+        "iconResource": "icn_rewind",
+        "name": {
+          "ko": "리와인드",
+          "en": "Rewind",
+          "ja": "リワインド",
+          "zh-TW": "倒帶部隊"
+        },
+        "description": {
+          "ko": "각종 스포츠 경기나 축제에서 치어리딩을 하는 스쿼드.\n자신들의 힘찬 응원이 방주에 널리 퍼지길 원하며,\n응원이 많은 걸 바꿀 수 있다고 생각한다.",
+          "en": "A cheerleading squad specialized in bringing energy to sports events and celebrations aboard the Ark.\nThey aspire for their spirited cheers to reverberate throughout the Ark, believing in the transformative power of support.",
+          "ja": "スポーツ競技やフェスティバルで\nチアリーディングをする部隊。\n自分たちの力強い応援が\nアーク中に広まることを願っている。\n応援は変化をもたらすと信じている。",
+          "zh-TW": "在各種體育比賽或是慶典上進行啦啦隊表演的部隊。\n希望自己充滿力量的應援可以傳遍整個方舟，\n並相信能透過應援改變很多事情。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 357001,
+      "resourceId": 570,
+      "squad": {
+        "id": 66,
+        "key": "ArkRanger",
+        "iconResource": "icn_arkranger",
+        "name": {
+          "ko": "여신전대 아크레인저",
+          "en": "Ark Rangers",
+          "ja": "女神戦隊アークレンジャー",
+          "zh-TW": "女神戰隊-方舟遊俠"
+        },
+        "description": {
+          "ko": "TV 속 히어로.\n방주의 인기 프로그램 [여신전대 아크레인저]에 등장하여 아이들에게 꿈과 희망을 심어주는 존재들.\n저마다 다른 방식의 삶을 살아가지만, 그들의 가슴 한편엔 언제나 [진짜 히어로]를 향한 불씨가 잠들어있다.",
+          "en": "Heroes on TV.\nAs Nikkes who appear in the popular show \"Ark Rangers,\" they instill hopes and dreams in children. They each live different lives, but deep their hearts, the embers of a true hero are always softly glowing.",
+          "ja": "テレビの中のヒーロー。\nアークの人気番組「女神戦隊アークレンジャー」に\n登場し、子どもたちに夢と希望を与える存在。\nそれぞれ異なる生き方をしているが、\n彼らの心の片隅には常に「本物のヒーロー」の\n火種が宿っている。",
+          "zh-TW": "電視中的英雄。\n在方舟的人氣節目《女神戰隊-方舟遊俠》中登場，為孩子們帶來夢想與希望的存在。\n雖然她們各自過著截然不同的人生，但在她們心中的一隅，始終沉睡著一簇邁向「真正英雄」的火種。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 258001,
+      "resourceId": 580,
+      "squad": {
+        "id": 53,
+        "key": "BestSeller",
+        "iconResource": "icn_bestseller",
+        "name": {
+          "ko": "베스트 셀러",
+          "en": "Best Seller",
+          "ja": "ベストセラー",
+          "zh-TW": "熱銷如潮部隊"
+        },
+        "description": {
+          "ko": "지상과 인류의 문화와 역사를 보존하고, 방주의 역사를 기록하기 위해 만들어진 스쿼드.\n지상에서 발견한 유실물과 종이로 만들어진 책을 보관하고, 일부 책들은 직접 제작도 하고 있다.",
+          "en": "A squad created not only to preserve the culture and history of mankind and the surface, but also to record the Ark's history.\nThey safekeep the lost relics and paper books found on the surface, and also produce books themselves.",
+          "ja": "地上と人類の文化や歴史を保存し、\nアークの歴史を記録するために作られた部隊。\n地上で発見された遺失物や紙で作られた本を保管し、\n本の製作も行っている。",
+          "zh-TW": "為了保存地面及人類的文明與歷史，\n並記錄方舟歷史而建立的部隊。\n她們不僅保管許多地面出土的遺失物品和紙質圖書，\n同時也會親自製作書籍。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 258101,
+      "resourceId": 581,
+      "squad": {
+        "id": 53,
+        "key": "BestSeller",
+        "iconResource": "icn_bestseller",
+        "name": {
+          "ko": "베스트 셀러",
+          "en": "Best Seller",
+          "ja": "ベストセラー",
+          "zh-TW": "熱銷如潮部隊"
+        },
+        "description": {
+          "ko": "지상과 인류의 문화와 역사를 보존하고, 방주의 역사를 기록하기 위해 만들어진 스쿼드.\n지상에서 발견한 유실물과 종이로 만들어진 책을 보관하고, 일부 책들은 직접 제작도 하고 있다.",
+          "en": "A squad created not only to preserve the culture and history of mankind and the surface, but also to record the Ark's history.\nThey safekeep the lost relics and paper books found on the surface, and also produce books themselves.",
+          "ja": "地上と人類の文化や歴史を保存し、\nアークの歴史を記録するために作られた部隊。\n地上で発見された遺失物や紙で作られた本を保管し、\n本の製作も行っている。",
+          "zh-TW": "為了保存地面及人類的文明與歷史，\n並記錄方舟歷史而建立的部隊。\n她們不僅保管許多地面出土的遺失物品和紙質圖書，\n同時也會親自製作書籍。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 258201,
+      "resourceId": 582,
+      "squad": {
+        "id": 53,
+        "key": "BestSeller",
+        "iconResource": "icn_bestseller",
+        "name": {
+          "ko": "베스트 셀러",
+          "en": "Best Seller",
+          "ja": "ベストセラー",
+          "zh-TW": "熱銷如潮部隊"
+        },
+        "description": {
+          "ko": "지상과 인류의 문화와 역사를 보존하고, 방주의 역사를 기록하기 위해 만들어진 스쿼드.\n지상에서 발견한 유실물과 종이로 만들어진 책을 보관하고, 일부 책들은 직접 제작도 하고 있다.",
+          "en": "A squad created not only to preserve the culture and history of mankind and the surface, but also to record the Ark's history.\nThey safekeep the lost relics and paper books found on the surface, and also produce books themselves.",
+          "ja": "地上と人類の文化や歴史を保存し、\nアークの歴史を記録するために作られた部隊。\n地上で発見された遺失物や紙で作られた本を保管し、\n本の製作も行っている。",
+          "zh-TW": "為了保存地面及人類的文明與歷史，\n並記錄方舟歷史而建立的部隊。\n她們不僅保管許多地面出土的遺失物品和紙質圖書，\n同時也會親自製作書籍。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 258301,
+      "resourceId": 583,
+      "squad": {
+        "id": 53,
+        "key": "BestSeller",
+        "iconResource": "icn_bestseller",
+        "name": {
+          "ko": "베스트 셀러",
+          "en": "Best Seller",
+          "ja": "ベストセラー",
+          "zh-TW": "熱銷如潮部隊"
+        },
+        "description": {
+          "ko": "지상과 인류의 문화와 역사를 보존하고, 방주의 역사를 기록하기 위해 만들어진 스쿼드.\n지상에서 발견한 유실물과 종이로 만들어진 책을 보관하고, 일부 책들은 직접 제작도 하고 있다.",
+          "en": "A squad created not only to preserve the culture and history of mankind and the surface, but also to record the Ark's history.\nThey safekeep the lost relics and paper books found on the surface, and also produce books themselves.",
+          "ja": "地上と人類の文化や歴史を保存し、\nアークの歴史を記録するために作られた部隊。\n地上で発見された遺失物や紙で作られた本を保管し、\n本の製作も行っている。",
+          "zh-TW": "為了保存地面及人類的文明與歷史，\n並記錄方舟歷史而建立的部隊。\n她們不僅保管許多地面出土的遺失物品和紙質圖書，\n同時也會親自製作書籍。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 159001,
+      "resourceId": 590,
+      "squad": {
+        "id": 57,
+        "key": "Incubator",
+        "iconResource": "icn_incubator",
+        "name": {
+          "ko": "인큐베이터",
+          "en": "Incubator",
+          "ja": "インキュベーター",
+          "zh-TW": "孵化器部隊"
+        },
+        "description": {
+          "ko": "잠재력은 있지만 아직 개화하지 못한 니케들을 위해 만들어진 특별한 스쿼드.\n스쿼드에 배속되었다가 성과를 내지 못하거나, 징계당할만한 일을 일으켜 스쿼드에서 방출된 인원들이 모이는 곳이다.\n스쿼드라고는 하지만, 일종의 대기 발령실이기 때문에 인원의 제한은 없다.",
+          "en": "A special squad created for Nikkes with potential that has yet to be developed.\nIt gathers those who have failed to produce results despite being assigned to a squad, as well as those who caused incidents leading to their expulsion.\nWhile it is a squad, there is no size limit since it is essentially a standby room.",
+          "ja": "潜在能力はあるが、まだ能力が開花していない\nニケのために作られた特別な部隊。\n部隊に配属されても成果が出せなかったり、\n懲戒処分を受けるような問題を起こして\n部隊から追放されたりした者たちが集まる場所。\n部隊と呼んでいるが、一種の待機室のようなもので\n人数制限はない。",
+          "zh-TW": "為了有潛力卻尚未覺醒的妮姬所編制的特殊部隊。\n聚集在這個地方的妮姬，通常是對原所屬部隊沒有做出任何貢獻，或因犯錯而遭受懲罰，被驅逐出部隊的人。\n雖然被稱為部隊，但其實是等待處置的單位，因此並沒有人數上限。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 360001,
+      "resourceId": 600,
+      "squad": {
+        "id": 65,
+        "key": "T.T.STAR",
+        "iconResource": "icn_ttstar",
+        "name": {
+          "ko": "T.T. STAR",
+          "en": "T.T. STAR",
+          "ja": "T.T. STAR",
+          "zh-TW": "T.T. STAR"
+        },
+        "description": {
+          "ko": "다시 한번 떠오른 방주의 별.\n민트, 프리카로 구성되어 있는 2인조 아이돌 그룹이다.\n한때 언더에서 헤매었지만 특정 공연을 계기로 상승 가도를 달리고 있다.\n풀네임은 Twinkle Twin Star.",
+          "en": "The Ark's stars have risen again.\nT.T. STAR is a pop star duo consisting of Mint and Prika. Although they once struggled in the underground scene, they are quickly on the rise thanks to a particular performance of theirs.\nTheir full name is Twinkle Twin Star.",
+          "ja": "再び浮かび上がったアークの星。\nミントとプリカによる2人組アイドルグループ。\nかつてはマイナーな活動ばかりで苦労していたが、\nあるステージをきっかけに躍進を続けている。\n正式名称は、Twinkle Twin Star。",
+          "zh-TW": "再次冉冉升起的方舟之星。\n由敏特與普莉卡組成的雙人偶像團體。\n曾經以地下偶像身分活動，但以某場演出為契機，宛如新星般開始升起。\n全名為Twinkle Twin Star。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 360101,
+      "resourceId": 601,
+      "squad": {
+        "id": 65,
+        "key": "T.T.STAR",
+        "iconResource": "icn_ttstar",
+        "name": {
+          "ko": "T.T. STAR",
+          "en": "T.T. STAR",
+          "ja": "T.T. STAR",
+          "zh-TW": "T.T. STAR"
+        },
+        "description": {
+          "ko": "다시 한번 떠오른 방주의 별.\n민트, 프리카로 구성되어 있는 2인조 아이돌 그룹이다.\n한때 언더에서 헤매었지만 특정 공연을 계기로 상승 가도를 달리고 있다.\n풀네임은 Twinkle Twin Star.",
+          "en": "The Ark's stars have risen again.\nT.T. STAR is a pop star duo consisting of Mint and Prika. Although they once struggled in the underground scene, they are quickly on the rise thanks to a particular performance of theirs.\nTheir full name is Twinkle Twin Star.",
+          "ja": "再び浮かび上がったアークの星。\nミントとプリカによる2人組アイドルグループ。\nかつてはマイナーな活動ばかりで苦労していたが、\nあるステージをきっかけに躍進を続けている。\n正式名称は、Twinkle Twin Star。",
+          "zh-TW": "再次冉冉升起的方舟之星。\n由敏特與普莉卡組成的雙人偶像團體。\n曾經以地下偶像身分活動，但以某場演出為契機，宛如新星般開始升起。\n全名為Twinkle Twin Star。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 162001,
+      "resourceId": 620,
+      "squad": {
+        "id": 64,
+        "key": "VeiledOrder",
+        "iconResource": "icn_veiledorder",
+        "name": {
+          "ko": "베일드 오더",
+          "en": "Veiled Order",
+          "ja": "ヴェイルド・オーダー",
+          "zh-TW": "祕幕秩序部隊"
+        },
+        "description": {
+          "ko": "중앙 정부 소속의 비밀 서약 유지 스쿼드.\n방주의 비밀스러운 서약들의 증인이 되어 그것들이 잘 지켜지고 있는지 감시하는 이들이다.\n존재 자체가 기밀로, 존재를 알고 있는 자는 극소수이다.",
+          "en": "A squad under the Central Government dedicated to upholding the Ark's more clandestine agreements. They act as witnesses to deals made in the shadows, and then keep watch to ensure the terms are honored. Their very existence is highly classified, known only to a select few.",
+          "ja": "中央政府所属の秘密誓約監視部隊。\nアークにおける秘匿された誓約の証人となり、\n適切に秘密が守られているかどうかを\n監視する者たち。存在自体が機密情報であり、\nこの部隊の存在を知る者は極めて少ない。",
+          "zh-TW": "隸屬於中央政府的祕密誓約監視部隊。\n作為方舟各項祕密誓約的見證者，她們負責監督這些誓約是否確實被遵守。\n其存在本身即為最高機密，知曉她們存在的人屈指可數。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 580001,
+      "resourceId": 800,
+      "squad": {
+        "id": 42,
+        "key": "ce_01",
+        "iconResource": "icn_abnormal",
+        "name": {
+          "ko": "데블 헌터",
+          "en": "Devil Hunter",
+          "ja": "デビルハンター",
+          "zh-TW": "惡魔獵人"
+        },
+        "description": {
+          "ko": "악마를 사냥하는 데블 헌터로 구성된 집단.\n공안 소속이다.",
+          "en": "A group of Devil Hunters working for the Public Safety bureau.",
+          "ja": "悪魔を狩るデビルハンターからなる集団。\n公安所属。",
+          "zh-TW": "負責獵殺惡魔的惡魔獵人組成的集團。\n屬於公安部門。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 580101,
+      "resourceId": 801,
+      "squad": {
+        "id": 42,
+        "key": "ce_01",
+        "iconResource": "icn_abnormal",
+        "name": {
+          "ko": "데블 헌터",
+          "en": "Devil Hunter",
+          "ja": "デビルハンター",
+          "zh-TW": "惡魔獵人"
+        },
+        "description": {
+          "ko": "악마를 사냥하는 데블 헌터로 구성된 집단.\n공안 소속이다.",
+          "en": "A group of Devil Hunters working for the Public Safety bureau.",
+          "ja": "悪魔を狩るデビルハンターからなる集団。\n公安所属。",
+          "zh-TW": "負責獵殺惡魔的惡魔獵人組成的集團。\n屬於公安部門。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 580201,
+      "resourceId": 802,
+      "squad": {
+        "id": 42,
+        "key": "ce_01",
+        "iconResource": "icn_abnormal",
+        "name": {
+          "ko": "데블 헌터",
+          "en": "Devil Hunter",
+          "ja": "デビルハンター",
+          "zh-TW": "惡魔獵人"
+        },
+        "description": {
+          "ko": "악마를 사냥하는 데블 헌터로 구성된 집단.\n공안 소속이다.",
+          "en": "A group of Devil Hunters working for the Public Safety bureau.",
+          "ja": "悪魔を狩るデビルハンターからなる集団。\n公安所属。",
+          "zh-TW": "負責獵殺惡魔的惡魔獵人組成的集團。\n屬於公安部門。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 581001,
+      "resourceId": 810,
+      "squad": {
+        "id": 43,
+        "key": "ce002_01",
+        "iconResource": "icn_abnormal",
+        "name": {
+          "ko": "요르하",
+          "en": "YoRHa",
+          "ja": "ヨルハ",
+          "zh-TW": "寄葉"
+        },
+        "description": {
+          "ko": "기계생명체로부터 지구를 탈환하는 목적을 가진 부대 중 하나. 부대원들은 이름 대신 인식번호로 불린다.",
+          "en": "One of the military units fighting to take back the planet. Members of YoRHa refer to each other by their codenames instead of their actual names.",
+          "ja": "機械生命体から地球を奪還するという\n目的を持つ部隊の1つ。\n隊員は名前ではなく記号で呼ばれる。",
+          "zh-TW": "以從機械生命體手中奪回地球為目標的一支部隊。隊員們沒有名字，僅以編碼代稱。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 581101,
+      "resourceId": 811,
+      "squad": {
+        "id": 43,
+        "key": "ce002_01",
+        "iconResource": "icn_abnormal",
+        "name": {
+          "ko": "요르하",
+          "en": "YoRHa",
+          "ja": "ヨルハ",
+          "zh-TW": "寄葉"
+        },
+        "description": {
+          "ko": "기계생명체로부터 지구를 탈환하는 목적을 가진 부대 중 하나. 부대원들은 이름 대신 인식번호로 불린다.",
+          "en": "One of the military units fighting to take back the planet. Members of YoRHa refer to each other by their codenames instead of their actual names.",
+          "ja": "機械生命体から地球を奪還するという\n目的を持つ部隊の1つ。\n隊員は名前ではなく記号で呼ばれる。",
+          "zh-TW": "以從機械生命體手中奪回地球為目標的一支部隊。隊員們沒有名字，僅以編碼代稱。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 581201,
+      "resourceId": 812,
+      "squad": {
+        "id": 44,
+        "key": "ce002_02",
+        "iconResource": "icn_abnormal",
+        "name": {
+          "ko": "기계생명체",
+          "en": "Machine Lifeform",
+          "ja": "機械生命体",
+          "zh-TW": "機械生命體"
+        },
+        "description": {
+          "ko": "기계로 만들어진 자율행동병기.\n감정이 없는 것으로 알려져 있지만….",
+          "en": "Mechanical weapons.\nIt is an open secret that they are incapable of emotion, however...",
+          "ja": "機械で作られた自律行動兵器。\n感情がないと言われているが…",
+          "zh-TW": "機械製造的自主行動武器。\n雖然被認為是沒有情感的機械，但……"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 582001,
+      "resourceId": 820,
+      "squad": {
+        "id": 50,
+        "key": "CE003",
+        "iconResource": "icn_abnormal",
+        "name": {
+          "ko": "에밀리아 진영",
+          "en": "Emilia's Faction",
+          "ja": "エミリア陣営",
+          "zh-TW": "愛蜜莉雅陣營"
+        },
+        "description": {
+          "ko": "친룡왕국 루그니카의 차기 왕을 가리는 왕선에서\n왕 후보로 에밀리아를 지지하는 진영.",
+          "en": "A faction which supports Emilia to be King in the Dragon Kingdom of Lugunica's elective monarchy.",
+          "ja": "親竜王国ルグニカの次代の王を決める王選において、王候補としてエミリアを擁する陣営。",
+          "zh-TW": "在決定親龍王國露格尼卡下一任國王的王選中，\n支持王選候補者愛蜜莉雅的陣營。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 582101,
+      "resourceId": 821,
+      "squad": {
+        "id": 50,
+        "key": "CE003",
+        "iconResource": "icn_abnormal",
+        "name": {
+          "ko": "에밀리아 진영",
+          "en": "Emilia's Faction",
+          "ja": "エミリア陣営",
+          "zh-TW": "愛蜜莉雅陣營"
+        },
+        "description": {
+          "ko": "친룡왕국 루그니카의 차기 왕을 가리는 왕선에서\n왕 후보로 에밀리아를 지지하는 진영.",
+          "en": "A faction which supports Emilia to be King in the Dragon Kingdom of Lugunica's elective monarchy.",
+          "ja": "親竜王国ルグニカの次代の王を決める王選において、王候補としてエミリアを擁する陣営。",
+          "zh-TW": "在決定親龍王國露格尼卡下一任國王的王選中，\n支持王選候補者愛蜜莉雅的陣營。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 582201,
+      "resourceId": 822,
+      "squad": {
+        "id": 50,
+        "key": "CE003",
+        "iconResource": "icn_abnormal",
+        "name": {
+          "ko": "에밀리아 진영",
+          "en": "Emilia's Faction",
+          "ja": "エミリア陣営",
+          "zh-TW": "愛蜜莉雅陣營"
+        },
+        "description": {
+          "ko": "친룡왕국 루그니카의 차기 왕을 가리는 왕선에서\n왕 후보로 에밀리아를 지지하는 진영.",
+          "en": "A faction which supports Emilia to be King in the Dragon Kingdom of Lugunica's elective monarchy.",
+          "ja": "親竜王国ルグニカの次代の王を決める王選において、王候補としてエミリアを擁する陣営。",
+          "zh-TW": "在決定親龍王國露格尼卡下一任國王的王選中，\n支持王選候補者愛蜜莉雅的陣營。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 583001,
+      "resourceId": 830,
+      "squad": {
+        "id": 52,
+        "key": "CE004",
+        "iconResource": "icn_abnormal",
+        "name": {
+          "ko": "NERV",
+          "en": "NERV",
+          "ja": "NERV",
+          "zh-TW": "NERV"
+        },
+        "description": {
+          "ko": "국제연합 직속의 특무 기구.\n범용 인간형 결전병기 에반게리온을 운용하여 사도라 불리는 미지의 적과 맞서 싸운다.",
+          "en": "A special organization under the United Nations.\nThey utilize humanoid mechas called Evangelions to combat Angels, the unknown enemies.",
+          "ja": "国連直属の特務機関。\n汎用ヒト型決戦兵器エヴァンゲリオンを運用し\n使徒と呼ばれる未知の敵と戦う。",
+          "zh-TW": "聯合國直屬特務機構。\n以泛用型人型決戰兵器「福音戰士」\n來對抗被稱為「使徒」的未知敵人。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 583101,
+      "resourceId": 831,
+      "squad": {
+        "id": 52,
+        "key": "CE004",
+        "iconResource": "icn_abnormal",
+        "name": {
+          "ko": "NERV",
+          "en": "NERV",
+          "ja": "NERV",
+          "zh-TW": "NERV"
+        },
+        "description": {
+          "ko": "국제연합 직속의 특무 기구.\n범용 인간형 결전병기 에반게리온을 운용하여 사도라 불리는 미지의 적과 맞서 싸운다.",
+          "en": "A special organization under the United Nations.\nThey utilize humanoid mechas called Evangelions to combat Angels, the unknown enemies.",
+          "ja": "国連直属の特務機関。\n汎用ヒト型決戦兵器エヴァンゲリオンを運用し\n使徒と呼ばれる未知の敵と戦う。",
+          "zh-TW": "聯合國直屬特務機構。\n以泛用型人型決戰兵器「福音戰士」\n來對抗被稱為「使徒」的未知敵人。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 583201,
+      "resourceId": 832,
+      "squad": {
+        "id": 52,
+        "key": "CE004",
+        "iconResource": "icn_abnormal",
+        "name": {
+          "ko": "NERV",
+          "en": "NERV",
+          "ja": "NERV",
+          "zh-TW": "NERV"
+        },
+        "description": {
+          "ko": "국제연합 직속의 특무 기구.\n범용 인간형 결전병기 에반게리온을 운용하여 사도라 불리는 미지의 적과 맞서 싸운다.",
+          "en": "A special organization under the United Nations.\nThey utilize humanoid mechas called Evangelions to combat Angels, the unknown enemies.",
+          "ja": "国連直属の特務機関。\n汎用ヒト型決戦兵器エヴァンゲリオンを運用し\n使徒と呼ばれる未知の敵と戦う。",
+          "zh-TW": "聯合國直屬特務機構。\n以泛用型人型決戰兵器「福音戰士」\n來對抗被稱為「使徒」的未知敵人。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 583301,
+      "resourceId": 833,
+      "squad": {
+        "id": 52,
+        "key": "CE004",
+        "iconResource": "icn_abnormal",
+        "name": {
+          "ko": "NERV",
+          "en": "NERV",
+          "ja": "NERV",
+          "zh-TW": "NERV"
+        },
+        "description": {
+          "ko": "국제연합 직속의 특무 기구.\n범용 인간형 결전병기 에반게리온을 운용하여 사도라 불리는 미지의 적과 맞서 싸운다.",
+          "en": "A special organization under the United Nations.\nThey utilize humanoid mechas called Evangelions to combat Angels, the unknown enemies.",
+          "ja": "国連直属の特務機関。\n汎用ヒト型決戦兵器エヴァンゲリオンを運用し\n使徒と呼ばれる未知の敵と戦う。",
+          "zh-TW": "聯合國直屬特務機構。\n以泛用型人型決戰兵器「福音戰士」\n來對抗被稱為「使徒」的未知敵人。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 583401,
+      "resourceId": 834,
+      "squad": {
+        "id": 52,
+        "key": "CE004",
+        "iconResource": "icn_abnormal",
+        "name": {
+          "ko": "NERV",
+          "en": "NERV",
+          "ja": "NERV",
+          "zh-TW": "NERV"
+        },
+        "description": {
+          "ko": "국제연합 직속의 특무 기구.\n범용 인간형 결전병기 에반게리온을 운용하여 사도라 불리는 미지의 적과 맞서 싸운다.",
+          "en": "A special organization under the United Nations.\nThey utilize humanoid mechas called Evangelions to combat Angels, the unknown enemies.",
+          "ja": "国連直属の特務機関。\n汎用ヒト型決戦兵器エヴァンゲリオンを運用し\n使徒と呼ばれる未知の敵と戦う。",
+          "zh-TW": "聯合國直屬特務機構。\n以泛用型人型決戰兵器「福音戰士」\n來對抗被稱為「使徒」的未知敵人。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 583501,
+      "resourceId": 835,
+      "squad": {
+        "id": 55,
+        "key": "CE005",
+        "iconResource": "icn_abnormal",
+        "name": {
+          "ko": "WILLE",
+          "en": "WILLE",
+          "ja": "WILLE",
+          "zh-TW": "WILLE"
+        },
+        "description": {
+          "ko": "리더인 카츠라기 미사토가 이끌고 있는 NERV 대항 조직.\nNERV와 그들이 가지고 있는 모든 에반게리온을 섬멸하기 위해 생겨난 조직이다.\n세계의 종말을 막는다는 목적에는 변함이 없다.",
+          "en": "The organization was led by Misato Katsuragi. \nIt was formed to eliminate NERV and all of its Evangelion. \nTheir unwavering mission to prevent the apocalypse remains unchanged.",
+          "ja": "リーダーの葛城ミサトが率いる反NERV組織。\nNERVと彼らのすべてのエヴァンゲリオンを殲滅するために作られた。\n世界の終末を食い止めるという目的に変わりはない。",
+          "zh-TW": "由隊長葛城美里帶領的反NERV組織。\n此組織的成立目的\n是為了殲滅NERV及其所有的EVA機體。\n即便如此，阻止世界末日的目標依然不變。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 583601,
+      "resourceId": 836,
+      "squad": {
+        "id": 55,
+        "key": "CE005",
+        "iconResource": "icn_abnormal",
+        "name": {
+          "ko": "WILLE",
+          "en": "WILLE",
+          "ja": "WILLE",
+          "zh-TW": "WILLE"
+        },
+        "description": {
+          "ko": "리더인 카츠라기 미사토가 이끌고 있는 NERV 대항 조직.\nNERV와 그들이 가지고 있는 모든 에반게리온을 섬멸하기 위해 생겨난 조직이다.\n세계의 종말을 막는다는 목적에는 변함이 없다.",
+          "en": "The organization was led by Misato Katsuragi. \nIt was formed to eliminate NERV and all of its Evangelion. \nTheir unwavering mission to prevent the apocalypse remains unchanged.",
+          "ja": "リーダーの葛城ミサトが率いる反NERV組織。\nNERVと彼らのすべてのエヴァンゲリオンを殲滅するために作られた。\n世界の終末を食い止めるという目的に変わりはない。",
+          "zh-TW": "由隊長葛城美里帶領的反NERV組織。\n此組織的成立目的\n是為了殲滅NERV及其所有的EVA機體。\n即便如此，阻止世界末日的目標依然不變。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 584001,
+      "resourceId": 840,
+      "squad": {
+        "id": 62,
+        "key": "CE007",
+        "iconResource": "icn_abnormal",
+        "name": {
+          "ko": "B.S.T.",
+          "en": "B.S.T.",
+          "ja": "B.S.T.",
+          "zh-TW": "B.S.T."
+        },
+        "description": {
+          "ko": "A.C.P.U. 산하 특수 부대.\n방주에서 발생한 NEO 바이러스 사태를 해결하기 위해 임시로 설립되었다.",
+          "en": "A special unit under A.C.P.U.\nTemporarily established to resolve the NEO-Virus outbreak that occurred in the Ark.",
+          "ja": "A.C.P.U.傘下の特殊部隊。\nアークで発生したNEO-ウィルス事件を解決するため\n臨時に設立された。",
+          "zh-TW": "隸屬於A.C.P.U.的特種部隊。\n為解決方舟爆發的NEO病毒危機而臨時組建。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 584101,
+      "resourceId": 841,
+      "squad": {
+        "id": 62,
+        "key": "CE007",
+        "iconResource": "icn_abnormal",
+        "name": {
+          "ko": "B.S.T.",
+          "en": "B.S.T.",
+          "ja": "B.S.T.",
+          "zh-TW": "B.S.T."
+        },
+        "description": {
+          "ko": "A.C.P.U. 산하 특수 부대.\n방주에서 발생한 NEO 바이러스 사태를 해결하기 위해 임시로 설립되었다.",
+          "en": "A special unit under A.C.P.U.\nTemporarily established to resolve the NEO-Virus outbreak that occurred in the Ark.",
+          "ja": "A.C.P.U.傘下の特殊部隊。\nアークで発生したNEO-ウィルス事件を解決するため\n臨時に設立された。",
+          "zh-TW": "隸屬於A.C.P.U.的特種部隊。\n為解決方舟爆發的NEO病毒危機而臨時組建。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 584201,
+      "resourceId": 842,
+      "squad": {
+        "id": 62,
+        "key": "CE007",
+        "iconResource": "icn_abnormal",
+        "name": {
+          "ko": "B.S.T.",
+          "en": "B.S.T.",
+          "ja": "B.S.T.",
+          "zh-TW": "B.S.T."
+        },
+        "description": {
+          "ko": "A.C.P.U. 산하 특수 부대.\n방주에서 발생한 NEO 바이러스 사태를 해결하기 위해 임시로 설립되었다.",
+          "en": "A special unit under A.C.P.U.\nTemporarily established to resolve the NEO-Virus outbreak that occurred in the Ark.",
+          "ja": "A.C.P.U.傘下の特殊部隊。\nアークで発生したNEO-ウィルス事件を解決するため\n臨時に設立された。",
+          "zh-TW": "隸屬於A.C.P.U.的特種部隊。\n為解決方舟爆發的NEO病毒危機而臨時組建。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 585001,
+      "resourceId": 850,
+      "squad": {
+        "id": 58,
+        "key": "CE006_01",
+        "iconResource": "icn_abnormal",
+        "name": {
+          "ko": "7차 강하 부대",
+          "en": "7th Airborne Squad",
+          "ja": "第7空挺部隊",
+          "zh-TW": "第七騰空小隊"
+        },
+        "description": {
+          "ko": "마더 스피어에 의해 지구를 되찾기 위한 목적으로 파견된 이들.\n그중 이브가 속해있는 부대이다.\n네이티브의 멸절을 목표로 한다.",
+          "en": "A squad sent by Mother Sphere to reclaim Earth.\nEVE belongs to this squad.\nTheir goal is to wipe out the Naytibas.",
+          "ja": "地球を取り戻すため、\nマザースフィアに派遣された部隊。\nイヴが所属している。\nネイティブの殲滅を目標としている。",
+          "zh-TW": "為了奪回地球而被球母派遣至此的部隊。\n伊芙隸屬於其中。\n他們的目標是消滅奈提巴。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 585101,
+      "resourceId": 851,
+      "squad": {
+        "id": 59,
+        "key": "CE006_02",
+        "iconResource": "icn_abnormal",
+        "name": {
+          "ko": "2차 강하 부대",
+          "en": "2nd Airborne Squad",
+          "ja": "第2空挺部隊",
+          "zh-TW": "第二騰空小隊"
+        },
+        "description": {
+          "ko": "마더 스피어에 의해 지구를 되찾기 위한 목적으로 파견된 이들. \n그중 레이븐이 속해있는 부대이다.\n네이티브의 멸절을 목표로 한다.",
+          "en": "A squad sent by Mother Sphere to reclaim Earth.\nRaven belongs to this squad.\nTheir goal is to wipe out the Naytibas.",
+          "ja": "地球を取り戻すため、\nマザースフィアに派遣された部隊。\nレイヴンが所属している。\nネイティブの殲滅を目標としている。",
+          "zh-TW": "為了奪回地球而被球母派遣至此的部隊。\n蕾雯隸屬於其中。\n他們的目標是消滅奈提巴。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 585201,
+      "resourceId": 852,
+      "squad": {
+        "id": 60,
+        "key": "CE006_03",
+        "iconResource": "icn_abnormal",
+        "name": {
+          "ko": "5차 강하 부대",
+          "en": "5th Airborne Squad",
+          "ja": "第5空挺部隊",
+          "zh-TW": "第五騰空小隊"
+        },
+        "description": {
+          "ko": "마더 스피어에 의해 지구를 되찾기 위한 목적으로 파견된 이들. \n그중 릴리가 속해있는 부대이다.\n네이티브의 멸절을 목표로 한다.",
+          "en": "A squad sent by Mother Sphere to reclaim Earth.\nLily belongs to this squad.\nTheir goal is to wipe out the Naytibas.",
+          "ja": "地球を取り戻すため、\nマザースフィアに派遣された部隊。\nリリーが所属している。\nネイティブの殲滅を目標としている。",
+          "zh-TW": "為了奪回地球而被球母派遣至此的部隊。\n百合隸屬於其中。\n他們的目標是消滅奈提巴。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 586001,
+      "resourceId": 860,
+      "squad": {
+        "id": 63,
+        "key": "CE008",
+        "iconResource": "icn_abnormal",
+        "name": {
+          "ko": "찻집 리코리코",
+          "en": "Café LycoReco",
+          "ja": "喫茶リコリコ",
+          "zh-TW": "莉可莉可咖啡廳"
+        },
+        "description": {
+          "ko": "니시키기 치사토, 이노우에 타키나, 쿠루미가 종업원으로 일하고 있는 카페.\nDA의 수많은 지부 중 하나. 겉으로는 일반 카페로 영업 중이다.",
+          "en": "The cafe where Chisato Nishikigi, Takina Inoue, and Kurumi work as employees. One of the many branches of DA. It operates as an ordinary cafe in disguise.",
+          "ja": "錦木千束、井ノ上たきな、クルミが\n働いているカフェ。\nDAの数ある支部のひとつ。\n表向きは普通のカフェとして営業。",
+          "zh-TW": "由錦木千束、井之上瀧奈和胡桃擔任店員的咖啡廳。\nDA眾多支部之一，表面上以一般咖啡廳形式營業。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 586101,
+      "resourceId": 861,
+      "squad": {
+        "id": 63,
+        "key": "CE008",
+        "iconResource": "icn_abnormal",
+        "name": {
+          "ko": "찻집 리코리코",
+          "en": "Café LycoReco",
+          "ja": "喫茶リコリコ",
+          "zh-TW": "莉可莉可咖啡廳"
+        },
+        "description": {
+          "ko": "니시키기 치사토, 이노우에 타키나, 쿠루미가 종업원으로 일하고 있는 카페.\nDA의 수많은 지부 중 하나. 겉으로는 일반 카페로 영업 중이다.",
+          "en": "The cafe where Chisato Nishikigi, Takina Inoue, and Kurumi work as employees. One of the many branches of DA. It operates as an ordinary cafe in disguise.",
+          "ja": "錦木千束、井ノ上たきな、クルミが\n働いているカフェ。\nDAの数ある支部のひとつ。\n表向きは普通のカフェとして営業。",
+          "zh-TW": "由錦木千束、井之上瀧奈和胡桃擔任店員的咖啡廳。\nDA眾多支部之一，表面上以一般咖啡廳形式營業。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 586201,
+      "resourceId": 862,
+      "squad": {
+        "id": 63,
+        "key": "CE008",
+        "iconResource": "icn_abnormal",
+        "name": {
+          "ko": "찻집 리코리코",
+          "en": "Café LycoReco",
+          "ja": "喫茶リコリコ",
+          "zh-TW": "莉可莉可咖啡廳"
+        },
+        "description": {
+          "ko": "니시키기 치사토, 이노우에 타키나, 쿠루미가 종업원으로 일하고 있는 카페.\nDA의 수많은 지부 중 하나. 겉으로는 일반 카페로 영업 중이다.",
+          "en": "The cafe where Chisato Nishikigi, Takina Inoue, and Kurumi work as employees. One of the many branches of DA. It operates as an ordinary cafe in disguise.",
+          "ja": "錦木千束、井ノ上たきな、クルミが\n働いているカフェ。\nDAの数ある支部のひとつ。\n表向きは普通のカフェとして営業。",
+          "zh-TW": "由錦木千束、井之上瀧奈和胡桃擔任店員的咖啡廳。\nDA眾多支部之一，表面上以一般咖啡廳形式營業。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 587001,
+      "resourceId": 870,
+      "squad": {
+        "id": 67,
+        "key": "CE009_01",
+        "iconResource": "icn_abnormal",
+        "name": {
+          "ko": "마음의 괴도단",
+          "en": "Phantom Thieves of Hearts",
+          "ja": "心の怪盗団",
+          "zh-TW": "心之怪盜團"
+        },
+        "description": {
+          "ko": "왜곡된 욕망을 품은 [썩어빠진 어른]들을 개심시키기 위해 암약하는 괴도단.\n평소에는 아주 평범한 학생들이지만, 방과 후에는 괴도로서 마음의 이세계 [팰리스]에 잠입해 왜곡된 마음의 근원인 [보물]을 훔쳐낸다.",
+          "en": "A group of phantom thieves that operates in the shadows to cause a change of heart in rotten adults consumed by corrupt desires.\nBy day, they are ordinary students, but after school, they become phantom thieves who infiltrate Palaces in the Metaverse and steal the Treasures that lie at the root of people's corrupted hearts.",
+          "ja": "歪んだ欲望を抱く「腐った大人」を改心をさせるべく\n暗躍する怪盗団。\n普段はごく普通の学生たちだが、放課後は怪盗として\n心の異世界「パレス」に潜入し、\n歪んだ心の大元“オタカラ”を盗み出す。",
+          "zh-TW": "為了讓懷抱扭曲欲望的「腐敗大人」改心，而暗中活動的怪盜團。\n平時是再普通不過的學生，但放學後會以怪盜的身分潛入名為「殿堂」的心靈異世界，竊取扭曲心靈根源的「秘寶」。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 587101,
+      "resourceId": 871,
+      "squad": {
+        "id": 68,
+        "key": "CE009_02",
+        "iconResource": "icn_abnormal",
+        "name": {
+          "ko": "자칭 특별수사대",
+          "en": "Investigation Team",
+          "ja": "自称特別捜査隊",
+          "zh-TW": "自稱特別搜查隊"
+        },
+        "description": {
+          "ko": "시골 마을 [야소이나바]에서 벌어진 연쇄 살인 사건의 진상을 쫓는 학생들이 결성한 팀.\nTV 속에 존재하는 이세계와 현실을 오가며, 경찰도 알지 못하는 진실을 추적하고 있다.",
+          "en": "A team formed by students investigating the truth behind a serial killer case in the countryside town of Yasoinaba.\nThey traverse between the real world and the TV World, chasing after truths unknown to the police.",
+          "ja": "田舎町「八十稲羽」で起きた連続殺人事件の真相を\n追う学生たちが結成したチーム。\nテレビの中に存在する異世界と現実を\n行き来しながら、警察にも知られていない真実を\n追っている。",
+          "zh-TW": "追查鄉下小鎮「稻羽市」連環殺人事件\n真相的學生組織。\n穿梭於電視中的異世界與現實之間，\n追尋著連警方都無從得知的真相。"
+        }
+      },
+      "error": null
+    },
+    {
+      "characterId": 587201,
+      "resourceId": 872,
+      "squad": {
+        "id": 69,
+        "key": "CE009_03",
+        "iconResource": "icn_abnormal",
+        "name": {
+          "ko": "특별과외활동부",
+          "en": "Specialized Extracurricular Execution Squad",
+          "ja": "特別課外活動部",
+          "zh-TW": "特別課外活動部"
+        },
+        "description": {
+          "ko": "하루와 하루 사이에 존재하는 숨겨진 시간 [섀도 타임]. 그 섀도 타임에 나타나는 괴물 [섀도]를 쓰러뜨리기 위해 선택된 [페르소나 구사자]들의 집단.\n겉으로는 학교 동아리이지만, 인류를 위협하는 존재에 맞서 싸우고 있다.",
+          "en": "The Specialized Extracurricular Execution Squad (SEES) is a group of Persona users chosen to eliminate monsters known as Shadows that emerge during Dark Hour, the hidden hour existing between one day and the next. \nWhile they appear to be a school club, they are actually battling threats to mankind.",
+          "ja": "1日と1日の狭間に存在する隠された時間「影時間」。\nその影時間に現れる怪物「シャドウ」を倒す為に\n選ばれた「ペルソナ使い」の集団。\n表向きは学校の部活動だが、\n人類を脅かす存在に立ち向かっている。",
+          "zh-TW": "「影時間」存在於換日交界的隱藏時刻。為了擊倒在影時間出現的怪物「陰影」，由被選中的「人格面具操控者」組成的團體。\n表面上是學校社團，實際上正與威脅人類存亡的存在戰鬥。"
+        }
+      },
+      "error": null
+    }
+  ]
+}

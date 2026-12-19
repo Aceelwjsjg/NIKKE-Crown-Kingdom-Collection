@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-07",
+  "burst_diff": {
+    "source_root_png": 203,
+    "old_installed": 212,
+    "new": [
+      "C013_00"
+    ],
+    "missing_in_source": [
+      "C017_01",
+      "C018_00",
+      "C019_01",
+      "C034_00",
+      "C280_02",
+      "C470_01",
+      "C473_00",
+      "C522_00",
+      "C8004_00",
+      "C8005_00"
+    ]
+  },
+  "new_artwork": {
+    "id": "C013_00",
+    "character": "C013 玛丽安",
+    "webp": {
+      "path": "最新版本卡面图 双版本/burst_c013_00.webp",
+      "size": 61142,
+      "width": 533,
+      "height": 777
+    },
+    "avif": {
+      "path": "最新版本卡面图 双版本/burst_c013_00.avif",
+      "size": 42255
+    },
+    "c013_finishes": 15
+  },
+  "game": {
+    "release": "release/全量662-WebP-发布版-2026-12-07-C013",
+    "effective_artworks": 812,
+    "burst": 213,
+    "portrait": 449,
+    "cg": 150,
+    "voices": 213,
+    "gacha_ogg": 213,
+    "party_ogg": 213,
+    "uids": {
+      "C013_00": [
+        6578,
+        6604
+      ]
+    }
+  },
+  "voices_added": [
+    {
+      "key": "c013",
+      "group": "Gacha_Get",
+      "bytes": 10507,
+      "duration": 5.942208,
+      "codec": "opus",
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "key": "c013",
+      "group": "Party_Deploy",
+      "bytes": 2463,
+      "duration": 1.299292,
+      "codec": "opus",
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "key": "c850",
+      "group": "Gacha_Get",
+      "bytes": 9495,
+      "duration": 5.072854,
+      "codec": "opus",
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "key": "c850",
+      "group": "Party_Deploy",
+      "bytes": 4631,
+      "duration": 2.133875,
+      "codec": "opus",
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "key": "c850_03",
+      "group": "Gacha_Get",
+      "bytes": 8757,
+      "duration": 4.370542,
+      "codec": "opus",
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "key": "c850_03",
+      "group": "Party_Deploy",
+      "bytes": 6644,
+      "duration": 3.893521,
+      "codec": "opus",
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "key": "c851",
+      "group": "Gacha_Get",
+      "bytes": 6583,
+      "duration": 3.307917,
+      "codec": "opus",
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "key": "c851",
+      "group": "Party_Deploy",
+      "bytes": 7895,
+      "duration": 3.75825,
+      "codec": "opus",
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "key": "c852",
+      "group": "Gacha_Get",
+      "bytes": 7239,
+      "duration": 3.603313,
+      "codec": "opus",
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "key": "c852",
+      "group": "Party_Deploy",
+      "bytes": 7641,
+      "duration": 4.152854,
+      "codec": "opus",
+      "sample_rate": 48000,
+      "channels": 1
+    }
+  ],
+  "voices_fallback": [
+    {
+      "key": "c140_03",
+      "group": "Gacha_Get",
+      "bytes": 5410,
+      "duration": 2.9065,
+      "codec": "opus",
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "key": "c140_03",
+      "group": "Party_Deploy",
+      "bytes": 3524,
+      "duration": 1.774042,
+      "codec": "opus",
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "key": "c511_03",
+      "group": "Gacha_Get",
+      "bytes": 20520,
+      "duration": 11.759021,
+      "codec": "opus",
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "key": "c511_03",
+      "group": "Party_Deploy",
+      "bytes": 3284,
+      "duration": 1.593104,
+      "codec": "opus",
+      "sample_rate": 48000,
+      "channels": 1
+    }
+  ],
+  "zip": {
+    "path": "方舟卡册-全量662-WebP-2026-12-07-C013.zip",
+    "bytes": 43136091,
+    "entries": 1370
+  }
+}

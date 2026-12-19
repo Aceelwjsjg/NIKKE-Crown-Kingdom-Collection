@@ -1,0 +1,1108 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>稀有度字标与部队图标对照预览</title>
+<style>
+  :root{
+    color-scheme:dark;
+    --bg:#090d14;
+    --panel:#111722;
+    --panel-2:#161f2e;
+    --border:rgba(255,255,255,.11);
+    --ink:#edf3f7;
+    --muted:#96a5b2;
+    --cyan:#5fd6f0;
+    --sans:"Microsoft YaHei","PingFang SC",system-ui,-apple-system,sans-serif;
+    --mono:"Courier New",Courier,ui-monospace,Consolas,monospace;
+    --card-ratio:0.625;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0;
+    min-height:100vh;
+    background:radial-gradient(ellipse at 50% 0%,#1a2436 0%,#0b1018 52%,#06080d 100%);
+    color:var(--ink);
+    font-family:var(--sans);
+  }
+  main{
+    width:min(1260px,100%);
+    margin:0 auto;
+    padding:30px 22px 64px;
+  }
+  .eyebrow{
+    font:700 11px/1.4 var(--mono);
+    letter-spacing:.22em;
+    color:var(--cyan);
+    text-transform:uppercase;
+  }
+  .page-head{margin:8px 0 26px}
+  .page-head h1{margin:6px 0 8px;font-size:clamp(24px,3vw,34px);letter-spacing:.03em}
+  .page-head p{margin:0;max-width:860px;color:var(--muted);font-size:14px;line-height:1.7}
+
+  .section{
+    margin-top:28px;
+    padding:22px;
+    border:1px solid var(--border);
+    border-radius:16px;
+    background:linear-gradient(180deg,rgba(19,27,40,.88),rgba(12,17,27,.92));
+    box-shadow:0 20px 50px rgba(0,0,0,.42);
+  }
+  .section-head{
+    display:flex;
+    align-items:flex-end;
+    justify-content:space-between;
+    gap:16px;
+    flex-wrap:wrap;
+    margin-bottom:18px;
+    padding-bottom:14px;
+    border-bottom:1px solid rgba(255,255,255,.08);
+  }
+  .section-head h2{margin:0 0 4px;font-size:20px;letter-spacing:.02em}
+  .section-head p{margin:0;color:var(--muted);font-size:13px;line-height:1.6}
+
+  .seg{
+    display:inline-flex;
+    gap:4px;
+    padding:4px;
+    border:1px solid var(--border);
+    border-radius:10px;
+    background:#0b1019;
+    flex-wrap:wrap;
+  }
+  .seg button{
+    border:0;
+    background:transparent;
+    color:var(--muted);
+    padding:6px 12px;
+    border-radius:7px;
+    font:600 12px/1.2 var(--sans);
+    cursor:pointer;
+    transition:background .15s,color .15s;
+  }
+  .seg button[aria-pressed="true"]{
+    background:#213047;
+    color:#fff;
+    box-shadow:inset 0 0 0 1px rgba(95,214,240,.35);
+  }
+
+  /* ---------- Block 1: Rarity ---------- */
+  .rarity-compare-board{
+    padding:20px;
+    border-radius:12px;
+    border:1px solid rgba(255,255,255,.09);
+    transition:background .2s;
+  }
+  .rarity-compare-board[data-bg="dark"]{background:#090e17}
+  .rarity-compare-board[data-bg="light"]{background:#e7edf4;color:#1b2430}
+  .rarity-compare-board[data-bg="checker"]{
+    background-color:#1c2330;
+    background-image:
+      linear-gradient(45deg,#263042 25%,transparent 25%),
+      linear-gradient(-45deg,#263042 25%,transparent 25%),
+      linear-gradient(45deg,transparent 75%,#263042 75%),
+      linear-gradient(-45deg,transparent 75%,#263042 75%);
+    background-size:16px 16px;
+    background-position:0 0,0 8px,8px -8px,-8px 0;
+  }
+  .rarity-compare-board[data-bg="light"] .sub-label{color:#415064}
+
+  .sub-label{
+    font:700 11px/1.3 var(--mono);
+    letter-spacing:.14em;
+    color:var(--muted);
+    margin:0 0 12px;
+    text-transform:uppercase;
+  }
+  .pair-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:14px;
+    margin-bottom:22px;
+  }
+  .pair-card{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+    padding:14px 16px;
+    border-radius:10px;
+    border:1px solid rgba(130,160,195,.2);
+    background:rgba(12,18,28,.45);
+  }
+  .rarity-compare-board[data-bg="light"] .pair-card{background:rgba(255,255,255,.72)}
+  .pair-side{display:flex;flex-direction:column;align-items:center;gap:6px;flex:1}
+  .pair-side span{font:600 11px/1 var(--mono);opacity:.78}
+  .pair-side img,.pair-side svg{height:52px;width:auto;display:block}
+  .pair-vs{font:700 11px/1 var(--mono);opacity:.45}
+
+  .full-lineup{
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    gap:22px 28px;
+    padding:16px 18px;
+    border-radius:10px;
+    border:1px solid rgba(130,160,195,.2);
+    background:rgba(12,18,28,.42);
+  }
+  .rarity-compare-board[data-bg="light"] .full-lineup{background:rgba(255,255,255,.72)}
+  .lineup-item{display:flex;flex-direction:column;align-items:center;gap:8px}
+  .lineup-item svg{height:54px;width:auto;display:block}
+  .lineup-item span{font:700 11px/1 var(--mono);opacity:.82}
+
+  /* Scenarios */
+  .scenarios-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:16px;
+    margin-top:18px;
+  }
+  .scenario-box{
+    padding:16px;
+    border-radius:12px;
+    border:1px solid rgba(255,255,255,.09);
+    background:rgba(10,15,24,.75);
+  }
+  .scenario-box h3{margin:0 0 6px;font-size:14px;color:#e6eef5}
+  .scenario-box .desc{margin:0 0 14px;font-size:12px;color:var(--muted);line-height:1.5}
+
+  /* Micro simulation: binder & odds table */
+  .micro-cols{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .micro-col h4{margin:0 0 8px;font:600 11px/1.2 var(--sans);color:#9eb0bf}
+  .sim-finish-row{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:8px;
+    padding:7px 10px;
+    margin-bottom:6px;
+    border-radius:8px;
+    border:1px solid rgba(255,255,255,.08);
+    background:rgba(20,29,44,.82);
+    font-size:12px;
+  }
+  .sim-finish-row .lbl{color:#d8e2ec;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .rarity-svg-badge{display:inline-flex;align-items:center;justify-content:center;flex:none}
+  .rarity-svg-badge svg{display:block;width:auto}
+  .rarity-svg-badge.micro svg{height:15px}
+  .rarity-svg-badge.pill{
+    padding:3px 7px;
+    border-radius:6px;
+    background:rgba(8,12,20,.88);
+    border:1px solid rgba(255,255,255,.14);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.08);
+  }
+  .rarity-svg-badge.pill svg{height:13px}
+
+  /* Mid simulation: result-bar */
+  .sim-result-bar{
+    display:grid;
+    grid-template-columns:1fr auto 1fr;
+    align-items:center;
+    gap:8px;
+    padding:10px 12px;
+    border-radius:12px;
+    background:#0c1320;
+    border:1px solid rgba(255,255,255,.1);
+    margin-bottom:10px;
+  }
+  .sim-back-btn{
+    justify-self:start;
+    padding:6px 11px;
+    border-radius:14px;
+    border:1px solid rgba(255,255,255,.14);
+    background:rgba(24,33,54,.84);
+    font-size:11px;
+    color:#eef3f7;
+  }
+  .sim-status{display:flex;align-items:center;gap:8px}
+  .sim-progress{
+    padding:4px 9px;
+    border-radius:99px;
+    border:1px solid rgba(255,255,255,.14);
+    background:rgba(16,24,42,.82);
+    color:#b8c7d4;
+    font:700 11px/1 var(--sans);
+  }
+  .rarity-svg-badge.mid svg{height:24px}
+  .rarity-svg-badge.mid-cap{
+    padding:4px 10px;
+    border-radius:99px;
+    background:rgba(12,18,30,.85);
+    border:1px solid rgba(255,255,255,.16);
+  }
+  .rarity-svg-badge.mid-cap svg{height:19px}
+
+  /* Large simulation: splash */
+  .sim-splash-wrap{display:grid;gap:10px}
+  .sim-splash{
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:14px;
+    padding:18px 16px;
+    border-radius:12px;
+    overflow:hidden;
+    background:radial-gradient(circle at 50% 50%,rgba(255,255,255,.09),rgba(7,10,16,.96) 72%);
+    border:1px solid rgba(255,255,255,.1);
+  }
+  .sim-splash::before{
+    content:"";
+    position:absolute;
+    left:8%;right:8%;top:50%;height:1px;
+    background:linear-gradient(90deg,transparent,rgba(255,255,255,.65),transparent);
+  }
+  .sim-splash .wing{
+    position:relative;
+    width:52px;height:10px;
+    border-top:2px solid currentColor;
+    border-bottom:1px solid currentColor;
+    opacity:.7;
+  }
+  .sim-splash .wing.l{transform:skewX(28deg)}
+  .sim-splash .wing.r{transform:skewX(-28deg)}
+  .sim-splash.ssr{color:#ffd273}
+  .sim-splash.ur{color:#ff9ce0}
+  .sim-splash.ur-b{color:#ff7e9b}
+  .sim-splash svg{
+    position:relative;
+    height:64px;
+    width:auto;
+    display:block;
+  }
+  .sim-splash.ssr svg{filter:drop-shadow(0 0 16px rgba(255,155,30,.75)) drop-shadow(0 6px 14px rgba(0,0,0,.85))}
+  .sim-splash.ur svg{filter:drop-shadow(0 0 18px rgba(255,120,210,.8)) drop-shadow(0 6px 14px rgba(0,0,0,.85))}
+  .sim-splash.ur-b svg{filter:drop-shadow(0 0 18px rgba(255,78,120,.82)) drop-shadow(0 6px 14px rgba(0,0,0,.85))}
+
+  /* Dedicated UR A vs B comparison */
+  .ur-ab-panel{
+    margin-top:18px;
+    padding:18px;
+    border-radius:12px;
+    border:1px solid rgba(255,255,255,.12);
+    background:rgba(9,13,22,.82);
+  }
+  .ur-ab-panel h3{margin:0 0 4px;font-size:16px;color:#f3f7fb}
+  .ur-ab-panel .desc{margin:0 0 14px;font-size:12px;color:var(--muted);line-height:1.5}
+  .ur-ab-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:16px;
+  }
+  .ur-ab-card{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    padding:16px;
+    border-radius:12px;
+    border:1px solid rgba(255,255,255,.1);
+    background:rgba(15,22,35,.85);
+  }
+  .ur-ab-head{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:8px;
+    padding-bottom:8px;
+    border-bottom:1px solid rgba(255,255,255,.08);
+  }
+  .ur-ab-head b{font-size:14px;color:#fff}
+  .ur-ab-head span{font:600 11px/1 var(--mono);color:var(--muted)}
+  .ur-ab-row{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+    padding:8px 10px;
+    border-radius:8px;
+    background:rgba(9,13,21,.7);
+    border:1px solid rgba(255,255,255,.06);
+  }
+  .ur-ab-row .lbl{font-size:12px;color:#b8c7d4}
+  .ur-ab-big{display:flex;align-items:center;gap:14px}
+  .ur-ab-big svg{height:42px;width:auto;display:block}
+
+  /* ---------- Block 2: Squad icons on cards ---------- */
+  .controls-bar{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    margin-bottom:20px;
+    padding:14px 16px;
+    border-radius:12px;
+    border:1px solid rgba(255,255,255,.08);
+    background:rgba(10,15,24,.7);
+  }
+  .controls-row{
+    display:flex;
+    align-items:center;
+    gap:10px 14px;
+    flex-wrap:wrap;
+  }
+  .controls-row label{font-size:12px;color:var(--muted)}
+  .controls-row select{
+    appearance:none;
+    background:#131c28;
+    border:1px solid rgba(255,255,255,.18);
+    border-radius:8px;
+    color:#eef4f8;
+    padding:8px 30px 8px 12px;
+    font:600 13px/1.2 var(--sans);
+    min-width:220px;
+    background-image:linear-gradient(45deg,transparent 50%,#8fa8ba 50%),linear-gradient(135deg,#8fa8ba 50%,transparent 50%);
+    background-position:calc(100% - 16px) 13px,calc(100% - 11px) 13px;
+    background-size:5px 5px;
+    background-repeat:no-repeat;
+  }
+  .preset-btn{
+    border:1px solid rgba(255,255,255,.15);
+    background:#141e2c;
+    color:#c9d6e2;
+    border-radius:8px;
+    padding:6px 10px;
+    font:600 12px/1.2 var(--sans);
+    cursor:pointer;
+  }
+  .preset-btn[aria-pressed="true"]{
+    border-color:var(--cyan);
+    background:#192d3d;
+    color:#fff;
+  }
+  .slider-wrap{display:inline-flex;align-items:center;gap:8px;font-size:12px;color:var(--muted)}
+  .slider-wrap input[type="range"]{width:120px;accent-color:var(--cyan)}
+  .ratio-pill{
+    margin-left:auto;
+    padding:5px 10px;
+    border-radius:99px;
+    border:1px solid rgba(95,214,240,.28);
+    background:rgba(95,214,240,.1);
+    color:#bdeeff;
+    font:700 11px/1.2 var(--mono);
+  }
+
+  .cards-compare{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(260px,360px));
+    justify-content:center;
+    gap:26px 36px;
+  }
+  @media(max-width:760px){
+    .cards-compare{grid-template-columns:minmax(250px,360px)}
+    .micro-cols{grid-template-columns:1fr}
+  }
+  .card-col{display:flex;flex-direction:column;gap:10px}
+  .card-col-title{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:8px;
+    font-size:13px;
+    font-weight:700;
+    color:#e4edf5;
+  }
+  .card-col-title span{font:600 11px/1 var(--mono);color:var(--muted)}
+
+  /* Exact game card face simulation */
+  .sim-card{
+    --nikke-accent:#ff2a2a;
+    --nikke-accent-glow:rgba(255,42,42,.55);
+    position:relative;
+    width:100%;
+    aspect-ratio:var(--card-ratio);
+    border-radius:14px;
+    overflow:hidden;
+    container-type:inline-size;
+    background:radial-gradient(ellipse at 52% 39%,#2c4251,#111b26 75%);
+    box-shadow:0 20px 46px rgba(0,0,0,.62),0 0 0 1px rgba(255,255,255,.26);
+  }
+  .sim-card .portrait{position:absolute;inset:0;z-index:1}
+  .sim-card .portrait img{
+    display:block;width:100%;height:100%;
+    object-fit:cover;object-position:center top;
+  }
+  .sim-card .nikke-vignette{
+    position:absolute;z-index:2;left:0;right:0;bottom:0;height:46%;pointer-events:none;
+    background:linear-gradient(to top,rgba(10,11,14,.92) 0%,rgba(10,11,14,.6) 45%,rgba(10,11,14,0) 100%);
+  }
+  .sim-card .nikke-company-watermark{
+    position:absolute;z-index:2;top:3.5%;right:4.7%;width:22.3%;height:15%;
+    object-fit:contain;opacity:.18;mix-blend-mode:overlay;pointer-events:none;
+  }
+  .sim-card .nikke-squad-watermark{
+    position:absolute;z-index:3;top:4%;right:4.8%;
+    width:var(--sq-w,22%);height:var(--sq-h,14%);
+    object-fit:contain;object-position:right top;
+    opacity:var(--sq-op,.34);
+    mix-blend-mode:var(--sq-blend,normal);
+    filter:var(--sq-filter,drop-shadow(0 1px 6px rgba(0,0,0,.7)));
+    pointer-events:none;
+    transition:width .15s,height .15s,opacity .15s;
+  }
+  .sim-card .nikke-card-overlay{position:absolute;inset:0;z-index:5;pointer-events:none}
+  .sim-card .nikke-hud-frame{
+    position:absolute;z-index:1;inset:clamp(8px,3.5cqi,12px);
+    border:1px solid rgba(255,255,255,.14);border-radius:6px;
+  }
+  .sim-card .nikke-hud-frame::before,.sim-card .nikke-hud-frame::after{
+    content:"";position:absolute;width:clamp(10px,4.1cqi,14px);height:clamp(10px,4.1cqi,14px);
+    border-color:rgba(255,255,255,.75);border-style:solid;
+  }
+  .sim-card .nikke-hud-frame::before{top:-1px;left:-1px;border-width:2px 0 0 2px}
+  .sim-card .nikke-hud-frame::after{top:-1px;right:-1px;border-width:2px 2px 0 0}
+  .sim-card .nikke-archive{
+    position:absolute;z-index:2;top:clamp(14px,6.4cqi,22px);left:clamp(14px,6.4cqi,22px);
+    display:flex;flex-direction:column;align-items:flex-start;gap:4px;
+    max-width:60%;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.65);
+  }
+  .sim-card .nikke-corp-tag{
+    display:inline-block;padding:2px 6px;border-left:2px solid var(--nikke-accent);
+    background:rgba(0,0,0,.42);backdrop-filter:blur(4px);
+    font:700 clamp(8px,3.2cqi,11px)/1.25 var(--mono);letter-spacing:.16em;
+  }
+  .sim-card .nikke-uid{
+    padding-left:8px;color:rgba(255,255,255,.85);
+    font:600 clamp(7.5px,2.9cqi,10px)/1.2 var(--mono);letter-spacing:.15em;
+  }
+  .sim-card .nikke-nameplate{
+    position:absolute;z-index:2;left:clamp(14px,6.4cqi,22px);right:clamp(14px,6.4cqi,22px);bottom:clamp(14px,6.4cqi,22px);
+    display:flex;flex-direction:column;gap:clamp(7px,2.9cqi,10px);color:#fff;
+  }
+  .sim-card .nikke-identity-row{display:flex;align-items:center;gap:clamp(8px,3.5cqi,12px);min-width:0}
+  .sim-card .nikke-element-icon{
+    width:clamp(32px,13.5cqi,46px);height:clamp(32px,13.5cqi,46px);object-fit:contain;flex:none;
+    filter:drop-shadow(0 0 8px var(--nikke-accent-glow));
+  }
+  .sim-card .nikke-name{display:flex;min-width:0;flex:1;flex-direction:column;align-items:flex-start}
+  .sim-card .nikke-name-en{
+    color:#fff;font:900 clamp(18px,8.6cqi,30px)/.95 var(--sans);
+    letter-spacing:.065em;text-transform:uppercase;text-shadow:0 2px 10px rgba(0,0,0,.6);
+    overflow-wrap:break-word;max-width:100%;
+  }
+  .sim-card .nikke-name-en.is-long-name{font-size:clamp(14px,6.2cqi,22px);line-height:1.02}
+  .sim-card .nikke-name-en.is-xlong-name{font-size:clamp(12px,5cqi,18px);line-height:1.05}
+  .sim-card .nikke-name-cn-row{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-top:4px}
+  .sim-card .nikke-name h2{
+    margin:0;color:rgba(255,255,255,.78);font:600 clamp(11px,4.1cqi,14px)/1.2 var(--sans);
+    letter-spacing:.25em;text-shadow:0 1px 6px rgba(0,0,0,.65);
+  }
+  .sim-card .nikke-squad-tag{
+    display:inline-block;padding:1px 5px;
+    border:1px solid color-mix(in srgb,var(--nikke-accent) 50%,transparent);
+    border-radius:2px;
+    background:color-mix(in srgb,var(--nikke-accent) 12%,transparent);
+    color:var(--nikke-accent);
+    font:700 clamp(7px,2.65cqi,9px)/1.25 var(--mono);letter-spacing:.11em;white-space:nowrap;
+  }
+  .sim-card .nikke-tactical-footer{
+    display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;
+    border-top:1px solid rgba(255,255,255,.22);padding-top:6px;
+    color:rgba(255,255,255,.55);font:600 clamp(7px,2.65cqi,9px)/1.2 var(--mono);letter-spacing:.16em;
+  }
+  .sim-card .nikke-accent-bar{
+    width:clamp(20px,8.2cqi,28px);height:3px;
+    background:var(--nikke-accent);box-shadow:0 0 6px var(--nikke-accent);
+  }
+
+  /* Binder detail header simulation */
+  .binder-sim{
+    margin-top:24px;
+    padding:16px 18px;
+    border-radius:12px;
+    border:1px solid rgba(255,255,255,.09);
+    background:rgba(10,15,24,.78);
+  }
+  .binder-summary-sim{
+    position:relative;
+    display:grid;
+    grid-template-columns:72px minmax(0,1fr) auto;
+    align-items:center;
+    gap:16px;
+    padding:14px 16px;
+    border-radius:12px;
+    border:1px solid rgba(255,255,255,.1);
+    background:linear-gradient(135deg,rgba(22,31,48,.92),rgba(13,18,29,.95));
+    overflow:hidden;
+  }
+  .binder-thumb{
+    width:72px;aspect-ratio:var(--card-ratio);border-radius:8px;overflow:hidden;
+    border:1px solid rgba(255,255,255,.18);background:#101722;
+  }
+  .binder-thumb img{width:100%;height:100%;object-fit:cover;object-position:center top;display:block}
+  .binder-meta h3{margin:0 0 6px;font-size:18px;color:#f3f7fb}
+  .binder-meta p{margin:0 0 8px;font-size:12px;color:var(--muted)}
+  .binder-bar{width:min(320px,100%);height:7px;border-radius:99px;background:rgba(255,255,255,.1);overflow:hidden}
+  .binder-bar i{display:block;width:68%;height:100%;background:linear-gradient(90deg,#5fd6f0,#9be5ff)}
+  .binder-squad-badge{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:6px;
+    padding:10px 14px;
+    border-radius:10px;
+    border:1px solid rgba(255,255,255,.1);
+    background:rgba(7,11,18,.65);
+    min-width:104px;
+  }
+  .binder-squad-badge img{max-width:86px;max-height:44px;object-fit:contain;display:block;opacity:.92}
+  .binder-squad-badge span{font:600 11px/1.2 var(--sans);color:#c2d0dc}
+</style>
+</head>
+<body>
+<main>
+  <div class="eyebrow">ART &amp; LAYOUT COMPARISON · PREVIEW ONLY</div>
+  <header class="page-head">
+    <h1>稀有度字标 SVG 复刻 &amp; 角色卡面部图标对照预览</h1>
+    <p>本页为独立对比沙盒，不会改动主工程代码。第一部分对比官方 <code>r / sr / ssr.png</code> 与全套纯代码 SVG <code>N / R / SR / SSR / UR</code> 在不同底色与三类游戏尺寸下的表现；第二部分对比将卡面右上角企业水印替换为部队图标后的实际观感。</p>
+  </header>
+
+  <!-- BLOCK 1: RARITY -->
+  <section class="section" id="raritySection">
+    <div class="section-head">
+      <div>
+        <h2>一、稀有度字标对照（官方 PNG vs 纯代码几何 SVG）</h2>
+        <p>统一 60 单位字高网格，复刻 45° 切角、水平微断口与右下偏置半透明扁平重影，补全 <code>N</code> 与 <code>UR</code>。</p>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <div class="seg" id="urSwitch" role="group" aria-label="UR 配色切换">
+          <button type="button" data-ur="UR_A" aria-pressed="true">UR 方案 A · 全息虹彩</button>
+          <button type="button" data-ur="UR_B" aria-pressed="false">UR 方案 B · 炽红玫瑰金</button>
+        </div>
+        <div class="seg" id="bgSwitch" role="group" aria-label="底色切换">
+          <button type="button" data-bg="dark" aria-pressed="true">深空暗底</button>
+          <button type="button" data-bg="light" aria-pressed="false">卡片浅底</button>
+          <button type="button" data-bg="checker" aria-pressed="false">透明棋盘格</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="rarity-compare-board" id="rarityBoard" data-bg="dark">
+      <p class="sub-label">1:1 字形与色彩贴合度对照（左：官方原图 PNG / 右：代码 SVG）</p>
+      <div class="pair-grid" id="pairGrid"></div>
+
+      <p class="sub-label">全套 5 档（含 UR 两套备选配色）</p>
+      <div class="full-lineup" id="fullLineup"></div>
+    </div>
+
+    <div class="ur-ab-panel" id="urAbPanel">
+      <h3>UR 配色二选一：方案 A（全息虹彩） vs 方案 B（炽红玫瑰金）</h3>
+      <p class="desc">并排直出对比两套配色在标准字标（含 <code>UR+</code>）、微框暗底胶囊、揭卡顶栏以及全屏开包大字演出下的实际效果。</p>
+      <div class="ur-ab-grid" id="urAbGrid"></div>
+    </div>
+
+    <div class="scenarios-grid">
+      <div class="scenario-box">
+        <h3>场景 1：图鉴闪箔条 &amp; 概率表微缩徽章（13–15px）</h3>
+        <p class="desc">对比「裸放字标」与「加暗底微边框胶囊」在极小字号下的清晰度与可读性。</p>
+        <div class="micro-cols" id="microSim"></div>
+      </div>
+
+      <div class="scenario-box">
+        <h3>场景 2：揭卡顶部栏 <code>#resultRarity</code>（19–24px）</h3>
+        <p class="desc">开包结果页顶部与进度 <code>2 / 5</code> 并排显示效果。</p>
+        <div id="midSim"></div>
+      </div>
+
+      <div class="scenario-box">
+        <h3>场景 3：SSR / UR 开包全屏大字演出（64px+）</h3>
+        <p class="desc">SVG 在大尺寸下边缘依然锋利，无需高分辨率位图放大。</p>
+        <div class="sim-splash-wrap" id="splashSim"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOCK 2: SQUAD ICONS -->
+  <section class="section" id="squadSection">
+    <div class="section-head">
+      <div>
+        <h2>二、角色卡面部队图标对照（现行企业水印 vs 方案 A 部队水印）</h2>
+        <p>已加载全部 156 名有立绘角色（100% 匹配专属部队图标）。重点测试极窄竖标与超扁纯字标在右上角的面积自适应。</p>
+      </div>
+    </div>
+
+    <div class="controls-bar">
+      <div class="controls-row">
+        <label for="charSelect">选择角色</label>
+        <select id="charSelect"></select>
+        <div id="presetGroup" style="display:flex;gap:6px;flex-wrap:wrap">
+          <button type="button" class="preset-btn" data-code="C010" aria-pressed="true">拉毗 · 方标</button>
+          <button type="button" class="preset-btn" data-code="C352" aria-pressed="false">海伦 · 精细纹章</button>
+          <button type="button" class="preset-btn" data-code="C191" aria-pressed="false">爱丽丝 · 极窄 0.59:1</button>
+          <button type="button" class="preset-btn" data-code="C312" aria-pressed="false">索达 · 复杂花边</button>
+          <button type="button" class="preset-btn" data-code="C082" aria-pressed="false">丽塔 · 宽条 4.0:1</button>
+          <button type="button" class="preset-btn" data-code="C242" aria-pressed="false">富克旺 · 超扁 9.07:1</button>
+        </div>
+        <span class="ratio-pill" id="ratioPill">比率 --</span>
+      </div>
+
+      <div class="controls-row">
+        <span class="slider-wrap">
+          <span>部队水印透明度 <b id="opVal">0.50</b></span>
+          <input type="range" id="opRange" min="0.15" max="0.65" step="0.01" value="0.50">
+        </span>
+        <div class="seg" id="styleSwitch" role="group" aria-label="混合模式">
+          <button type="button" data-style="soft" aria-pressed="true">柔光白 + 微暗影</button>
+          <button type="button" data-style="overlay" aria-pressed="false">overlay 叠加</button>
+          <button type="button" data-style="screen" aria-pressed="false">screen 滤色</button>
+        </div>
+        <div class="seg" id="tagSwitch" role="group" aria-label="左下小标签">
+          <button type="button" data-tag="en" aria-pressed="true">左下留英文</button>
+          <button type="button" data-tag="zh" aria-pressed="false">左下改中文</button>
+          <button type="button" data-tag="hide" aria-pressed="false">隐藏左下小签</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="cards-compare">
+      <div class="card-col">
+        <div class="card-col-title">
+          <b>当前线上卡面（右上企业水印）</b>
+          <span>opacity 0.18 · overlay</span>
+        </div>
+        <article class="sim-card" id="cardCurrent"></article>
+      </div>
+      <div class="card-col">
+        <div class="card-col-title">
+          <b>方案 A（右上替换为部队图标）</b>
+          <span id="boxInfo">自适应盒子</span>
+        </div>
+        <article class="sim-card" id="cardSquad"></article>
+      </div>
+    </div>
+
+    <div class="binder-sim">
+      <p class="sub-label">可选加分项：图鉴卡面详情页顶部栏（<code>binderDetail</code>）同步展示部队徽标</p>
+      <div class="binder-summary-sim" id="binderSummarySim"></div>
+    </div>
+  </section>
+</main>
+
+<script src="../../prototype/data/cards.js"></script>
+<script>
+(() => {
+  /* ---------------- Rarity SVG Definitions ---------------- */
+  const GLYPHS = {
+    N: [
+      'M10 2 H20.5 L34.5 30.2 H23 L14 14.5 V45.5 L6.5 53 H3 V9 Z',
+      'M36 2 H42 L47 7 V30.2 H36 Z',
+      'M24.2 32 H47 V44 L40 51 H35.2 Z'
+    ],
+    U: [
+      'M10 2 H14.5 V39.5 H36 V35.5 L39.5 32 H47 V44 L40 51 H10 L3 44 V9 Z',
+      'M36 2 H42 L47 7 V30.2 H36 Z'
+    ],
+    S: [
+      'M10 2 H48 V6 L40.5 13.5 H15.5 V19 H29 L32 22 H45 L48 25 V30.2 H10 L4 24.2 V8 Z',
+      'M40.5 32 H48 V45 L42 51 H2 V47 L9.5 39.5 H36.5 V36 Z'
+    ],
+    R: [
+      'M10 2 H41 L46 7 V20 L38 28 H17 V24 L22 19 H31.5 L33 17.5 V13.5 H13.5 V45.5 L6.5 53 H3 V9 Z',
+      'M21 30 H33 L50 47 V51 H39 L21 33 Z'
+    ],
+    '+': [
+      'M18.5 9 H23.5 L26 11.5 V21.5 H36 L38.5 24 V29 L36 31.5 H26 V41.5 L23.5 44 H18.5 L16 41.5 V31.5 H6 L3.5 29 V24 L6 21.5 H16 V11.5 Z'
+    ]
+  };
+
+  const RARITY_THEMES = {
+    N: {
+      stops: [['0%','#f4f7fc'],['52%','#b8c6d8'],['100%','#7d8fa6']],
+      shadow: '#cbd8e8',
+      shadowOpacity: 0.34,
+      label: 'N'
+    },
+    R: {
+      stops: [['0%','#52dfff'],['48%','#39c7f7'],['100%','#1096f7']],
+      shadow: '#0bc7f7',
+      shadowOpacity: 0.30,
+      label: 'R'
+    },
+    SR: {
+      stops: [['0%','#e472f7'],['48%','#cb52ef'],['100%','#8e1dde']],
+      shadow: '#e77df7',
+      shadowOpacity: 0.28,
+      label: 'SR'
+    },
+    SSR: {
+      stops: [['0%','#ffb914'],['38%','#ff8800'],['100%','#ff4d00']],
+      shadow: '#ff9500',
+      shadowOpacity: 0.58,
+      label: 'SSR'
+    },
+    UR_A: {
+      stops: [['0%','#ff5ba6'],['34%','#ffd166'],['68%','#4ee8ff'],['100%','#9b6bff']],
+      shadow: '#ffaee4',
+      shadowOpacity: 0.45,
+      label: 'UR',
+      animated: true
+    },
+    UR_B: {
+      stops: [['0%','#ffe082'],['48%','#ff5e7e'],['100%','#d91656']],
+      shadow: '#ff85a2',
+      shadowOpacity: 0.48,
+      label: 'UR'
+    }
+  };
+
+  let uidCounter = 0;
+  function makeRaritySvg(letters, themeKey) {
+    const t = RARITY_THEMES[themeKey];
+    const id = 'rg_' + themeKey + '_' + (++uidCounter);
+    const step = 49;
+    const endsPlus = letters.endsWith('+');
+    const width = endsPlus ? (letters.length - 1) * step + 44 : letters.length * step + 7;
+    const height = 58;
+    const paths = [];
+    letters.split('').forEach((ch, idx) => {
+      const dx = idx * step;
+      for (const d of GLYPHS[ch]) {
+        paths.push({ dx, d });
+      }
+    });
+    const stopsMarkup = t.stops
+      .map(([off, col]) => `<stop offset="${off}" stop-color="${col}"/>`)
+      .join('');
+    const anim = t.animated
+      ? `<animateTransform attributeName="gradientTransform" type="translate" values="-0.25 0;0.25 0;-0.25 0" dur="3.6s" repeatCount="indefinite"/>`
+      : '';
+    const shadowGroup = paths
+      .map(p => `<path transform="translate(${p.dx + 3.5},3.5)" d="${p.d}"/>`)
+      .join('');
+    const mainGroup = paths
+      .map(p => `<path transform="translate(${p.dx},0)" d="${p.d}"/>`)
+      .join('');
+    return `<svg viewBox="0 0 ${width} ${height}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${t.label}">
+      <defs>
+        <linearGradient id="${id}" x1="0%" y1="0%" x2="100%" y2="100%">
+          ${stopsMarkup}
+          ${anim}
+        </linearGradient>
+      </defs>
+      <g fill="${t.shadow}" fill-opacity="${t.shadowOpacity}">${shadowGroup}</g>
+      <g fill="url(#${id})">${mainGroup}</g>
+    </svg>`;
+  }
+
+  /* Render Block 1 */
+  const pairGrid = document.getElementById('pairGrid');
+  pairGrid.innerHTML = [
+    ['R', '../../logo/rarity/r.avif', 'R'],
+    ['SR', '../../logo/rarity/sr.avif', 'SR'],
+    ['SSR', '../../logo/rarity/ssr.avif', 'SSR']
+  ].map(([letters, png, key]) => `
+    <div class="pair-card">
+      <div class="pair-side"><img src="${png}" alt="官方 ${letters}"><span>官方 PNG</span></div>
+      <span class="pair-vs">VS</span>
+      <div class="pair-side">${makeRaritySvg(letters, key)}<span>代码 SVG</span></div>
+    </div>
+  `).join('');
+
+  const fullLineup = document.getElementById('fullLineup');
+  fullLineup.innerHTML = [
+    ['N', 'N', 'N（补全）'],
+    ['R', 'R', 'R（复刻）'],
+    ['SR', 'SR', 'SR（复刻）'],
+    ['SSR', 'SSR', 'SSR（复刻）'],
+    ['UR', 'UR_A', 'UR 方案 A（全息虹彩）'],
+    ['UR', 'UR_B', 'UR 方案 B（炽红玫瑰金）']
+  ].map(([letters, key, cap]) => `
+    <div class="lineup-item">
+      ${makeRaritySvg(letters, key)}
+      <span>${cap}</span>
+    </div>
+  `).join('');
+
+  const urVariants = [
+    { key: 'UR_A', title: '方案 A · 全息虹彩', sub: '与现行全息/光翼演出同色系', splashCls: 'ur' },
+    { key: 'UR_B', title: '方案 B · 炽红玫瑰金', sub: '与 R/SR/SSR 递进更高一阶的绯红流金', splashCls: 'ur-b' }
+  ];
+  document.getElementById('urAbGrid').innerHTML = urVariants.map(v => `
+    <div class="ur-ab-card">
+      <div class="ur-ab-head"><b>${v.title}</b><span>${v.sub}</span></div>
+      <div class="ur-ab-row">
+        <span class="lbl">标准字标（UR / UR+）</span>
+        <div class="ur-ab-big">${makeRaritySvg('UR', v.key)}${makeRaritySvg('UR+', v.key)}</div>
+      </div>
+      <div class="ur-ab-row">
+        <span class="lbl">场景 1 · 微框暗底胶囊（13px）</span>
+        <div style="display:flex;gap:8px;align-items:center">
+          <span class="rarity-svg-badge pill">${makeRaritySvg('UR', v.key)}</span>
+          <span class="rarity-svg-badge pill">${makeRaritySvg('UR+', v.key)}</span>
+        </div>
+      </div>
+      <div class="ur-ab-row">
+        <span class="lbl">场景 2 · 揭卡顶栏（#resultRarity）</span>
+        <div class="sim-status">
+          <span class="rarity-svg-badge mid-cap">${makeRaritySvg('UR', v.key)}</span>
+          <span class="rarity-svg-badge mid-cap">${makeRaritySvg('UR+', v.key)}</span>
+          <span class="sim-progress">5 / 5</span>
+        </div>
+      </div>
+      <div class="sim-splash ${v.splashCls}"><span class="wing l"></span>${makeRaritySvg('UR', v.key)}<span class="wing r"></span></div>
+    </div>
+  `).join('');
+
+  let activeUrTheme = 'UR_A';
+  function renderRarityScenarios() {
+    const microTiers = [
+      ['N', 'N', '常见 · 纯净'],
+      ['R', 'R', '稀有 · 银箔'],
+      ['SR', 'SR', '超稀有 · 菱格'],
+      ['SSR', 'SSR', '极稀有 · 黄金'],
+      ['UR', activeUrTheme, '至臻 · 虹彩/玫瑰金'],
+      ['UR+', activeUrTheme, '至臻+ · 顶配']
+    ];
+    document.getElementById('microSim').innerHTML = `
+      <div class="micro-col">
+        <h4>裸放字标（无底框）</h4>
+        ${microTiers.map(([l,k,name]) => `
+          <div class="sim-finish-row"><span class="lbl">${name}</span><span class="rarity-svg-badge micro">${makeRaritySvg(l,k)}</span></div>
+        `).join('')}
+      </div>
+      <div class="micro-col">
+        <h4>微框暗底胶囊（已选定）</h4>
+        ${microTiers.map(([l,k,name]) => `
+          <div class="sim-finish-row"><span class="lbl">${name}</span><span class="rarity-svg-badge pill">${makeRaritySvg(l,k)}</span></div>
+        `).join('')}
+      </div>
+    `;
+
+    document.getElementById('midSim').innerHTML = [
+      ['N', 'N', '1 / 5', true],
+      ['SR', 'SR', '3 / 5', true],
+      ['SSR', 'SSR', '4 / 5', true],
+      ['UR', activeUrTheme, '5 / 5', true]
+    ].map(([l, k, prog, capsule]) => `
+      <div class="sim-result-bar">
+        <span class="sim-back-btn">← 返回开包</span>
+        <div class="sim-status">
+          <span class="rarity-svg-badge ${capsule ? 'mid-cap' : 'mid'}">${makeRaritySvg(l, k)}</span>
+          <span class="sim-progress">${prog}</span>
+        </div>
+        <span></span>
+      </div>
+    `).join('');
+
+    const splashCls = activeUrTheme === 'UR_B' ? 'ur-b' : 'ur';
+    document.getElementById('splashSim').innerHTML = `
+      <div class="sim-splash ssr"><span class="wing l"></span>${makeRaritySvg('SSR','SSR')}<span class="wing r"></span></div>
+      <div class="sim-splash ${splashCls}"><span class="wing l"></span>${makeRaritySvg('UR', activeUrTheme)}<span class="wing r"></span></div>
+    `;
+  }
+  renderRarityScenarios();
+
+  document.getElementById('urSwitch').addEventListener('click', e => {
+    const btn = e.target.closest('button[data-ur]');
+    if (!btn) return;
+    activeUrTheme = btn.dataset.ur;
+    for (const b of document.querySelectorAll('#urSwitch button')) {
+      b.setAttribute('aria-pressed', String(b === btn));
+    }
+    renderRarityScenarios();
+  });
+
+  document.getElementById('bgSwitch').addEventListener('click', e => {
+    const btn = e.target.closest('button[data-bg]');
+    if (!btn) return;
+    document.getElementById('rarityBoard').dataset.bg = btn.dataset.bg;
+    for (const b of document.querySelectorAll('#bgSwitch button')) {
+      b.setAttribute('aria-pressed', String(b === btn));
+    }
+  });
+
+  /* ---------------- Block 2: Squad Watermarks ---------------- */
+  const chars = (window.NIKKE_CARD_DATA?.characters || []).filter(c => c.artwork?.files?.length);
+  const ELEMENT_PRES = {
+    Fire: ['fire', '#ff2a2a', 'rgba(255,42,42,.55)'],
+    Water: ['water', '#28a8ff', 'rgba(40,168,255,.55)'],
+    Electronic: ['electric', '#b366ff', 'rgba(179,102,255,.55)'],
+    Wind: ['wind', '#3be08c', 'rgba(59,224,140,.55)'],
+    Iron: ['iron', '#f0a830', 'rgba(240,168,48,.55)']
+  };
+
+  const charSelect = document.getElementById('charSelect');
+  charSelect.innerHTML = chars.map((c, i) =>
+    `<option value="${i}">${c.characterCode} · ${c.name}（${c.squad?.name || c.squad?.code || ''}）</option>`
+  ).join('');
+
+  let currentIdx = Math.max(0, chars.findIndex(c => c.characterCode === 'C010'));
+  charSelect.value = String(currentIdx);
+
+  let squadOpacity = 0.50;
+  let squadStyle = 'soft';
+  let tagMode = 'en';
+
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c]));
+  const asset = f => f ? '../../' + f.split('/').map(encodeURIComponent).join('/') : '';
+
+  function computeAdaptiveBox(w, h) {
+    if (!w || !h) return { wPct: 22, hPct: 14, ratio: 1 };
+    const ratio = w / h;
+    let wPct, hPct;
+    if (ratio >= 3.2) {
+      wPct = Math.min(35, 19 + Math.sqrt(ratio) * 4.8);
+      hPct = Math.max(7.2, (wPct * 0.625) / ratio);
+    } else if (ratio <= 0.8) {
+      hPct = 14.5;
+      wPct = Math.max(10.5, (hPct / 0.625) * ratio);
+    } else {
+      const targetArea = 265;
+      wPct = Math.min(28, Math.max(14, Math.sqrt(targetArea * ratio * 0.625)));
+      hPct = Math.min(15, (wPct * 0.625) / ratio);
+    }
+    return { wPct: +wPct.toFixed(1), hPct: +hPct.toFixed(1), ratio: +ratio.toFixed(2) };
+  }
+
+  function applySquadVisualStyle(cardEl) {
+    cardEl.style.setProperty('--sq-op', String(squadOpacity));
+    if (squadStyle === 'soft') {
+      cardEl.style.setProperty('--sq-blend', 'normal');
+      cardEl.style.setProperty('--sq-filter', 'drop-shadow(0 1px 5px rgba(0,0,0,.68)) drop-shadow(0 0 1.5px rgba(0,0,0,.45))');
+    } else if (squadStyle === 'overlay') {
+      cardEl.style.setProperty('--sq-blend', 'overlay');
+      cardEl.style.setProperty('--sq-filter', 'none');
+    } else {
+      cardEl.style.setProperty('--sq-blend', 'screen');
+      cardEl.style.setProperty('--sq-filter', 'drop-shadow(0 1px 4px rgba(0,0,0,.45))');
+    }
+  }
+
+  function buildCardHtml(c, mode) {
+    const el = c.tags?.element?.[0] || 'Fire';
+    const [elFile, accent, glow] = ELEMENT_PRES[el] || ELEMENT_PRES.Fire;
+    const corpCode = c.corporation?.code || 'NIKKE';
+    const corpLogo = asset(c.corporation?.logoFile);
+    const squadLogo = asset(c.squad?.logoFile);
+    const nameEn = c.nameEn || '';
+    const nameCls = nameEn.length > 16 ? ' is-xlong-name' : nameEn.length > 10 ? ' is-long-name' : '';
+    const burst = c.tags?.burst?.[0] || '';
+    const squadEn = String(c.squad?.code || '').toUpperCase();
+    const squadZh = c.squad?.name || squadEn;
+    let squadTagHtml = '';
+    if (mode === 'current') {
+      squadTagHtml = squadEn ? `<span class="nikke-squad-tag">${esc(squadEn)}</span>` : '';
+    } else if (tagMode === 'en' && squadEn) {
+      squadTagHtml = `<span class="nikke-squad-tag">${esc(squadEn)}</span>`;
+    } else if (tagMode === 'zh' && squadZh) {
+      squadTagHtml = `<span class="nikke-squad-tag">${esc(squadZh)}</span>`;
+    }
+    const watermark = mode === 'current'
+      ? `<img class="nikke-company-watermark" src="${esc(corpLogo)}" alt="">`
+      : `<img class="nikke-squad-watermark" id="squadWmImg" src="${esc(squadLogo)}" alt="">`;
+
+    return `
+      <div class="portrait"><img src="${esc(asset(c.artwork.files[0]))}" alt="${esc(c.name)}"></div>
+      ${watermark}
+      <div class="nikke-vignette"></div>
+      <div class="nikke-card-overlay">
+        <div class="nikke-hud-frame"></div>
+        <div class="nikke-archive">
+          <span class="nikke-corp-tag">${esc(corpCode)}</span>
+          <span class="nikke-uid">UID.000102</span>
+        </div>
+        <div class="nikke-nameplate">
+          <div class="nikke-identity-row">
+            <img class="nikke-element-icon" src="${esc(asset('logo/native/element/' + elFile + '.avif'))}" alt="">
+            <div class="nikke-name">
+              ${nameEn ? `<div class="nikke-name-en${nameCls}">${esc(nameEn)}</div>` : ''}
+              <div class="nikke-name-cn-row">
+                <h2>${esc(c.name)}</h2>
+                ${squadTagHtml}
+              </div>
+            </div>
+          </div>
+          <div class="nikke-tactical-footer">
+            <i class="nikke-accent-bar"></i>
+            <span>NIKKE ARCHIVE // SSR${burst ? ' // BURST ' + esc(burst) : ''}</span>
+          </div>
+        </div>
+      </div>
+    `;
+  }
+
+  function renderCards() {
+    const c = chars[currentIdx];
+    const el = c.tags?.element?.[0] || 'Fire';
+    const [, accent, glow] = ELEMENT_PRES[el] || ELEMENT_PRES.Fire;
+    const cardCurrent = document.getElementById('cardCurrent');
+    const cardSquad = document.getElementById('cardSquad');
+
+    for (const card of [cardCurrent, cardSquad]) {
+      card.style.setProperty('--nikke-accent', accent);
+      card.style.setProperty('--nikke-accent-glow', glow);
+    }
+    cardCurrent.innerHTML = buildCardHtml(c, 'current');
+    cardSquad.innerHTML = buildCardHtml(c, 'squad');
+    applySquadVisualStyle(cardSquad);
+
+    const img = document.getElementById('squadWmImg');
+    const updateBox = () => {
+      const box = computeAdaptiveBox(img.naturalWidth, img.naturalHeight);
+      cardSquad.style.setProperty('--sq-w', box.wPct + '%');
+      cardSquad.style.setProperty('--sq-h', box.hPct + '%');
+      document.getElementById('ratioPill').textContent = `比率 ${box.ratio}:1 (${img.naturalWidth}×${img.naturalHeight})`;
+      document.getElementById('boxInfo').textContent = `宽 ${box.wPct}% × 高 ${box.hPct}%`;
+    };
+    if (img.complete && img.naturalWidth) updateBox();
+    else img.addEventListener('load', updateBox, { once: true });
+
+    for (const b of document.querySelectorAll('#presetGroup button')) {
+      b.setAttribute('aria-pressed', String(b.dataset.code === c.characterCode));
+    }
+
+    document.getElementById('binderSummarySim').innerHTML = `
+      <div class="binder-thumb"><img src="${esc(asset(c.artwork.files[0]))}" alt=""></div>
+      <div class="binder-meta">
+        <h3>${esc(c.name)} · ${esc(c.nameEn || c.characterCode)}</h3>
+        <p>${esc(c.corporation?.nameZhCN || '')} · 已收录 5 / 7 款闪箔</p>
+        <div class="binder-bar"><i></i></div>
+      </div>
+      <div class="binder-squad-badge">
+        <img src="${esc(asset(c.squad?.logoFile))}" alt="${esc(c.squad?.name || '')}">
+        <span>${esc(c.squad?.name || c.squad?.code || '')}</span>
+      </div>
+    `;
+  }
+
+  charSelect.addEventListener('change', () => {
+    currentIdx = Number(charSelect.value);
+    renderCards();
+  });
+  document.getElementById('presetGroup').addEventListener('click', e => {
+    const btn = e.target.closest('button[data-code]');
+    if (!btn) return;
+    const idx = chars.findIndex(c => c.characterCode === btn.dataset.code);
+    if (idx >= 0) {
+      currentIdx = idx;
+      charSelect.value = String(idx);
+      renderCards();
+    }
+  });
+  const opRange = document.getElementById('opRange');
+  opRange.addEventListener('input', () => {
+    squadOpacity = Number(opRange.value);
+    document.getElementById('opVal').textContent = squadOpacity.toFixed(2);
+    applySquadVisualStyle(document.getElementById('cardSquad'));
+  });
+  document.getElementById('styleSwitch').addEventListener('click', e => {
+    const btn = e.target.closest('button[data-style]');
+    if (!btn) return;
+    squadStyle = btn.dataset.style;
+    for (const b of document.querySelectorAll('#styleSwitch button')) b.setAttribute('aria-pressed', String(b === btn));
+    applySquadVisualStyle(document.getElementById('cardSquad'));
+  });
+  document.getElementById('tagSwitch').addEventListener('click', e => {
+    const btn = e.target.closest('button[data-tag]');
+    if (!btn) return;
+    tagMode = btn.dataset.tag;
+    for (const b of document.querySelectorAll('#tagSwitch button')) b.setAttribute('aria-pressed', String(b === btn));
+    renderCards();
+  });
+
+  renderCards();
+})();
+</script>
+</body>
+</html>

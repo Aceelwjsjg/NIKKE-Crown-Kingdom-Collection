@@ -1,0 +1,105 @@
+﻿序号,文件名,角色编号,判定,小游戏时长_s,实际来源语音,来源时长_s,时长差_s,波形相关度,备注
+1,c019_01_Party_Deploy_1.ogg,c019_01,Ult_Skill 错配,3.414708,c019_01_Ult_Skill_1.wav,3.414708,+0.000000,0.8845,Ult_Skill_1（バーストスキル）
+2,c019_Party_Deploy_1.ogg,c019,Ult_Skill 错配,3.577229,c019_Ult_Skill_1.wav,3.577229,+0.000000,0.8509,Ult_Skill_1（バーストスキル）
+3,c032_Party_Deploy_1.ogg,c032,Ult_Skill 错配,3.562375,c032_Ult_Skill_1.wav,3.562375,+0.000000,0.8996,Ult_Skill_1（バーストスキル）
+4,c043_Party_Deploy_1.ogg,c043,Ult_Skill 错配,3.550208,c043_Ult_Skill_1.wav,3.550208,+0.000000,0.9079,Ult_Skill_1（バーストスキル）
+5,c072_Party_Deploy_1.ogg,c072,Ult_Skill 错配,3.522583,c072_Ult_Skill_1.wav,3.522583,+0.000000,0.8763,Ult_Skill_1（バーストスキル）
+6,c074_Party_Deploy_1.ogg,c074,Ult_Skill 错配,3.792063,c074_Ult_Skill_1.wav,3.792063,+0.000000,0.9114,Ult_Skill_1（バーストスキル）
+7,c080_Party_Deploy_1.ogg,c080,Ult_Skill 错配,3.583875,c080_Ult_Skill_1.wav,3.583875,+0.000000,0.8920,Ult_Skill_1（バーストスキル）
+8,c090_Party_Deploy_1.ogg,c090,Ult_Skill 错配,3.388000,c090_01_Ult_Skill_1.wav,3.388000,+0.000000,0.9406,皮肤变体 Ult_Skill（01_Ult_Skill_1）
+9,c091_Party_Deploy_1.ogg,c091,Ult_Skill 错配,4.016292,c091_Ult_Skill_1.wav,4.016292,+0.000000,0.9334,Ult_Skill_1（バーストスキル）
+10,c092_Party_Deploy_1.ogg,c092,Ult_Skill 错配,3.476708,c092_Ult_Skill_1.wav,3.476708,+0.000000,0.9289,Ult_Skill_1（バーストスキル）
+11,c094_Party_Deploy_1.ogg,c094,Ult_Skill 错配,3.518292,c094_01_Ult_Skill_1.wav,3.518292,+0.000000,0.9298,皮肤变体 Ult_Skill（01_Ult_Skill_1）
+12,c095_Party_Deploy_1.ogg,c095,Ult_Skill 错配,2.203292,c095_Ult_Skill_1.wav,2.203292,+0.000000,0.9327,Ult_Skill_1（バーストスキル）
+13,c100_Party_Deploy_1.ogg,c100,Ult_Skill 错配,3.602521,c100_Ult_Skill_1.wav,3.602521,+0.000000,0.8996,Ult_Skill_1（バーストスキル）
+14,c102_Party_Deploy_1.ogg,c102,Ult_Skill 错配,3.091625,c102_Ult_Skill_1.wav,3.091625,+0.000000,0.8813,Ult_Skill_1（バーストスキル）
+15,c104_Party_Deploy_1.ogg,c104,Ult_Skill 错配,3.118292,c104_Ult_Skill_1.wav,3.118292,+0.000000,0.9119,Ult_Skill_1（バーストスキル）
+16,c110_Party_Deploy_1.ogg,c110,Ult_Skill 错配,3.234771,c110_Ult_Skill_1.wav,3.234771,+0.000000,0.9269,Ult_Skill_1（バーストスキル）
+17,c111_Party_Deploy_1.ogg,c111,Ult_Skill 错配,3.943979,c111_Ult_Skill_1.wav,3.943979,+0.000000,0.8826,Ult_Skill_1（バーストスキル）
+18,c113_Party_Deploy_1.ogg,c113,Ult_Skill 错配,2.291396,c113_01_Ult_Skill_1.wav,2.291396,+0.000000,0.9055,皮肤变体 Ult_Skill（01_Ult_Skill_1）
+19,c130_Party_Deploy_1.ogg,c130,Ult_Skill 错配,4.048687,c130_Ult_Skill_1.wav,4.048687,+0.000000,0.9259,Ult_Skill_1（バーストスキル）
+20,c131_Party_Deploy_1.ogg,c131,Ult_Skill 错配,3.297208,c131_Ult_Skill_1.wav,3.297208,+0.000000,0.8606,Ult_Skill_1（バーストスキル）
+21,c140_Party_Deploy_1.ogg,c140,Ult_Skill 错配,4.134479,c140_Ult_Skill_1.wav,4.134479,+0.000000,0.9561,Ult_Skill_1（バーストスキル）
+22,c150_Party_Deploy_1.ogg,c150,Ult_Skill 错配,3.107646,c150_Ult_Skill_1.wav,3.107646,+0.000000,0.9013,Ult_Skill_1（バーストスキル）
+23,c162_01_Party_Deploy_1.ogg,c162_01,Ult_Skill 错配,2.317813,c162_01_Ult_Skill_1.wav,2.317813,+0.000000,0.9145,Ult_Skill_1（バーストスキル）
+24,c170_04_Party_Deploy_1.ogg,c170_04,Ult_Skill 错配,2.437125,c170_04_Ult_Skill_1.wav,2.437125,+0.000000,0.9257,Ult_Skill_1（バーストスキル）
+25,c170_Party_Deploy_1.ogg,c170,Ult_Skill 错配,2.482958,c170_Ult_Skill_1.wav,2.482958,+0.000000,0.9423,Ult_Skill_1（バーストスキル）
+26,c171_Party_Deploy_1.ogg,c171,Ult_Skill 错配,3.798250,c171_Ult_Skill_1.wav,3.798250,+0.000000,0.9360,Ult_Skill_1（バーストスキル）
+27,c172_Party_Deploy_1.ogg,c172,Ult_Skill 错配,3.040521,c172_Ult_Skill_1.wav,3.040521,+0.000000,0.9331,Ult_Skill_1（バーストスキル）
+28,c183_Party_Deploy_1.ogg,c183,Ult_Skill 错配,3.756000,c183_Ult_Skill_1.wav,3.756000,+0.000000,0.9612,Ult_Skill_1（バーストスキル）
+29,c190_Party_Deploy_1.ogg,c190,Ult_Skill 错配,4.288208,c190_Ult_Skill_1.wav,4.288208,+0.000000,0.9470,Ult_Skill_1（バーストスキル）
+30,c191_Party_Deploy_1.ogg,c191,Ult_Skill 错配,4.330063,c191_Ult_Skill_1.wav,4.330063,+0.000000,0.9531,Ult_Skill_1（バーストスキル）
+31,c192_Party_Deploy_1.ogg,c192,Ult_Skill 错配,3.644062,c192_Ult_Skill_1.wav,3.644062,+0.000000,0.8719,Ult_Skill_1（バーストスキル）
+32,c194_Party_Deploy_1.ogg,c194,Ult_Skill 错配,3.859729,c194_Ult_Skill_1.wav,3.859729,+0.000000,0.9458,Ult_Skill_1（バーストスキル）
+33,c195_Party_Deploy_1.ogg,c195,Ult_Skill 错配,3.183958,c195_Ult_Skill_1.wav,3.183958,+0.000000,0.9553,Ult_Skill_1（バーストスキル）
+34,c200_Party_Deploy_1.ogg,c200,Ult_Skill 错配,3.786729,c200_Ult_Skill_1.wav,3.786729,+0.000000,0.9288,Ult_Skill_1（バーストスキル）
+35,c210_Party_Deploy_1.ogg,c210,Ult_Skill 错配,3.614250,c210_Ult_Skill_1.wav,3.614250,+0.000000,0.8903,Ult_Skill_1（バーストスキル）
+36,c212_Party_Deploy_1.ogg,c212,Ult_Skill 错配,3.628021,c212_Ult_Skill_1.wav,3.628021,+0.000000,0.9383,Ult_Skill_1（バーストスキル）
+37,c220_Party_Deploy_1.ogg,c220,Ult_Skill 错配,2.910292,c220_Ult_Skill_1.wav,2.910292,+0.000000,0.9083,Ult_Skill_1（バーストスキル）
+38,c221_Party_Deploy_1.ogg,c221,Ult_Skill 错配,3.730625,c221_Ult_Skill_1.wav,3.730625,+0.000000,0.9402,Ult_Skill_1（バーストスキル）
+39,c222_Party_Deploy_1.ogg,c222,Ult_Skill 错配,2.785271,c222_Ult_Skill_1.wav,2.785271,+0.000000,0.9410,Ult_Skill_1（バーストスキル）
+40,c223_01_Party_Deploy_1.ogg,c223_01,Ult_Skill 错配,4.243188,c223_01_Ult_Skill_1.wav,4.243188,+0.000000,0.9009,Ult_Skill_1（バーストスキル）
+41,c223_Party_Deploy_1.ogg,c223,Ult_Skill 错配,3.544750,c223_Ult_Skill_1.wav,3.544750,+0.000000,0.9261,Ult_Skill_1（バーストスキル）
+42,c225_01_Party_Deploy_1.ogg,c225_01,Ult_Skill 错配,1.977125,c225_01_Ult_Skill_1.wav,1.977125,+0.000000,0.9559,Ult_Skill_1（バーストスキル）
+43,c225_Party_Deploy_1.ogg,c225,Ult_Skill 错配,2.698396,c225_Ult_Skill_1.wav,2.698396,+0.000000,0.9277,Ult_Skill_1（バーストスキル）
+44,c226_Party_Deploy_1.ogg,c226,Ult_Skill 错配,3.144521,c226_Ult_Skill_1.wav,3.144521,+0.000000,0.9590,Ult_Skill_1（バーストスキル）
+45,c230_Party_Deploy_1.ogg,c230,Ult_Skill 错配,4.085333,c230_Ult_Skill_1.wav,4.085333,+0.000000,0.8701,Ult_Skill_1（バーストスキル）
+46,c231_Party_Deploy_1.ogg,c231,Ult_Skill 错配,2.681229,c231_01_Ult_Skill_1.wav,2.681229,+0.000000,0.9374,皮肤变体 Ult_Skill（01_Ult_Skill_1）
+47,c232_Party_Deploy_1.ogg,c232,Ult_Skill 错配,3.769833,c232_Ult_Skill_1.wav,3.769833,+0.000000,0.9586,Ult_Skill_1（バーストスキル）
+48,c233_01_Party_Deploy_1.ogg,c233_01,Ult_Skill 错配,2.652958,c233_01_Ult_Skill_1.wav,2.652958,+0.000000,0.9199,Ult_Skill_1（バーストスキル）
+49,c233_Party_Deploy_1.ogg,c233,Ult_Skill 错配,3.266563,c233_Ult_Skill_1.wav,3.266563,+0.000000,0.9434,Ult_Skill_1（バーストスキル）
+50,c234_Party_Deploy_1.ogg,c234,Ult_Skill 错配,3.817333,c234_Ult_Skill_1.wav,3.817333,+0.000000,0.9267,Ult_Skill_1（バーストスキル）
+51,c260_02_Party_Deploy_1.ogg,c260_02,Ult_Skill 错配,3.038729,c260_02_Ult_Skill_1.wav,3.038729,+0.000000,0.9077,Ult_Skill_1（バーストスキル）
+52,c262_01_Party_Deploy_1.ogg,c262_01,Ult_Skill 错配,2.361667,c262_01_Ult_Skill_1.wav,2.361667,+0.000000,0.9246,Ult_Skill_1（バーストスキル）
+53,c262_Party_Deploy_1.ogg,c262,Ult_Skill 错配,3.806771,c262_Ult_Skill_1.wav,3.806771,+0.000000,0.8784,Ult_Skill_1（バーストスキル）
+54,c270_03_Party_Deploy_1.ogg,c270_03,Ult_Skill 错配,2.577604,c270_03_Ult_Skill_1.wav,2.577604,+0.000000,0.8896,Ult_Skill_1（バーストスキル）
+55,c270_Party_Deploy_1.ogg,c270,Ult_Skill 错配,2.789604,c270_01_Ult_Skill_1.wav,2.789592,-0.000012,0.9352,皮肤变体 Ult_Skill（01_Ult_Skill_1）
+56,c271_Party_Deploy_1.ogg,c271,Ult_Skill 错配,2.339062,c271_Ult_Skill_1.wav,2.339062,+0.000000,0.9048,Ult_Skill_1（バーストスキル）
+57,c272_01_Party_Deploy_1.ogg,c272_01,Ult_Skill 错配,2.163292,c272_01_Ult_Skill_1.wav,2.163292,+0.000000,0.9275,Ult_Skill_1（バーストスキル）
+58,c280_02_Party_Deploy_1.ogg,c280_02,Ult_Skill 错配,3.021208,c280_02_Ult_Skill_1.wav,3.021208,+0.000000,0.8958,Ult_Skill_1（バーストスキル）
+59,c281_02_Party_Deploy_1.ogg,c281_02,Ult_Skill 错配,6.962229,c281_02_Ult_Skill_1.wav,6.962229,+0.000000,0.9538,Ult_Skill_1（バーストスキル）
+60,c331_Party_Deploy_1.ogg,c331,Ult_Skill 错配,4.126688,c331_Ult_Skill_1.wav,4.126688,+0.000000,0.8849,Ult_Skill_1（バーストスキル）
+61,c350_Party_Deploy_1.ogg,c350,Ult_Skill 错配,2.618417,c350_Ult_Skill_1.wav,2.618417,+0.000000,0.9504,Ult_Skill_1（バーストスキル）
+62,c352_Party_Deploy_1.ogg,c352,Ult_Skill 错配,2.930438,c352_Ult_Skill_1.wav,2.930438,+0.000000,0.8981,Ult_Skill_1（バーストスキル）
+63,c353_Party_Deploy_1.ogg,c353,Ult_Skill 错配,3.269708,c353_Ult_Skill_1.wav,3.269708,+0.000000,0.9367,Ult_Skill_1（バーストスキル）
+64,c354_01_Party_Deploy_1.ogg,c354_01,Ult_Skill 错配,2.705708,c354_01_Ult_Skill_1.wav,2.705708,+0.000000,0.9579,Ult_Skill_1（バーストスキル）
+65,c354_Party_Deploy_1.ogg,c354,Ult_Skill 错配,3.412063,c354_Ult_Skill_1.wav,3.412063,+0.000000,0.9568,Ult_Skill_1（バーストスキル）
+66,c391_Party_Deploy_1.ogg,c391,Ult_Skill 错配,3.520667,c391_Ult_Skill_1.wav,3.520667,+0.000000,0.9239,Ult_Skill_1（バーストスキル）
+67,c411_Party_Deploy_1.ogg,c411,Ult_Skill 错配,2.367354,c411_Ult_Skill_1.wav,2.367354,+0.000000,0.9039,Ult_Skill_1（バーストスキル）
+68,c412_Party_Deploy_1.ogg,c412,Ult_Skill 错配,3.532771,c412_Ult_Skill_1.wav,3.532771,+0.000000,0.9153,Ult_Skill_1（バーストスキル）
+69,c430_02_Party_Deploy_1.ogg,c430_02,Ult_Skill 错配,2.928104,c430_02_Ult_Skill_1.wav,2.928104,+0.000000,0.8976,Ult_Skill_1（バーストスキル）
+70,c430_Party_Deploy_1.ogg,c430,Ult_Skill 错配,2.867354,c430_Ult_Skill_1.wav,2.867354,+0.000000,0.9358,Ult_Skill_1（バーストスキル）
+71,c441_Party_Deploy_1.ogg,c441,Ult_Skill 错配,3.449667,c441_Ult_Skill_1.wav,3.449667,+0.000000,0.9134,Ult_Skill_1（バーストスキル）
+72,c450_02_Party_Deploy_1.ogg,c450_02,Ult_Skill 错配,2.360417,c450_02_Ult_Skill_1.wav,2.360417,+0.000000,0.9500,Ult_Skill_1（バーストスキル）
+73,c450_Party_Deploy_1.ogg,c450,Ult_Skill 错配,4.088729,c450_Ult_Skill_1.wav,4.088729,+0.000000,0.9240,Ult_Skill_1（バーストスキル）
+74,c470_01_Party_Deploy_1.ogg,c470_01,Ult_Skill 错配,3.297312,c470_01_Ult_Skill_1.wav,3.297312,+0.000000,0.9291,Ult_Skill_1（バーストスキル）
+75,c471_01_Party_Deploy_1.ogg,c471_01,Ult_Skill 错配,3.365729,c471_01_Ult_Skill_1.wav,3.365729,+0.000000,0.9071,Ult_Skill_1（バーストスキル）
+76,c472_Party_Deploy_1.ogg,c472,Ult_Skill 错配,4.013687,c472_Ult_Skill_1.wav,4.013687,+0.000000,0.9232,Ult_Skill_1（バーストスキル）
+77,c473_Party_Deploy_1.ogg,c473,Ult_Skill 错配,3.133042,c473_Ult_Skill_1.wav,3.133042,+0.000000,0.9543,Ult_Skill_1（バーストスキル）
+78,c500_Party_Deploy_1.ogg,c500,Ult_Skill 错配,2.384146,c500_Ult_Skill_1.wav,2.384146,+0.000000,0.9071,Ult_Skill_1（バーストスキル）
+79,c502_Party_Deploy_1.ogg,c502,Ult_Skill 错配,3.284250,c502_Ult_Skill_1.wav,3.284250,+0.000000,0.9266,Ult_Skill_1（バーストスキル）
+80,c511_01_Party_Deploy_1.ogg,c511_01,Ult_Skill 错配,3.239292,c511_01_Ult_Skill_1.wav,3.239292,+0.000000,0.9479,Ult_Skill_1（バーストスキル）
+81,c511_Party_Deploy_1.ogg,c511,Ult_Skill 错配,3.085938,c511_Ult_Skill_1.wav,3.085938,+0.000000,0.9508,Ult_Skill_1（バーストスキル）
+82,c513_01_Party_Deploy_1.ogg,c513_01,Ult_Skill 错配,3.098500,c513_01_Ult_Skill_1.wav,3.098500,+0.000000,0.9434,Ult_Skill_1（バーストスキル）
+83,c513_03_Party_Deploy_1.ogg,c513_03,Ult_Skill 错配,3.906042,c513_03_Ult_Skill_1.wav,3.906042,+0.000000,0.9460,Ult_Skill_1（バーストスキル）
+84,c513_Party_Deploy_1.ogg,c513,Ult_Skill 错配,2.320542,c513_Ult_Skill_1.wav,2.320542,+0.000000,0.9287,Ult_Skill_1（バーストスキル）
+85,c514_Party_Deploy_1.ogg,c514,Ult_Skill 错配,1.698583,c514_Ult_Skill_1.wav,1.698583,+0.000000,0.8934,Ult_Skill_1（バーストスキル）
+86,c520_Party_Deploy_1.ogg,c520,Ult_Skill 错配,3.054021,c520_Ult_Skill_1.wav,3.054021,+0.000000,0.9234,Ult_Skill_1（バーストスキル）
+87,c530_Party_Deploy_1.ogg,c530,Ult_Skill 错配,3.882479,c530_Ult_Skill_1.wav,3.882479,+0.000000,0.8944,Ult_Skill_1（バーストスキル）
+88,c532_Party_Deploy_1.ogg,c532,Ult_Skill 错配,4.404438,c532_Ult_Skill_1.wav,4.404438,+0.000000,0.9362,Ult_Skill_1（バーストスキル）
+89,c550_Party_Deploy_1.ogg,c550,Ult_Skill 错配,2.241146,c550_01_Ult_Skill_1.wav,2.241146,+0.000000,0.9076,皮肤变体 Ult_Skill（01_Ult_Skill_1）
+90,c580_01_Party_Deploy_1.ogg,c580_01,Ult_Skill 错配,3.593437,c580_01_Ult_Skill_1.wav,3.593437,+0.000000,0.9479,Ult_Skill_1（バーストスキル）
+91,c580_Party_Deploy_1.ogg,c580,Ult_Skill 错配,3.632875,c580_Ult_Skill_1.wav,3.632875,+0.000000,0.9283,Ult_Skill_1（バーストスキル）
+92,c582_Party_Deploy_1.ogg,c582,Ult_Skill 错配,3.480958,c582_Ult_Skill_1.wav,3.480958,+0.000000,0.9541,Ult_Skill_1（バーストスキル）
+93,c590_Party_Deploy_1.ogg,c590,Ult_Skill 错配,3.251917,c590_Ult_Skill_1.wav,3.251917,+0.000000,0.9302,Ult_Skill_1（バーストスキル）
+94,c600_Party_Deploy_1.ogg,c600,Ult_Skill 错配,2.296646,c600_Ult_Skill_1.wav,2.296646,+0.000000,0.9449,Ult_Skill_1（バーストスキル）
+95,c601_Party_Deploy_1.ogg,c601,Ult_Skill 错配,3.080417,c601_Ult_Skill_1.wav,3.080417,+0.000000,0.8971,Ult_Skill_1（バーストスキル）
+96,c620_Party_Deploy_1.ogg,c620,Ult_Skill 错配,3.546667,c620_Ult_Skill_1.wav,3.546667,+0.000000,0.9130,Ult_Skill_1（バーストスキル）
+97,c8004_Party_Deploy_1.ogg,c8004,Ult_Skill 错配,4.115729,c8004_Ult_Skill_1.wav,4.115729,+0.000000,0.9395,Ult_Skill_1（バーストスキル）
+98,c8005_Party_Deploy_1.ogg,c8005,Ult_Skill 错配,3.641354,c8005_Ult_Skill_1.wav,3.641354,+0.000000,0.9500,Ult_Skill_1（バーストスキル）
+99,c907_Party_Deploy_1.ogg,c907,Ult_Skill 错配,2.282479,c907_Ult_Skill_1.wav,2.282479,+0.000000,0.9701,Ult_Skill_1（バーストスキル）
+100,c013_Party_Deploy_1.ogg,c013,其他错配（非 Party_Deploy）,3.033083,c013_Lobby_Touch_1.wav,3.033083,+0.000000,0.8794,Lobby_Touch_1（Lobby 触摸语音）；转写：指揮官 必ずお守りします
+101,c103_Party_Deploy_1.ogg,c103,其他错配（非 Party_Deploy）,4.244187,c103_01_Ult_Skill_1.wav + c103_Ult_Skill_1.wav（两段 Ult_Skill 拼接）,4.244188,+0.000001,0.8315,时长=2.209167+2.035021=4.244188s；转写：限界を超え…ヒーローになる…ミョルニル、スマイト
+102,c162_Party_Deploy_1.ogg,c162,其他错配（非 Party_Deploy）,3.196438,C161 米哈拉/c161_Ult_Skill_1.wav,3.196438,+0.000000,0.9549,跨角色错配：C161 米哈拉 Ult_Skill_1；转写：さあ、思いっきり殴ってちょうだい
+103,c330_01_Party_Deploy_1.ogg,c330_01,其他错配（非 Party_Deploy）,8.064021,C330_01 皇冠 国王的新衣/c330_01_Gacha_Get_1.wav,8.064021,+0.000000,0.9772,Gacha_Get_1（抽卡获得语音）；转写：神の光を見にまとった今…
+104,c511_03_Party_Deploy_1.ogg,c511_03,其他错配（非 Party_Deploy）,3.017271,c511_03_Ult_Skill_1.ogg（新增语音/Ult_Skill）,3.017271,+0.000000,1.0000,与 Ult_Skill/c511_03_Ult_Skill_1.ogg SHA256 完全一致；转写：ご主人様、どこを見つめているの？

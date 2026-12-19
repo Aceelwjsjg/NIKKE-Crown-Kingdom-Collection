@@ -1,0 +1,272 @@
+﻿序号,文件名,角色编号,小游戏时长_s,判定,实际来源语音,来源时长_s,时长差_s,波形相关度,备注
+1,c019_01_Party_Deploy_1.ogg,c019_01,3.414708,Ult_Skill 错配,c019_01_Ult_Skill_1.wav,3.414708,+0.000000,0.8845,Ult_Skill_1（バーストスキル）
+2,c019_Party_Deploy_1.ogg,c019,3.577229,Ult_Skill 错配,c019_Ult_Skill_1.wav,3.577229,+0.000000,0.8509,Ult_Skill_1（バーストスキル）
+3,c032_Party_Deploy_1.ogg,c032,3.562375,Ult_Skill 错配,c032_Ult_Skill_1.wav,3.562375,+0.000000,0.8996,Ult_Skill_1（バーストスキル）
+4,c043_Party_Deploy_1.ogg,c043,3.550208,Ult_Skill 错配,c043_Ult_Skill_1.wav,3.550208,+0.000000,0.9079,Ult_Skill_1（バーストスキル）
+5,c072_Party_Deploy_1.ogg,c072,3.522583,Ult_Skill 错配,c072_Ult_Skill_1.wav,3.522583,+0.000000,0.8763,Ult_Skill_1（バーストスキル）
+6,c074_Party_Deploy_1.ogg,c074,3.792063,Ult_Skill 错配,c074_Ult_Skill_1.wav,3.792063,+0.000000,0.9114,Ult_Skill_1（バーストスキル）
+7,c080_Party_Deploy_1.ogg,c080,3.583875,Ult_Skill 错配,c080_Ult_Skill_1.wav,3.583875,+0.000000,0.8920,Ult_Skill_1（バーストスキル）
+8,c090_Party_Deploy_1.ogg,c090,3.388000,Ult_Skill 错配,c090_01_Ult_Skill_1.wav,3.388000,+0.000000,0.9406,皮肤变体 Ult_Skill（01_Ult_Skill_1）
+9,c091_Party_Deploy_1.ogg,c091,4.016292,Ult_Skill 错配,c091_Ult_Skill_1.wav,4.016292,+0.000000,0.9334,Ult_Skill_1（バーストスキル）
+10,c092_Party_Deploy_1.ogg,c092,3.476708,Ult_Skill 错配,c092_Ult_Skill_1.wav,3.476708,+0.000000,0.9289,Ult_Skill_1（バーストスキル）
+11,c094_Party_Deploy_1.ogg,c094,3.518292,Ult_Skill 错配,c094_01_Ult_Skill_1.wav,3.518292,+0.000000,0.9298,皮肤变体 Ult_Skill（01_Ult_Skill_1）
+12,c095_Party_Deploy_1.ogg,c095,2.203292,Ult_Skill 错配,c095_Ult_Skill_1.wav,2.203292,+0.000000,0.9327,Ult_Skill_1（バーストスキル）
+13,c100_Party_Deploy_1.ogg,c100,3.602521,Ult_Skill 错配,c100_Ult_Skill_1.wav,3.602521,+0.000000,0.8996,Ult_Skill_1（バーストスキル）
+14,c102_Party_Deploy_1.ogg,c102,3.091625,Ult_Skill 错配,c102_Ult_Skill_1.wav,3.091625,+0.000000,0.8813,Ult_Skill_1（バーストスキル）
+15,c104_Party_Deploy_1.ogg,c104,3.118292,Ult_Skill 错配,c104_Ult_Skill_1.wav,3.118292,+0.000000,0.9119,Ult_Skill_1（バーストスキル）
+16,c110_Party_Deploy_1.ogg,c110,3.234771,Ult_Skill 错配,c110_Ult_Skill_1.wav,3.234771,+0.000000,0.9269,Ult_Skill_1（バーストスキル）
+17,c111_Party_Deploy_1.ogg,c111,3.943979,Ult_Skill 错配,c111_Ult_Skill_1.wav,3.943979,+0.000000,0.8826,Ult_Skill_1（バーストスキル）
+18,c113_Party_Deploy_1.ogg,c113,2.291396,Ult_Skill 错配,c113_01_Ult_Skill_1.wav,2.291396,+0.000000,0.9055,皮肤变体 Ult_Skill（01_Ult_Skill_1）
+19,c130_Party_Deploy_1.ogg,c130,4.048687,Ult_Skill 错配,c130_Ult_Skill_1.wav,4.048687,+0.000000,0.9259,Ult_Skill_1（バーストスキル）
+20,c131_Party_Deploy_1.ogg,c131,3.297208,Ult_Skill 错配,c131_Ult_Skill_1.wav,3.297208,+0.000000,0.8606,Ult_Skill_1（バーストスキル）
+21,c140_Party_Deploy_1.ogg,c140,4.134479,Ult_Skill 错配,c140_Ult_Skill_1.wav,4.134479,+0.000000,0.9561,Ult_Skill_1（バーストスキル）
+22,c150_Party_Deploy_1.ogg,c150,3.107646,Ult_Skill 错配,c150_Ult_Skill_1.wav,3.107646,+0.000000,0.9013,Ult_Skill_1（バーストスキル）
+23,c162_01_Party_Deploy_1.ogg,c162_01,2.317813,Ult_Skill 错配,c162_01_Ult_Skill_1.wav,2.317813,+0.000000,0.9145,Ult_Skill_1（バーストスキル）
+24,c170_04_Party_Deploy_1.ogg,c170_04,2.437125,Ult_Skill 错配,c170_04_Ult_Skill_1.wav,2.437125,+0.000000,0.9257,Ult_Skill_1（バーストスキル）
+25,c170_Party_Deploy_1.ogg,c170,2.482958,Ult_Skill 错配,c170_Ult_Skill_1.wav,2.482958,+0.000000,0.9423,Ult_Skill_1（バーストスキル）
+26,c171_Party_Deploy_1.ogg,c171,3.798250,Ult_Skill 错配,c171_Ult_Skill_1.wav,3.798250,+0.000000,0.9360,Ult_Skill_1（バーストスキル）
+27,c172_Party_Deploy_1.ogg,c172,3.040521,Ult_Skill 错配,c172_Ult_Skill_1.wav,3.040521,+0.000000,0.9331,Ult_Skill_1（バーストスキル）
+28,c183_Party_Deploy_1.ogg,c183,3.756000,Ult_Skill 错配,c183_Ult_Skill_1.wav,3.756000,+0.000000,0.9612,Ult_Skill_1（バーストスキル）
+29,c190_Party_Deploy_1.ogg,c190,4.288208,Ult_Skill 错配,c190_Ult_Skill_1.wav,4.288208,+0.000000,0.9470,Ult_Skill_1（バーストスキル）
+30,c191_Party_Deploy_1.ogg,c191,4.330063,Ult_Skill 错配,c191_Ult_Skill_1.wav,4.330063,+0.000000,0.9531,Ult_Skill_1（バーストスキル）
+31,c192_Party_Deploy_1.ogg,c192,3.644062,Ult_Skill 错配,c192_Ult_Skill_1.wav,3.644062,+0.000000,0.8719,Ult_Skill_1（バーストスキル）
+32,c194_Party_Deploy_1.ogg,c194,3.859729,Ult_Skill 错配,c194_Ult_Skill_1.wav,3.859729,+0.000000,0.9458,Ult_Skill_1（バーストスキル）
+33,c195_Party_Deploy_1.ogg,c195,3.183958,Ult_Skill 错配,c195_Ult_Skill_1.wav,3.183958,+0.000000,0.9553,Ult_Skill_1（バーストスキル）
+34,c200_Party_Deploy_1.ogg,c200,3.786729,Ult_Skill 错配,c200_Ult_Skill_1.wav,3.786729,+0.000000,0.9288,Ult_Skill_1（バーストスキル）
+35,c210_Party_Deploy_1.ogg,c210,3.614250,Ult_Skill 错配,c210_Ult_Skill_1.wav,3.614250,+0.000000,0.8903,Ult_Skill_1（バーストスキル）
+36,c212_Party_Deploy_1.ogg,c212,3.628021,Ult_Skill 错配,c212_Ult_Skill_1.wav,3.628021,+0.000000,0.9383,Ult_Skill_1（バーストスキル）
+37,c220_Party_Deploy_1.ogg,c220,2.910292,Ult_Skill 错配,c220_Ult_Skill_1.wav,2.910292,+0.000000,0.9083,Ult_Skill_1（バーストスキル）
+38,c221_Party_Deploy_1.ogg,c221,3.730625,Ult_Skill 错配,c221_Ult_Skill_1.wav,3.730625,+0.000000,0.9402,Ult_Skill_1（バーストスキル）
+39,c222_Party_Deploy_1.ogg,c222,2.785271,Ult_Skill 错配,c222_Ult_Skill_1.wav,2.785271,+0.000000,0.9410,Ult_Skill_1（バーストスキル）
+40,c223_01_Party_Deploy_1.ogg,c223_01,4.243188,Ult_Skill 错配,c223_01_Ult_Skill_1.wav,4.243188,+0.000000,0.9009,Ult_Skill_1（バーストスキル）
+41,c223_Party_Deploy_1.ogg,c223,3.544750,Ult_Skill 错配,c223_Ult_Skill_1.wav,3.544750,+0.000000,0.9261,Ult_Skill_1（バーストスキル）
+42,c225_01_Party_Deploy_1.ogg,c225_01,1.977125,Ult_Skill 错配,c225_01_Ult_Skill_1.wav,1.977125,+0.000000,0.9559,Ult_Skill_1（バーストスキル）
+43,c225_Party_Deploy_1.ogg,c225,2.698396,Ult_Skill 错配,c225_Ult_Skill_1.wav,2.698396,+0.000000,0.9277,Ult_Skill_1（バーストスキル）
+44,c226_Party_Deploy_1.ogg,c226,3.144521,Ult_Skill 错配,c226_Ult_Skill_1.wav,3.144521,+0.000000,0.9590,Ult_Skill_1（バーストスキル）
+45,c230_Party_Deploy_1.ogg,c230,4.085333,Ult_Skill 错配,c230_Ult_Skill_1.wav,4.085333,+0.000000,0.8701,Ult_Skill_1（バーストスキル）
+46,c231_Party_Deploy_1.ogg,c231,2.681229,Ult_Skill 错配,c231_01_Ult_Skill_1.wav,2.681229,+0.000000,0.9374,皮肤变体 Ult_Skill（01_Ult_Skill_1）
+47,c232_Party_Deploy_1.ogg,c232,3.769833,Ult_Skill 错配,c232_Ult_Skill_1.wav,3.769833,+0.000000,0.9586,Ult_Skill_1（バーストスキル）
+48,c233_01_Party_Deploy_1.ogg,c233_01,2.652958,Ult_Skill 错配,c233_01_Ult_Skill_1.wav,2.652958,+0.000000,0.9199,Ult_Skill_1（バーストスキル）
+49,c233_Party_Deploy_1.ogg,c233,3.266563,Ult_Skill 错配,c233_Ult_Skill_1.wav,3.266563,+0.000000,0.9434,Ult_Skill_1（バーストスキル）
+50,c234_Party_Deploy_1.ogg,c234,3.817333,Ult_Skill 错配,c234_Ult_Skill_1.wav,3.817333,+0.000000,0.9267,Ult_Skill_1（バーストスキル）
+51,c260_02_Party_Deploy_1.ogg,c260_02,3.038729,Ult_Skill 错配,c260_02_Ult_Skill_1.wav,3.038729,+0.000000,0.9077,Ult_Skill_1（バーストスキル）
+52,c262_01_Party_Deploy_1.ogg,c262_01,2.361667,Ult_Skill 错配,c262_01_Ult_Skill_1.wav,2.361667,+0.000000,0.9246,Ult_Skill_1（バーストスキル）
+53,c262_Party_Deploy_1.ogg,c262,3.806771,Ult_Skill 错配,c262_Ult_Skill_1.wav,3.806771,+0.000000,0.8784,Ult_Skill_1（バーストスキル）
+54,c270_03_Party_Deploy_1.ogg,c270_03,2.577604,Ult_Skill 错配,c270_03_Ult_Skill_1.wav,2.577604,+0.000000,0.8896,Ult_Skill_1（バーストスキル）
+55,c270_Party_Deploy_1.ogg,c270,2.789604,Ult_Skill 错配,c270_01_Ult_Skill_1.wav,2.789592,-0.000012,0.9352,皮肤变体 Ult_Skill（01_Ult_Skill_1）
+56,c271_Party_Deploy_1.ogg,c271,2.339062,Ult_Skill 错配,c271_Ult_Skill_1.wav,2.339062,+0.000000,0.9048,Ult_Skill_1（バーストスキル）
+57,c272_01_Party_Deploy_1.ogg,c272_01,2.163292,Ult_Skill 错配,c272_01_Ult_Skill_1.wav,2.163292,+0.000000,0.9275,Ult_Skill_1（バーストスキル）
+58,c280_02_Party_Deploy_1.ogg,c280_02,3.021208,Ult_Skill 错配,c280_02_Ult_Skill_1.wav,3.021208,+0.000000,0.8958,Ult_Skill_1（バーストスキル）
+59,c281_02_Party_Deploy_1.ogg,c281_02,6.962229,Ult_Skill 错配,c281_02_Ult_Skill_1.wav,6.962229,+0.000000,0.9538,Ult_Skill_1（バーストスキル）
+60,c331_Party_Deploy_1.ogg,c331,4.126688,Ult_Skill 错配,c331_Ult_Skill_1.wav,4.126688,+0.000000,0.8849,Ult_Skill_1（バーストスキル）
+61,c350_Party_Deploy_1.ogg,c350,2.618417,Ult_Skill 错配,c350_Ult_Skill_1.wav,2.618417,+0.000000,0.9504,Ult_Skill_1（バーストスキル）
+62,c352_Party_Deploy_1.ogg,c352,2.930438,Ult_Skill 错配,c352_Ult_Skill_1.wav,2.930438,+0.000000,0.8981,Ult_Skill_1（バーストスキル）
+63,c353_Party_Deploy_1.ogg,c353,3.269708,Ult_Skill 错配,c353_Ult_Skill_1.wav,3.269708,+0.000000,0.9367,Ult_Skill_1（バーストスキル）
+64,c354_01_Party_Deploy_1.ogg,c354_01,2.705708,Ult_Skill 错配,c354_01_Ult_Skill_1.wav,2.705708,+0.000000,0.9579,Ult_Skill_1（バーストスキル）
+65,c354_Party_Deploy_1.ogg,c354,3.412063,Ult_Skill 错配,c354_Ult_Skill_1.wav,3.412063,+0.000000,0.9568,Ult_Skill_1（バーストスキル）
+66,c391_Party_Deploy_1.ogg,c391,3.520667,Ult_Skill 错配,c391_Ult_Skill_1.wav,3.520667,+0.000000,0.9239,Ult_Skill_1（バーストスキル）
+67,c411_Party_Deploy_1.ogg,c411,2.367354,Ult_Skill 错配,c411_Ult_Skill_1.wav,2.367354,+0.000000,0.9039,Ult_Skill_1（バーストスキル）
+68,c412_Party_Deploy_1.ogg,c412,3.532771,Ult_Skill 错配,c412_Ult_Skill_1.wav,3.532771,+0.000000,0.9153,Ult_Skill_1（バーストスキル）
+69,c430_02_Party_Deploy_1.ogg,c430_02,2.928104,Ult_Skill 错配,c430_02_Ult_Skill_1.wav,2.928104,+0.000000,0.8976,Ult_Skill_1（バーストスキル）
+70,c430_Party_Deploy_1.ogg,c430,2.867354,Ult_Skill 错配,c430_Ult_Skill_1.wav,2.867354,+0.000000,0.9358,Ult_Skill_1（バーストスキル）
+71,c441_Party_Deploy_1.ogg,c441,3.449667,Ult_Skill 错配,c441_Ult_Skill_1.wav,3.449667,+0.000000,0.9134,Ult_Skill_1（バーストスキル）
+72,c450_02_Party_Deploy_1.ogg,c450_02,2.360417,Ult_Skill 错配,c450_02_Ult_Skill_1.wav,2.360417,+0.000000,0.9500,Ult_Skill_1（バーストスキル）
+73,c450_Party_Deploy_1.ogg,c450,4.088729,Ult_Skill 错配,c450_Ult_Skill_1.wav,4.088729,+0.000000,0.9240,Ult_Skill_1（バーストスキル）
+74,c470_01_Party_Deploy_1.ogg,c470_01,3.297312,Ult_Skill 错配,c470_01_Ult_Skill_1.wav,3.297312,+0.000000,0.9291,Ult_Skill_1（バーストスキル）
+75,c471_01_Party_Deploy_1.ogg,c471_01,3.365729,Ult_Skill 错配,c471_01_Ult_Skill_1.wav,3.365729,+0.000000,0.9071,Ult_Skill_1（バーストスキル）
+76,c472_Party_Deploy_1.ogg,c472,4.013687,Ult_Skill 错配,c472_Ult_Skill_1.wav,4.013687,+0.000000,0.9232,Ult_Skill_1（バーストスキル）
+77,c473_Party_Deploy_1.ogg,c473,3.133042,Ult_Skill 错配,c473_Ult_Skill_1.wav,3.133042,+0.000000,0.9543,Ult_Skill_1（バーストスキル）
+78,c500_Party_Deploy_1.ogg,c500,2.384146,Ult_Skill 错配,c500_Ult_Skill_1.wav,2.384146,+0.000000,0.9071,Ult_Skill_1（バーストスキル）
+79,c502_Party_Deploy_1.ogg,c502,3.284250,Ult_Skill 错配,c502_Ult_Skill_1.wav,3.284250,+0.000000,0.9266,Ult_Skill_1（バーストスキル）
+80,c511_01_Party_Deploy_1.ogg,c511_01,3.239292,Ult_Skill 错配,c511_01_Ult_Skill_1.wav,3.239292,+0.000000,0.9479,Ult_Skill_1（バーストスキル）
+81,c511_Party_Deploy_1.ogg,c511,3.085938,Ult_Skill 错配,c511_Ult_Skill_1.wav,3.085938,+0.000000,0.9508,Ult_Skill_1（バーストスキル）
+82,c513_01_Party_Deploy_1.ogg,c513_01,3.098500,Ult_Skill 错配,c513_01_Ult_Skill_1.wav,3.098500,+0.000000,0.9434,Ult_Skill_1（バーストスキル）
+83,c513_03_Party_Deploy_1.ogg,c513_03,3.906042,Ult_Skill 错配,c513_03_Ult_Skill_1.wav,3.906042,+0.000000,0.9460,Ult_Skill_1（バーストスキル）
+84,c513_Party_Deploy_1.ogg,c513,2.320542,Ult_Skill 错配,c513_Ult_Skill_1.wav,2.320542,+0.000000,0.9287,Ult_Skill_1（バーストスキル）
+85,c514_Party_Deploy_1.ogg,c514,1.698583,Ult_Skill 错配,c514_Ult_Skill_1.wav,1.698583,+0.000000,0.8934,Ult_Skill_1（バーストスキル）
+86,c520_Party_Deploy_1.ogg,c520,3.054021,Ult_Skill 错配,c520_Ult_Skill_1.wav,3.054021,+0.000000,0.9234,Ult_Skill_1（バーストスキル）
+87,c530_Party_Deploy_1.ogg,c530,3.882479,Ult_Skill 错配,c530_Ult_Skill_1.wav,3.882479,+0.000000,0.8944,Ult_Skill_1（バーストスキル）
+88,c532_Party_Deploy_1.ogg,c532,4.404438,Ult_Skill 错配,c532_Ult_Skill_1.wav,4.404438,+0.000000,0.9362,Ult_Skill_1（バーストスキル）
+89,c550_Party_Deploy_1.ogg,c550,2.241146,Ult_Skill 错配,c550_01_Ult_Skill_1.wav,2.241146,+0.000000,0.9076,皮肤变体 Ult_Skill（01_Ult_Skill_1）
+90,c580_01_Party_Deploy_1.ogg,c580_01,3.593437,Ult_Skill 错配,c580_01_Ult_Skill_1.wav,3.593437,+0.000000,0.9479,Ult_Skill_1（バーストスキル）
+91,c580_Party_Deploy_1.ogg,c580,3.632875,Ult_Skill 错配,c580_Ult_Skill_1.wav,3.632875,+0.000000,0.9283,Ult_Skill_1（バーストスキル）
+92,c582_Party_Deploy_1.ogg,c582,3.480958,Ult_Skill 错配,c582_Ult_Skill_1.wav,3.480958,+0.000000,0.9541,Ult_Skill_1（バーストスキル）
+93,c590_Party_Deploy_1.ogg,c590,3.251917,Ult_Skill 错配,c590_Ult_Skill_1.wav,3.251917,+0.000000,0.9302,Ult_Skill_1（バーストスキル）
+94,c600_Party_Deploy_1.ogg,c600,2.296646,Ult_Skill 错配,c600_Ult_Skill_1.wav,2.296646,+0.000000,0.9449,Ult_Skill_1（バーストスキル）
+95,c601_Party_Deploy_1.ogg,c601,3.080417,Ult_Skill 错配,c601_Ult_Skill_1.wav,3.080417,+0.000000,0.8971,Ult_Skill_1（バーストスキル）
+96,c620_Party_Deploy_1.ogg,c620,3.546667,Ult_Skill 错配,c620_Ult_Skill_1.wav,3.546667,+0.000000,0.9130,Ult_Skill_1（バーストスキル）
+97,c8004_Party_Deploy_1.ogg,c8004,4.115729,Ult_Skill 错配,c8004_Ult_Skill_1.wav,4.115729,+0.000000,0.9395,Ult_Skill_1（バーストスキル）
+98,c8005_Party_Deploy_1.ogg,c8005,3.641354,Ult_Skill 错配,c8005_Ult_Skill_1.wav,3.641354,+0.000000,0.9500,Ult_Skill_1（バーストスキル）
+99,c907_Party_Deploy_1.ogg,c907,2.282479,Ult_Skill 错配,c907_Ult_Skill_1.wav,2.282479,+0.000000,0.9701,Ult_Skill_1（バーストスキル）
+100,c013_Party_Deploy_1.ogg,c013,3.033083,其他错配（非 Party_Deploy）,c013_Lobby_Touch_1.wav,3.033083,+0.000000,0.8794,Lobby_Touch_1（Lobby 触摸语音）；转写：指揮官 必ずお守りします
+101,c103_Party_Deploy_1.ogg,c103,4.244187,其他错配（非 Party_Deploy）,c103_01_Ult_Skill_1.wav + c103_Ult_Skill_1.wav（两段 Ult_Skill 拼接）,4.244188,+0.000001,0.8315,时长=2.209167+2.035021=4.244188s；转写：限界を超え…ヒーローになる…ミョルニル、スマイト
+102,c162_Party_Deploy_1.ogg,c162,3.196438,其他错配（非 Party_Deploy）,C161 米哈拉/c161_Ult_Skill_1.wav,3.196438,+0.000000,0.9549,跨角色错配：C161 米哈拉 Ult_Skill_1；转写：さあ、思いっきり殴ってちょうだい
+103,c330_01_Party_Deploy_1.ogg,c330_01,8.064021,其他错配（非 Party_Deploy）,C330_01 皇冠 国王的新衣/c330_01_Gacha_Get_1.wav,8.064021,+0.000000,0.9772,Gacha_Get_1（抽卡获得语音）；转写：神の光を見にまとった今…
+104,c511_03_Party_Deploy_1.ogg,c511_03,3.017271,其他错配（非 Party_Deploy）,c511_03_Ult_Skill_1.ogg（新增语音/Ult_Skill）,3.017271,+0.000000,1.0000,与 Ult_Skill/c511_03_Ult_Skill_1.ogg SHA256 完全一致；转写：ご主人様、どこを見つめているの？
+105,c010_Party_Deploy_1.ogg,c010,1.541917,真 Party_Deploy,c010_Party_Deploy_1.wav,1.541917,+0.000000,0.9025,与原始 Party_Deploy WAV 波形一致
+106,c011_Party_Deploy_1.ogg,c011,3.244646,真 Party_Deploy,c011_Party_Deploy_1.wav,3.244646,+0.000000,0.9199,与原始 Party_Deploy WAV 波形一致
+107,c012_Party_Deploy_1.ogg,c012,3.618313,真 Party_Deploy,c012_Party_Deploy_1.wav,3.618313,+0.000000,0.9616,与原始 Party_Deploy WAV 波形一致
+108,c014_Party_Deploy_1.ogg,c014,4.620563,真 Party_Deploy,c014_Party_Deploy_1.wav,4.620563,+0.000000,0.9499,与原始 Party_Deploy WAV 波形一致
+109,c015_Party_Deploy_1.ogg,c015,4.445271,真 Party_Deploy,c015_Party_Deploy_1.wav,4.445271,+0.000000,0.9347,与原始 Party_Deploy WAV 波形一致
+110,c016_01_Party_Deploy_1.ogg,c016_01,1.486875,真 Party_Deploy,c016_01_Party_Deploy_1.wav,1.486875,+0.000000,0.8730,与原始 Party_Deploy WAV 波形一致
+111,c016_02_Party_Deploy_1.ogg,c016_02,3.884021,真 Party_Deploy,c016_02_Party_Deploy_1.wav,3.884021,+0.000000,0.8769,与原始 Party_Deploy WAV 波形一致
+112,c016_Party_Deploy_1.ogg,c016,2.385625,真 Party_Deploy,c016_Party_Deploy_1.wav,2.385625,+0.000000,0.8807,与原始 Party_Deploy WAV 波形一致
+113,c017_01_Party_Deploy_1.ogg,c017_01,1.658458,真 Party_Deploy,c017_01_Party_Deploy_1.wav,1.658458,+0.000000,0.9314,与原始 Party_Deploy WAV 波形一致
+114,c017_02_Party_Deploy_1.ogg,c017_02,3.387708,真 Party_Deploy,c017_02_Party_Deploy_1.wav,3.387708,+0.000000,0.9155,与原始 Party_Deploy WAV 波形一致
+115,c017_Party_Deploy_1.ogg,c017,2.717188,真 Party_Deploy,c017_Party_Deploy_1.wav,2.717188,+0.000000,0.8808,与原始 Party_Deploy WAV 波形一致
+116,c018_Party_Deploy_1.ogg,c018,2.379313,真 Party_Deploy,c018_Party_Deploy_1.wav,2.379313,+0.000000,0.9067,与原始 Party_Deploy WAV 波形一致
+117,c020_Party_Deploy_1.ogg,c020,2.974188,真 Party_Deploy,c020_Party_Deploy_1.wav,2.974188,+0.000000,0.9336,与原始 Party_Deploy WAV 波形一致
+118,c022_Party_Deploy_1.ogg,c022,4.254167,真 Party_Deploy,c022_Party_Deploy_1.wav,4.254167,+0.000000,0.9391,与原始 Party_Deploy WAV 波形一致
+119,c023_Party_Deploy_1.ogg,c023,2.794500,真 Party_Deploy,c023_Party_Deploy_1.wav,2.794500,+0.000000,0.9242,与原始 Party_Deploy WAV 波形一致
+120,c030_03_Party_Deploy_1.ogg,c030_03,1.697688,真 Party_Deploy,c030_03_Party_Deploy_1.wav,1.697688,+0.000000,0.9033,与原始 Party_Deploy WAV 波形一致
+121,c030_Party_Deploy_1.ogg,c030,2.476708,真 Party_Deploy,c030_Party_Deploy_1.wav,2.476708,+0.000000,0.9398,与原始 Party_Deploy WAV 波形一致
+122,c033_Party_Deploy_1.ogg,c033,1.626792,真 Party_Deploy,c033_Party_Deploy_1.wav,1.626792,+0.000000,0.8160,与原始 Party_Deploy WAV 波形一致
+123,c034_Party_Deploy_1.ogg,c034,6.911625,真 Party_Deploy,c034_Party_Deploy_1.wav,6.911625,+0.000000,0.9238,与原始 Party_Deploy WAV 波形一致
+124,c040_Party_Deploy_1.ogg,c040,2.074458,真 Party_Deploy,c040_Party_Deploy_1.wav,2.074458,+0.000000,0.9189,与原始 Party_Deploy WAV 波形一致
+125,c041_Party_Deploy_1.ogg,c041,1.775833,真 Party_Deploy,c041_Party_Deploy_1.wav,1.775833,+0.000000,0.9091,与原始 Party_Deploy WAV 波形一致
+126,c043_02_Party_Deploy_1.ogg,c043_02,2.320417,真 Party_Deploy,c043_02_Party_Deploy_1.wav,2.320417,+0.000000,0.9489,与原始 Party_Deploy WAV 波形一致
+127,c060_Party_Deploy_1.ogg,c060,2.758458,真 Party_Deploy,c060_Party_Deploy_1.wav,2.758458,+0.000000,0.9646,与原始 Party_Deploy WAV 波形一致
+128,c061_Party_Deploy_1.ogg,c061,1.796833,真 Party_Deploy,c061_Party_Deploy_1.wav,1.796833,+0.000000,0.9495,与原始 Party_Deploy WAV 波形一致
+129,c062_Party_Deploy_1.ogg,c062,3.179479,真 Party_Deploy,c062_Party_Deploy_1.wav,3.179479,+0.000000,0.9307,与原始 Party_Deploy WAV 波形一致
+130,c063_Party_Deploy_1.ogg,c063,2.377833,真 Party_Deploy,c063_Party_Deploy_1.wav,2.377833,+0.000000,0.9395,与原始 Party_Deploy WAV 波形一致
+131,c070_Party_Deploy_1.ogg,c070,2.127833,真 Party_Deploy,c070_Party_Deploy_1.wav,2.127833,+0.000000,0.9481,与原始 Party_Deploy WAV 波形一致
+132,c071_Party_Deploy_1.ogg,c071,3.371688,真 Party_Deploy,c071_Party_Deploy_1.wav,3.371688,+0.000000,0.9685,与原始 Party_Deploy WAV 波形一致
+133,c073_Party_Deploy_1.ogg,c073,2.987750,真 Party_Deploy,c073_Party_Deploy_1.wav,2.987750,+0.000000,0.8763,与原始 Party_Deploy WAV 波形一致
+134,c075_Party_Deploy_1.ogg,c075,5.856687,真 Party_Deploy,c075_Party_Deploy_1.wav,5.856687,+0.000000,0.8769,与原始 Party_Deploy WAV 波形一致
+135,c082_01_Party_Deploy_1.ogg,c082_01,3.900333,真 Party_Deploy,c082_01_Party_Deploy_1.wav,3.900333,+0.000000,0.9057,与原始 Party_Deploy WAV 波形一致
+136,c082_02_Party_Deploy_1.ogg,c082_02,3.111979,真 Party_Deploy,c082_02_Party_Deploy_1.wav,3.111979,+0.000000,0.9671,与原始 Party_Deploy WAV 波形一致
+137,c082_Party_Deploy_1.ogg,c082,4.206354,真 Party_Deploy,c082_Party_Deploy_1.wav,4.206354,+0.000000,0.9440,与原始 Party_Deploy WAV 波形一致
+138,c090_01_Party_Deploy_1.ogg,c090_01,2.200000,真 Party_Deploy,c090_01_Party_Deploy_1.wav,2.200000,+0.000000,0.9853,与原始 Party_Deploy WAV 波形一致
+139,c091_01_Party_Deploy_1.ogg,c091_01,4.459313,真 Party_Deploy,c091_01_Party_Deploy_1.wav,4.459313,+0.000000,0.9549,与原始 Party_Deploy WAV 波形一致
+140,c093_Party_Deploy_1.ogg,c093,4.105500,真 Party_Deploy,c093_Party_Deploy_1.wav,4.105500,+0.000000,0.9742,与原始 Party_Deploy WAV 波形一致
+141,c094_01_Party_Deploy_1.ogg,c094_01,2.059563,真 Party_Deploy,c094_01_Party_Deploy_1.wav,2.059563,+0.000000,0.9234,与原始 Party_Deploy WAV 波形一致
+142,c101_01_Party_Deploy_1.ogg,c101_01,3.386625,真 Party_Deploy,c101_01_Party_Deploy_1.wav,3.386625,+0.000000,0.9526,与原始 Party_Deploy WAV 波形一致
+143,c101_02_Party_Deploy_1.ogg,c101_02,5.243250,真 Party_Deploy,c101_02_Party_Deploy_1.wav,5.243250,+0.000000,0.9591,与原始 Party_Deploy WAV 波形一致
+144,c101_Party_Deploy_1.ogg,c101,3.076042,真 Party_Deploy,c101_Party_Deploy_1.wav,3.076042,+0.000000,0.9140,与原始 Party_Deploy WAV 波形一致
+145,c103_01_Party_Deploy_1.ogg,c103_01,3.170917,真 Party_Deploy,c103_01_Party_Deploy_1.wav,3.170917,+0.000000,0.8938,与原始 Party_Deploy WAV 波形一致
+146,c105_Party_Deploy_1.ogg,c105,3.051167,真 Party_Deploy,c105_Party_Deploy_1.wav,3.051167,+0.000000,0.9304,与原始 Party_Deploy WAV 波形一致
+147,c112_02_Party_Deploy_1.ogg,c112_02,6.566250,真 Party_Deploy,c112_02_Party_Deploy_1.wav,6.566250,+0.000000,0.9135,与原始 Party_Deploy WAV 波形一致
+148,c112_03_Party_Deploy_1.ogg,c112_03,5.810667,真 Party_Deploy,c112_03_Party_Deploy_1.wav,5.810667,+0.000000,0.9306,与原始 Party_Deploy WAV 波形一致
+149,c112_Party_Deploy_1.ogg,c112,3.103333,真 Party_Deploy,c112_Party_Deploy_1.wav,3.103333,+0.000000,0.8815,与原始 Party_Deploy WAV 波形一致
+150,c113_01_Party_Deploy_1.ogg,c113_01,2.456854,真 Party_Deploy,c113_01_Party_Deploy_1.wav,2.456854,+0.000000,0.9207,与原始 Party_Deploy WAV 波形一致
+151,c120_Party_Deploy_1.ogg,c120,3.472125,真 Party_Deploy,c120_Party_Deploy_1.wav,3.472125,+0.000000,0.9609,与原始 Party_Deploy WAV 波形一致
+152,c121_Party_Deploy_1.ogg,c121,2.846271,真 Party_Deploy,c121_Party_Deploy_1.wav,2.846271,+0.000000,0.9653,与原始 Party_Deploy WAV 波形一致
+153,c130_01_Party_Deploy_1.ogg,c130_01,3.380438,真 Party_Deploy,c130_01_Party_Deploy_1.wav,3.380438,+0.000000,0.9457,与原始 Party_Deploy WAV 波形一致
+154,c131_01_Party_Deploy_1.ogg,c131_01,2.218417,真 Party_Deploy,c131_01_Party_Deploy_1.wav,2.218417,+0.000000,0.9457,与原始 Party_Deploy WAV 波形一致
+155,c132_Party_Deploy_1.ogg,c132,2.343833,真 Party_Deploy,c132_Party_Deploy_1.wav,2.343833,+0.000000,0.9123,与原始 Party_Deploy WAV 波形一致
+156,c140_03_Party_Deploy_1.ogg,c140_03,2.396750,真 Party_Deploy,c140_03_Party_Deploy_1.wav,2.396750,+0.000000,0.9291,归档已改台词名：バニーガールの実力を見せてあげる。.wav；API speechId 确认
+157,c141_Party_Deploy_1.ogg,c141,3.152687,真 Party_Deploy,c141_Party_Deploy_1.wav,3.152687,+0.000000,0.9659,与原始 Party_Deploy WAV 波形一致
+158,c142_Party_Deploy_1.ogg,c142,2.451479,真 Party_Deploy,c142_Party_Deploy_1.wav,2.451479,+0.000000,0.9222,与原始 Party_Deploy WAV 波形一致
+159,c143_Party_Deploy_1.ogg,c143,3.826854,真 Party_Deploy,c143_Party_Deploy_1.wav,3.826854,+0.000000,0.9588,与原始 Party_Deploy WAV 波形一致
+160,c160_Party_Deploy_1.ogg,c160,3.069542,真 Party_Deploy,c160_Party_Deploy_1.wav,3.069542,+0.000000,0.9621,与原始 Party_Deploy WAV 波形一致
+161,c161_Party_Deploy_1.ogg,c161,2.235521,真 Party_Deploy,c161_Party_Deploy_1.wav,2.235521,+0.000000,0.9385,与原始 Party_Deploy WAV 波形一致
+162,c180_Party_Deploy_1.ogg,c180,2.557854,真 Party_Deploy,c180_Party_Deploy_1.wav,2.557846,-0.000008,0.8747,与原始 Party_Deploy WAV 波形一致
+163,c181_Party_Deploy_1.ogg,c181,5.006938,真 Party_Deploy,c181_Party_Deploy_1.wav,5.006938,+0.000000,0.9360,与原始 Party_Deploy WAV 波形一致
+164,c182_Party_Deploy_1.ogg,c182,5.385604,真 Party_Deploy,c182_Party_Deploy_1.wav,5.385604,+0.000000,0.9440,与原始 Party_Deploy WAV 波形一致
+165,c191_01_Party_Deploy_1.ogg,c191_01,3.056146,真 Party_Deploy,c191_01_Party_Deploy_1.wav,3.056145,-0.000001,0.9654,与原始 Party_Deploy WAV 波形一致
+166,c191_02_Party_Deploy_1.ogg,c191_02,3.343021,真 Party_Deploy,c191_02_Party_Deploy_1.wav,3.343021,+0.000000,0.9356,与原始 Party_Deploy WAV 波形一致
+167,c192_02_Party_Deploy_1.ogg,c192_02,3.544396,真 Party_Deploy,c192_02_Party_Deploy_1.wav,3.544396,+0.000000,0.9641,与原始 Party_Deploy WAV 波形一致
+168,c193_Party_Deploy_1.ogg,c193,4.729333,真 Party_Deploy,c193_Party_Deploy_1.wav,4.729333,+0.000000,0.9565,与原始 Party_Deploy WAV 波形一致
+169,c200_01_Party_Deploy_1.ogg,c200_01,2.897146,真 Party_Deploy,c200_01_Party_Deploy_1.wav,2.897146,+0.000000,0.9696,与原始 Party_Deploy WAV 波形一致
+170,c201_Party_Deploy_1.ogg,c201,2.735937,真 Party_Deploy,c201_Party_Deploy_1.wav,2.735937,+0.000000,0.9434,与原始 Party_Deploy WAV 波形一致
+171,c202_Party_Deploy_1.ogg,c202,4.302500,真 Party_Deploy,c202_Party_Deploy_1.wav,4.302500,+0.000000,0.9179,与原始 Party_Deploy WAV 波形一致
+172,c203_Party_Deploy_1.ogg,c203,1.798604,真 Party_Deploy,c203_Party_Deploy_1.wav,1.798604,+0.000000,0.9658,与原始 Party_Deploy WAV 波形一致
+173,c210_01_Party_Deploy_1.ogg,c210_01,6.342500,真 Party_Deploy,c210_01_Party_Deploy_1.wav,6.342500,+0.000000,0.9016,与原始 Party_Deploy WAV 波形一致
+174,c220_01_Party_Deploy_1.ogg,c220_01,2.046146,真 Party_Deploy,c220_01_Party_Deploy_1.wav,2.046146,+0.000000,0.8814,与原始 Party_Deploy WAV 波形一致
+175,c222_01_Party_Deploy_1.ogg,c222_01,4.233229,真 Party_Deploy,c222_01_Party_Deploy_1.wav,4.233229,+0.000000,0.9642,与原始 Party_Deploy WAV 波形一致
+176,c223_02_Party_Deploy_1.ogg,c223_02,3.537250,真 Party_Deploy,c223_02_Party_Deploy_1.wav,3.537250,+0.000000,0.9628,与原始 Party_Deploy WAV 波形一致
+177,c224_Party_Deploy_1.ogg,c224,2.092646,真 Party_Deploy,c224_Party_Deploy_1.wav,2.092646,+0.000000,0.9079,与原始 Party_Deploy WAV 波形一致
+178,c230_01_Party_Deploy_1.ogg,c230_01,2.923771,真 Party_Deploy,c230_01_Party_Deploy_1.wav,2.923771,+0.000000,0.9513,与原始 Party_Deploy WAV 波形一致
+179,c231_01_Party_Deploy_1.ogg,c231_01,2.217167,真 Party_Deploy,c231_01_Party_Deploy_1.wav,2.217167,+0.000000,0.9577,与原始 Party_Deploy WAV 波形一致
+180,c233_02_Party_Deploy_1.ogg,c233_02,3.571750,真 Party_Deploy,c233_02_Party_Deploy_1.wav,3.571750,+0.000000,0.9210,与原始 Party_Deploy WAV 波形一致
+181,c240_Party_Deploy_1.ogg,c240,2.357271,真 Party_Deploy,c240_Party_Deploy_1.wav,2.357271,+0.000000,0.9424,与原始 Party_Deploy WAV 波形一致
+182,c241_Party_Deploy_1.ogg,c241,2.300000,真 Party_Deploy,c241_Party_Deploy_1.wav,2.300000,+0.000000,0.9558,与原始 Party_Deploy WAV 波形一致
+183,c242_Party_Deploy_1.ogg,c242,3.547917,真 Party_Deploy,c242_Party_Deploy_1.wav,3.547917,+0.000000,0.9050,与原始 Party_Deploy WAV 波形一致
+184,c260_01_Party_Deploy_1.ogg,c260_01,3.027208,真 Party_Deploy,c260_01_Party_Deploy_1.wav,3.027208,+0.000000,0.9403,与原始 Party_Deploy WAV 波形一致
+185,c260_Party_Deploy_1.ogg,c260,1.861000,真 Party_Deploy,c260_Party_Deploy_1.wav,1.861000,+0.000000,0.9391,与原始 Party_Deploy WAV 波形一致
+186,c261_Party_Deploy_1.ogg,c261,1.848979,真 Party_Deploy,c261_Party_Deploy_1.wav,1.848979,+0.000000,0.9345,与原始 Party_Deploy WAV 波形一致
+187,c270_01_Party_Deploy_1.ogg,c270_01,1.433042,真 Party_Deploy,c270_01_Party_Deploy_1.wav,1.433039,-0.000003,0.9408,与原始 Party_Deploy WAV 波形一致
+188,c270_02_Party_Deploy_1.ogg,c270_02,1.967417,真 Party_Deploy,c270_02_Party_Deploy_1.wav,1.967417,+0.000000,0.9337,与原始 Party_Deploy WAV 波形一致
+189,c272_Party_Deploy_1.ogg,c272,2.643604,真 Party_Deploy,c272_Party_Deploy_1.wav,2.643604,+0.000000,0.8630,与原始 Party_Deploy WAV 波形一致
+190,c280_Party_Deploy_1.ogg,c280,4.524896,真 Party_Deploy,c280_Party_Deploy_1.wav,4.524896,+0.000000,0.9285,与原始 Party_Deploy WAV 波形一致
+191,c281_Party_Deploy_1.ogg,c281,1.371646,真 Party_Deploy,c281_Party_Deploy_1.wav,1.371646,+0.000000,0.9517,与原始 Party_Deploy WAV 波形一致
+192,c282_Party_Deploy_1.ogg,c282,4.063688,真 Party_Deploy,c282_Party_Deploy_1.wav,4.063688,+0.000000,0.9007,与原始 Party_Deploy WAV 波形一致
+193,c283_Party_Deploy_1.ogg,c283,4.650833,真 Party_Deploy,c283_Party_Deploy_1.wav,4.650833,+0.000000,0.9431,与原始 Party_Deploy WAV 波形一致
+194,c284_Party_Deploy_1.ogg,c284,4.284750,真 Party_Deploy,c284_Party_Deploy_1.wav,4.284750,+0.000000,0.9371,与原始 Party_Deploy WAV 波形一致
+195,c290_01_Party_Deploy_1.ogg,c290_01,1.990917,真 Party_Deploy,c290_01_Party_Deploy_1.wav,1.990917,+0.000000,0.9619,与原始 Party_Deploy WAV 波形一致
+196,c290_Party_Deploy_1.ogg,c290,1.856208,真 Party_Deploy,c290_Party_Deploy_1.wav,1.856208,+0.000000,0.9138,与原始 Party_Deploy WAV 波形一致
+197,c291_Party_Deploy_1.ogg,c291,4.149125,真 Party_Deploy,c291_Party_Deploy_1.wav,4.149125,+0.000000,0.9348,与原始 Party_Deploy WAV 波形一致
+198,c300_Party_Deploy_1.ogg,c300,1.694229,真 Party_Deploy,c300_Party_Deploy_1.wav,1.694229,+0.000000,0.9418,与原始 Party_Deploy WAV 波形一致
+199,c301_Party_Deploy_1.ogg,c301,1.193188,真 Party_Deploy,c301_Party_Deploy_1.wav,1.193188,+0.000000,0.9064,与原始 Party_Deploy WAV 波形一致
+200,c302_Party_Deploy_1.ogg,c302,1.400000,真 Party_Deploy,c302_Party_Deploy_1.wav,1.400000,+0.000000,0.9251,与原始 Party_Deploy WAV 波形一致
+201,c303_Party_Deploy_1.ogg,c303,2.400000,真 Party_Deploy,c303_Party_Deploy_1.wav,2.400000,+0.000000,0.9512,与原始 Party_Deploy WAV 波形一致
+202,c304_Party_Deploy_1.ogg,c304,1.739667,真 Party_Deploy,c304_Party_Deploy_1.wav,1.739667,+0.000000,0.9688,与原始 Party_Deploy WAV 波形一致
+203,c305_Party_Deploy_1.ogg,c305,1.952042,真 Party_Deploy,c305_Party_Deploy_1.wav,1.952042,+0.000000,0.9702,与原始 Party_Deploy WAV 波形一致
+204,c306_Party_Deploy_1.ogg,c306,2.436313,真 Party_Deploy,c306_Party_Deploy_1.wav,2.436313,+0.000000,0.9192,与原始 Party_Deploy WAV 波形一致
+205,c307_Party_Deploy_1.ogg,c307,3.214708,真 Party_Deploy,c307_Party_Deploy_1.wav,3.214708,+0.000000,0.9431,与原始 Party_Deploy WAV 波形一致
+206,c308_Party_Deploy_1.ogg,c308,1.197917,真 Party_Deploy,c308_Party_Deploy_1.wav,1.197917,+0.000000,0.9544,与原始 Party_Deploy WAV 波形一致
+207,c310_Party_Deploy_1.ogg,c310,2.615125,真 Party_Deploy,c310_Party_Deploy_1.wav,2.615125,+0.000000,0.9448,与原始 Party_Deploy WAV 波形一致
+208,c311_Party_Deploy_1.ogg,c311,2.496188,真 Party_Deploy,c311_Party_Deploy_1.wav,2.496188,+0.000000,0.8819,与原始 Party_Deploy WAV 波形一致
+209,c312_Party_Deploy_1.ogg,c312,2.388187,真 Party_Deploy,c312_Party_Deploy_1.wav,2.388187,+0.000000,0.9570,与原始 Party_Deploy WAV 波形一致
+210,c313_Party_Deploy_1.ogg,c313,2.895042,真 Party_Deploy,c313_Party_Deploy_1.wav,2.895042,+0.000000,0.9541,与原始 Party_Deploy WAV 波形一致
+211,c314_Party_Deploy_1.ogg,c314,1.777792,真 Party_Deploy,c314_Party_Deploy_1.wav,1.777792,+0.000000,0.9610,与原始 Party_Deploy WAV 波形一致
+212,c315_Party_Deploy_1.ogg,c315,7.081875,真 Party_Deploy,c315_Party_Deploy_1.wav,7.081875,+0.000000,0.9085,与原始 Party_Deploy WAV 波形一致
+213,c316_Party_Deploy_1.ogg,c316,2.806000,真 Party_Deploy,c316_Party_Deploy_1.wav,2.806000,+0.000000,0.9545,与原始 Party_Deploy WAV 波形一致
+214,c321_01_Party_Deploy_1.ogg,c321_01,5.260667,真 Party_Deploy,c321_01_Party_Deploy_1.wav,5.260667,+0.000000,0.8637,与原始 Party_Deploy WAV 波形一致
+215,c321_Party_Deploy_1.ogg,c321,3.159479,真 Party_Deploy,c321_Party_Deploy_1.wav,3.159479,+0.000000,0.9297,与原始 Party_Deploy WAV 波形一致
+216,c322_Party_Deploy_1.ogg,c322,2.368250,真 Party_Deploy,c322_Party_Deploy_1.wav,2.368250,+0.000000,0.9384,与原始 Party_Deploy WAV 波形一致
+217,c330_02_Party_Deploy_1.ogg,c330_02,3.120625,真 Party_Deploy,c330_02_Party_Deploy_1.wav,3.120625,+0.000000,0.9221,与原始 Party_Deploy WAV 波形一致
+218,c330_Party_Deploy_1.ogg,c330,3.390583,真 Party_Deploy,c330_Party_Deploy_1.wav,3.390583,+0.000000,0.9655,与原始 Party_Deploy WAV 波形一致
+219,c350_02_Party_Deploy_1.ogg,c350_02,2.541854,真 Party_Deploy,c350_02_Party_Deploy_1.wav,2.541854,+0.000000,0.9119,与原始 Party_Deploy WAV 波形一致
+220,c351_01_Party_Deploy_1.ogg,c351_01,3.510667,真 Party_Deploy,c351_01_Party_Deploy_1.wav,3.510667,+0.000000,0.9195,与原始 Party_Deploy WAV 波形一致
+221,c351_Party_Deploy_1.ogg,c351,1.640375,真 Party_Deploy,c351_Party_Deploy_1.wav,1.640375,+0.000000,0.9563,与原始 Party_Deploy WAV 波形一致
+222,c352_02_Party_Deploy_1.ogg,c352_02,3.428688,真 Party_Deploy,c352_02_Party_Deploy_1.wav,3.428688,+0.000000,0.9644,与原始 Party_Deploy WAV 波形一致
+223,c355_Party_Deploy_1.ogg,c355,4.693562,真 Party_Deploy,c355_Party_Deploy_1.wav,4.693562,+0.000000,0.9258,与原始 Party_Deploy WAV 波形一致
+224,c361_Party_Deploy_1.ogg,c361,6.098958,真 Party_Deploy,c361_Party_Deploy_1.wav,6.098957,-0.000001,0.9166,与原始 Party_Deploy WAV 波形一致
+225,c380_Party_Deploy_1.ogg,c380,1.801458,真 Party_Deploy,c380_Party_Deploy_1.wav,1.801458,+0.000000,0.9684,与原始 Party_Deploy WAV 波形一致
+226,c381_Party_Deploy_1.ogg,c381,1.667146,真 Party_Deploy,c381_Party_Deploy_1.wav,1.667146,+0.000000,0.9456,与原始 Party_Deploy WAV 波形一致
+227,c382_Party_Deploy_1.ogg,c382,2.009333,真 Party_Deploy,c382_Party_Deploy_1.wav,2.009333,+0.000000,0.9651,与原始 Party_Deploy WAV 波形一致
+228,c390_Party_Deploy_1.ogg,c390,5.351583,真 Party_Deploy,c390_Party_Deploy_1.wav,5.351583,+0.000000,0.8727,与原始 Party_Deploy WAV 波形一致
+229,c391_01_Party_Deploy_1.ogg,c391_01,6.401917,真 Party_Deploy,c391_01_Party_Deploy_1.wav,6.401917,+0.000000,0.9446,与原始 Party_Deploy WAV 波形一致
+230,c392_Party_Deploy_1.ogg,c392,4.224188,真 Party_Deploy,c392_Party_Deploy_1.wav,4.224188,+0.000000,0.9383,与原始 Party_Deploy WAV 波形一致
+231,c400_01_Party_Deploy_1.ogg,c400_01,3.091271,真 Party_Deploy,c400_01_Party_Deploy_1.wav,3.091271,+0.000000,0.9548,与原始 Party_Deploy WAV 波形一致
+232,c400_Party_Deploy_1.ogg,c400,3.982854,真 Party_Deploy,c400_Party_Deploy_1.wav,3.982854,+0.000000,0.9540,与原始 Party_Deploy WAV 波形一致
+233,c401_01_Party_Deploy_1.ogg,c401_01,3.239542,真 Party_Deploy,c401_01_Party_Deploy_1.wav,3.239542,+0.000000,0.9485,与原始 Party_Deploy WAV 波形一致
+234,c401_Party_Deploy_1.ogg,c401,2.298250,真 Party_Deploy,c401_Party_Deploy_1.wav,2.298231,-0.000019,0.9276,与原始 Party_Deploy WAV 波形一致
+235,c402_Party_Deploy_1.ogg,c402,3.160292,真 Party_Deploy,c402_Party_Deploy_1.wav,3.160292,+0.000000,0.9056,与原始 Party_Deploy WAV 波形一致
+236,c403_01_Party_Deploy_1.ogg,c403_01,1.975729,真 Party_Deploy,c403_01_Party_Deploy_1.wav,1.975729,+0.000000,0.8974,与原始 Party_Deploy WAV 波形一致
+237,c403_Party_Deploy_1.ogg,c403,2.995750,真 Party_Deploy,c403_Party_Deploy_1.wav,2.995750,+0.000000,0.9348,与原始 Party_Deploy WAV 波形一致
+238,c404_Party_Deploy_1.ogg,c404,2.952604,真 Party_Deploy,c404_Party_Deploy_1.wav,2.952604,+0.000000,0.9782,与原始 Party_Deploy WAV 波形一致
+239,c405_Party_Deploy_1.ogg,c405,3.822021,真 Party_Deploy,c405_Party_Deploy_1.wav,3.822021,+0.000000,0.9588,与原始 Party_Deploy WAV 波形一致
+240,c431_Party_Deploy_1.ogg,c431,2.808000,真 Party_Deploy,c431_Party_Deploy_1.wav,2.808000,+0.000000,0.9209,与原始 Party_Deploy WAV 波形一致
+241,c432_Party_Deploy_1.ogg,c432,2.054979,真 Party_Deploy,c432_Party_Deploy_1.wav,2.054979,+0.000000,0.9073,与原始 Party_Deploy WAV 波形一致
+242,c451_03_Party_Deploy_1.ogg,c451_03,3.393271,真 Party_Deploy,c451_03_Party_Deploy_1.wav,3.393271,+0.000000,0.9484,与原始 Party_Deploy WAV 波形一致
+243,c451_Party_Deploy_1.ogg,c451,4.480083,真 Party_Deploy,c451_Party_Deploy_1.wav,4.480083,+0.000000,0.9419,与原始 Party_Deploy WAV 波形一致
+244,c470_02_Party_Deploy_1.ogg,c470_02,2.941813,真 Party_Deploy,c470_02_Party_Deploy_1.wav,2.941813,+0.000000,0.9593,与原始 Party_Deploy WAV 波形一致
+245,c470_Party_Deploy_1.ogg,c470,2.814500,真 Party_Deploy,c470_Party_Deploy_1.wav,2.814500,+0.000000,0.9293,与原始 Party_Deploy WAV 波形一致
+246,c471_Party_Deploy_1.ogg,c471,3.005813,真 Party_Deploy,c471_Party_Deploy_1.wav,3.005813,+0.000000,0.8911,与原始 Party_Deploy WAV 波形一致
+247,c501_Party_Deploy_1.ogg,c501,5.638833,真 Party_Deploy,c501_Party_Deploy_1.wav,5.638833,+0.000000,0.9716,与原始 Party_Deploy WAV 波形一致
+248,c514_01_Party_Deploy_1.ogg,c514_01,1.013521,真 Party_Deploy,c514_01_Party_Deploy_1.wav,1.013521,+0.000000,0.8970,与原始 Party_Deploy WAV 波形一致
+249,c515_Party_Deploy_1.ogg,c515,2.908417,真 Party_Deploy,c515_Party_Deploy_1.wav,2.908417,+0.000000,0.9500,与原始 Party_Deploy WAV 波形一致
+250,c520_01_Party_Deploy_1.ogg,c520_01,2.570333,真 Party_Deploy,c520_01_Party_Deploy_1.wav,2.570333,+0.000000,0.9388,与原始 Party_Deploy WAV 波形一致
+251,c521_Party_Deploy_1.ogg,c521,2.210104,真 Party_Deploy,c521_Party_Deploy_1.wav,2.210104,+0.000000,0.9457,与原始 Party_Deploy WAV 波形一致
+252,c522_Party_Deploy_1.ogg,c522,4.151042,真 Party_Deploy,c522_Party_Deploy_1.wav,4.151042,+0.000000,0.9496,与原始 Party_Deploy WAV 波形一致
+253,c550_01_Party_Deploy_1.ogg,c550_01,7.273458,真 Party_Deploy,c550_01_Party_Deploy_1.wav,7.273458,+0.000000,0.9547,与原始 Party_Deploy WAV 波形一致
+254,c551_Party_Deploy_1.ogg,c551,2.698125,真 Party_Deploy,c551_Party_Deploy_1.wav,2.698125,+0.000000,0.9429,与原始 Party_Deploy WAV 波形一致
+255,c570_Party_Deploy_1.ogg,c570,2.694792,真 Party_Deploy,c570_Party_Deploy_1.wav,2.694792,+0.000000,0.9634,与原始 Party_Deploy WAV 波形一致
+256,c581_Party_Deploy_1.ogg,c581,4.268979,真 Party_Deploy,c581_Party_Deploy_1.wav,4.268979,+0.000000,0.9480,与原始 Party_Deploy WAV 波形一致
+257,c583_Party_Deploy_1.ogg,c583,3.988854,真 Party_Deploy,c583_Party_Deploy_1.wav,3.988854,+0.000000,0.9203,与原始 Party_Deploy WAV 波形一致
+258,c600_01_Party_Deploy_1.ogg,c600_01,2.754146,真 Party_Deploy,c600_01_Party_Deploy_1.wav,2.754146,+0.000000,0.9396,与原始 Party_Deploy WAV 波形一致
+259,c601_01_Party_Deploy_1.ogg,c601_01,2.720167,真 Party_Deploy,c601_01_Party_Deploy_1.wav,2.720167,+0.000000,0.8704,与原始 Party_Deploy WAV 波形一致
+260,c610_Party_Deploy_1.ogg,c610,5.383563,真 Party_Deploy,c610_Party_Deploy_1.wav,5.383563,+0.000000,0.9344,与原始 Party_Deploy WAV 波形一致
+261,c841_Party_Deploy_1.ogg,c841,1.936917,真 Party_Deploy,c841_Party_Deploy_1.wav,1.936917,+0.000000,0.9257,与原始 Party_Deploy WAV 波形一致
+262,c842_Party_Deploy_1.ogg,c842,2.626417,真 Party_Deploy,c842_Party_Deploy_1.wav,2.626417,+0.000000,0.9247,与原始 Party_Deploy WAV 波形一致
+263,c850_03_Party_Deploy_1.ogg,c850_03,3.877687,真 Party_Deploy,c850_03_Party_Deploy_1.wav,3.887021,+0.009334,0.8222,归档已改台词名：戦闘？あ、準備する。.wav；API speechId 确认
+264,c850_Party_Deploy_1.ogg,c850,2.127375,真 Party_Deploy,c850_Party_Deploy_1.wav,2.127375,+0.000000,0.9220,归档已改台词名：いつでも戦う準備はできている。.wav；API speechId 确认
+265,c851_Party_Deploy_1.ogg,c851,3.751750,真 Party_Deploy,c851_Party_Deploy_1.wav,3.751750,+0.000000,0.9296,归档已改台词名：私を意のままにできるのは、あの方だけだ。.wav；API speechId 确认
+266,c852_Party_Deploy_1.ogg,c852,4.146354,真 Party_Deploy,c852_Party_Deploy_1.wav,4.146354,+0.000000,0.9534,归档已改台词名：え？あたし？あたしは戦闘員じゃないけど….wav；API speechId 确认
+267,c860_Party_Deploy_1.ogg,c860,1.297021,真 Party_Deploy,c860_Party_Deploy_1.wav,1.297021,+0.000000,0.9789,与原始 Party_Deploy WAV 波形一致
+268,c861_Party_Deploy_1.ogg,c861,0.914021,真 Party_Deploy,c861_Party_Deploy_1.wav,0.914021,+0.000000,0.8586,与原始 Party_Deploy WAV 波形一致
+269,c862_Party_Deploy_1.ogg,c862,4.046000,真 Party_Deploy,c862_Party_Deploy_1.wav,4.046000,+0.000000,0.9640,与原始 Party_Deploy WAV 波形一致
+270,c901_Party_Deploy_1.ogg,c901,4.609771,真 Party_Deploy,c901_Party_Deploy_1.wav,4.609771,+0.000000,0.9319,与原始 Party_Deploy WAV 波形一致
+271,c993_Party_Deploy_1.ogg,c993,5.701771,真 Party_Deploy,c993_Party_Deploy_1.wav,5.701771,+0.000000,0.8870,与原始 Party_Deploy WAV 波形一致

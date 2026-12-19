@@ -1,0 +1,4 @@
+{
+  "description": "按立绘 artwork ID 和闪箔内部代码设置固定稀有度，N=0、R=1、SR=2、SSR=3、UR=4。未配置时平卡和银字为 N，其余 I、II 款为 R。",
+  "artworks": {}
+}

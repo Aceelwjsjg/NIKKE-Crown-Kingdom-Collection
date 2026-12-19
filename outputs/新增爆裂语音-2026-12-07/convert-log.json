@@ -1,0 +1,122 @@
+[
+  {
+    "key": "c013_gacha_get_1",
+    "group": "Gacha_Get",
+    "source": "U:\\nikke视频\\开包小游戏\\outputs\\新增爆裂语音-2026-12-07\\raw\\C013 玛丽安\\voice\\c013_Gacha_Get_1.wav",
+    "source_bytes": 569872,
+    "target": "U:\\nikke视频\\开包小游戏\\outputs\\新增爆裂语音-2026-12-07\\ogg\\Gacha_Get\\c013_Gacha_Get_1.ogg",
+    "target_bytes": 10507,
+    "duration": 5.942208,
+    "codec": "opus",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "key": "c013_party_deploy_1",
+    "group": "Party_Deploy",
+    "source": "U:\\nikke视频\\开包小游戏\\outputs\\新增爆裂语音-2026-12-07\\raw\\C013 玛丽安\\voice\\c013_Party_Deploy_1.wav",
+    "source_bytes": 124152,
+    "target": "U:\\nikke视频\\开包小游戏\\outputs\\新增爆裂语音-2026-12-07\\ogg\\Party_Deploy\\c013_Party_Deploy_1.ogg",
+    "target_bytes": 2463,
+    "duration": 1.299292,
+    "codec": "opus",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "key": "c850_03_gacha_get_1",
+    "group": "Gacha_Get",
+    "source": "U:\\nikke视频\\开包小游戏\\outputs\\新增爆裂语音-2026-12-07\\raw\\C850_03 伊芙 活肤紧身服\\voice\\c850_03_Gacha_Get_1.wav",
+    "source_bytes": 418992,
+    "target": "U:\\nikke视频\\开包小游戏\\outputs\\新增爆裂语音-2026-12-07\\ogg\\Gacha_Get\\c850_03_Gacha_Get_1.ogg",
+    "target_bytes": 8757,
+    "duration": 4.370542,
+    "codec": "opus",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "key": "c850_03_party_deploy_1",
+    "group": "Party_Deploy",
+    "source": "U:\\nikke视频\\开包小游戏\\outputs\\新增爆裂语音-2026-12-07\\raw\\C850_03 伊芙 活肤紧身服\\voice\\c850_03_Party_Deploy_1.wav",
+    "source_bytes": 373198,
+    "target": "U:\\nikke视频\\开包小游戏\\outputs\\新增爆裂语音-2026-12-07\\ogg\\Party_Deploy\\c850_03_Party_Deploy_1.ogg",
+    "target_bytes": 6644,
+    "duration": 3.893521,
+    "codec": "opus",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "key": "c850_gacha_get_1",
+    "group": "Gacha_Get",
+    "source": "U:\\nikke视频\\开包小游戏\\outputs\\新增爆裂语音-2026-12-07\\raw\\C850 伊芙\\voice\\c850_Gacha_Get_1.wav",
+    "source_bytes": 486414,
+    "target": "U:\\nikke视频\\开包小游戏\\outputs\\新增爆裂语音-2026-12-07\\ogg\\Gacha_Get\\c850_Gacha_Get_1.ogg",
+    "target_bytes": 9495,
+    "duration": 5.072854,
+    "codec": "opus",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "key": "c850_party_deploy_1",
+    "group": "Party_Deploy",
+    "source": "U:\\nikke视频\\开包小游戏\\outputs\\新增爆裂语音-2026-12-07\\raw\\C850 伊芙\\voice\\c850_Party_Deploy_1.wav",
+    "source_bytes": 204272,
+    "target": "U:\\nikke视频\\开包小游戏\\outputs\\新增爆裂语音-2026-12-07\\ogg\\Party_Deploy\\c850_Party_Deploy_1.ogg",
+    "target_bytes": 4631,
+    "duration": 2.133875,
+    "codec": "opus",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "key": "c851_gacha_get_1",
+    "group": "Gacha_Get",
+    "source": "U:\\nikke视频\\开包小游戏\\outputs\\新增爆裂语音-2026-12-07\\raw\\C851 渡鸦\\voice\\c851_Gacha_Get_1.wav",
+    "source_bytes": 316980,
+    "target": "U:\\nikke视频\\开包小游戏\\outputs\\新增爆裂语音-2026-12-07\\ogg\\Gacha_Get\\c851_Gacha_Get_1.ogg",
+    "target_bytes": 6583,
+    "duration": 3.307917,
+    "codec": "opus",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "key": "c851_party_deploy_1",
+    "group": "Party_Deploy",
+    "source": "U:\\nikke视频\\开包小游戏\\outputs\\新增爆裂语音-2026-12-07\\raw\\C851 渡鸦\\voice\\c851_Party_Deploy_1.wav",
+    "source_bytes": 360212,
+    "target": "U:\\nikke视频\\开包小游戏\\outputs\\新增爆裂语音-2026-12-07\\ogg\\Party_Deploy\\c851_Party_Deploy_1.ogg",
+    "target_bytes": 7895,
+    "duration": 3.75825,
+    "codec": "opus",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "key": "c852_gacha_get_1",
+    "group": "Gacha_Get",
+    "source": "U:\\nikke视频\\开包小游戏\\outputs\\新增爆裂语音-2026-12-07\\raw\\C852 百合\\voice\\c852_Gacha_Get_1.wav",
+    "source_bytes": 345338,
+    "target": "U:\\nikke视频\\开包小游戏\\outputs\\新增爆裂语音-2026-12-07\\ogg\\Gacha_Get\\c852_Gacha_Get_1.ogg",
+    "target_bytes": 7239,
+    "duration": 3.603313,
+    "codec": "opus",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "key": "c852_party_deploy_1",
+    "group": "Party_Deploy",
+    "source": "U:\\nikke视频\\开包小游戏\\outputs\\新增爆裂语音-2026-12-07\\raw\\C852 百合\\voice\\c852_Party_Deploy_1.wav",
+    "source_bytes": 398094,
+    "target": "U:\\nikke视频\\开包小游戏\\outputs\\新增爆裂语音-2026-12-07\\ogg\\Party_Deploy\\c852_Party_Deploy_1.ogg",
+    "target_bytes": 7641,
+    "duration": 4.152854,
+    "codec": "opus",
+    "sample_rate": 48000,
+    "channels": 1
+  }
+]

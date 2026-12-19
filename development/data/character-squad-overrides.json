@@ -1,0 +1,457 @@
+{
+  "schemaVersion": 1,
+  "family": "character-squad-overrides",
+  "characters": {
+    "C440": {
+      "id": 45,
+      "code": "Overseer",
+      "name": "监督者部队",
+      "nameZhCN": "监督者部队",
+      "nameEn": "Overseer",
+      "iconResource": "icn_overseer",
+      "logoFile": "logo/nikke-squad-icons/icn_overseer.webp",
+      "logoStatus": "已匹配本地专属图标"
+    },
+    "C474": {
+      "id": 48,
+      "code": "Goddess",
+      "name": "女神部队",
+      "nameZhCN": "女神部队",
+      "nameEn": "Goddess",
+      "iconResource": "icn_goddess",
+      "logoFile": "logo/nikke-squad-icons/icn_goddess.webp",
+      "logoStatus": "已匹配本地专属图标"
+    },
+    "C531": {
+      "id": 61,
+      "code": "OverTheHorizon",
+      "name": "超地平线部队",
+      "nameZhCN": "超地平线部队",
+      "nameEn": "Over the Horizon",
+      "iconResource": "icn_overthehorizon",
+      "logoFile": "logo/nikke-squad-icons/icn_overthehorizon.webp",
+      "logoStatus": "已匹配本地专属图标"
+    },
+    "C510": {
+      "id": 54,
+      "code": "OldTales",
+      "name": "远古故事部队",
+      "nameZhCN": "远古故事部队",
+      "nameEn": "Old Tales",
+      "iconResource": "icn_oldtales",
+      "logoFile": "logo/nikke-squad-icons/icn_oldtales.webp",
+      "logoStatus": "已匹配本地专属图标"
+    },
+    "C981": {
+      "id": 54,
+      "code": "OldTales",
+      "name": "远古故事部队",
+      "nameZhCN": "远古故事部队",
+      "nameEn": "Old Tales",
+      "iconResource": "icn_oldtales",
+      "logoFile": "logo/nikke-squad-icons/icn_oldtales.webp",
+      "logoStatus": "已匹配本地专属图标"
+    },
+    "C980": {
+      "id": 54,
+      "code": "OldTales",
+      "name": "远古故事部队",
+      "nameZhCN": "远古故事部队",
+      "nameEn": "Old Tales",
+      "iconResource": "icn_oldtales",
+      "logoFile": "logo/nikke-squad-icons/icn_oldtales.webp",
+      "logoStatus": "已匹配本地专属图标"
+    },
+    "C979": {
+      "id": 54,
+      "code": "OldTales",
+      "name": "远古故事部队",
+      "nameZhCN": "远古故事部队",
+      "nameEn": "Old Tales",
+      "iconResource": "icn_oldtales",
+      "logoFile": "logo/nikke-squad-icons/icn_oldtales.webp",
+      "logoStatus": "已匹配本地专属图标"
+    },
+    "C982": {
+      "id": 54,
+      "code": "OldTales",
+      "name": "远古故事部队",
+      "nameZhCN": "远古故事部队",
+      "nameEn": "Old Tales",
+      "iconResource": "icn_oldtales",
+      "logoFile": "logo/nikke-squad-icons/icn_oldtales.webp",
+      "logoStatus": "已匹配本地专属图标"
+    },
+    "C989": {
+      "id": 31,
+      "code": "Counters",
+      "name": "反击部队",
+      "nameZhCN": "反击部队",
+      "nameEn": "Counters",
+      "iconResource": "icn_counters",
+      "logoFile": "logo/nikke-squad-icons/icn_counters.webp",
+      "logoStatus": "已匹配本地专属图标"
+    },
+    "C977": {
+      "id": 28,
+      "code": "HeavyGram",
+      "name": "克重部队",
+      "nameZhCN": "克重部队",
+      "nameEn": "Heavy Gram",
+      "iconResource": "icn_heavygram",
+      "logoFile": "logo/nikke-squad-icons/icn_heavygram.webp",
+      "logoStatus": "已匹配本地专属图标"
+    },
+    "C235": {
+      "id": 11,
+      "code": "Inherit",
+      "name": "继承者部队",
+      "nameZhCN": "继承者部队",
+      "nameEn": "Inherit",
+      "iconResource": "icn_inherit",
+      "logoFile": "logo/nikke-squad-icons/icn_inherit.webp",
+      "logoStatus": "已匹配本地专属图标"
+    },
+    "C236": {
+      "id": 11,
+      "code": "Inherit",
+      "name": "继承者部队",
+      "nameZhCN": "继承者部队",
+      "nameEn": "Inherit",
+      "iconResource": "icn_inherit",
+      "logoFile": "logo/nikke-squad-icons/icn_inherit.webp",
+      "logoStatus": "已匹配本地专属图标"
+    },
+    "C943": {
+      "id": 48,
+      "code": "Goddess",
+      "name": "女神部队",
+      "nameZhCN": "女神部队",
+      "nameEn": "Goddess",
+      "iconResource": "icn_goddess",
+      "logoFile": "logo/nikke-squad-icons/icn_goddess.webp",
+      "logoStatus": "已匹配本地专属图标"
+    },
+    "C942": {
+      "id": 48,
+      "code": "Goddess",
+      "name": "女神部队",
+      "nameZhCN": "女神部队",
+      "nameEn": "Goddess",
+      "iconResource": "icn_goddess",
+      "logoFile": "logo/nikke-squad-icons/icn_goddess.webp",
+      "logoStatus": "已匹配本地专属图标"
+    },
+    "C9008": {
+      "id": 10,
+      "code": "Pioneer",
+      "name": "开拓者部队",
+      "nameZhCN": "开拓者部队",
+      "nameEn": "Pioneer",
+      "iconResource": "icn_pioneer",
+      "logoFile": "logo/nikke-squad-icons/icn_pioneer.webp",
+      "logoStatus": "已匹配本地专属图标"
+    },
+    "C9009": {
+      "id": 38,
+      "code": "Heretic",
+      "name": "异端者",
+      "nameZhCN": "异端者",
+      "nameEn": "Heretic",
+      "iconResource": "icn_heretic",
+      "logoFile": "logo/nikke-squad-icons/icn_heretic.webp",
+      "logoStatus": "已匹配本地专属图标"
+    },
+    "C9017": {
+      "id": 38,
+      "code": "Heretic",
+      "name": "异端者",
+      "nameZhCN": "异端者",
+      "nameEn": "Heretic",
+      "iconResource": "icn_heretic",
+      "logoFile": "logo/nikke-squad-icons/icn_heretic.webp",
+      "logoStatus": "已匹配本地专属图标"
+    },
+    "C9025": {
+      "id": 38,
+      "code": "Heretic",
+      "name": "异端者",
+      "nameZhCN": "异端者",
+      "nameEn": "Heretic",
+      "iconResource": "icn_heretic",
+      "logoFile": "logo/nikke-squad-icons/icn_heretic.webp",
+      "logoStatus": "已匹配本地专属图标"
+    },
+    "C9042": {
+      "id": 38,
+      "code": "Heretic",
+      "name": "异端者",
+      "nameZhCN": "异端者",
+      "nameEn": "Heretic",
+      "iconResource": "icn_heretic",
+      "logoFile": "logo/nikke-squad-icons/icn_heretic.webp",
+      "logoStatus": "已匹配本地专属图标"
+    },
+    "C263": {
+      "id": 38,
+      "code": "Heretic",
+      "name": "异端者",
+      "nameZhCN": "异端者",
+      "nameEn": "Heretic",
+      "iconResource": "icn_heretic",
+      "logoFile": "logo/nikke-squad-icons/icn_heretic.webp",
+      "logoStatus": "已匹配本地专属图标"
+    },
+    "C9027": {
+      "id": 38,
+      "code": "Heretic",
+      "name": "异端者",
+      "nameZhCN": "异端者",
+      "nameEn": "Heretic",
+      "iconResource": "icn_heretic",
+      "logoFile": "logo/nikke-squad-icons/icn_heretic.webp",
+      "logoStatus": "已匹配本地专属图标"
+    },
+    "C9029": {
+      "id": 1,
+      "code": "Matis",
+      "name": "墨提斯部队",
+      "nameZhCN": "墨提斯部队",
+      "nameEn": "Matis",
+      "iconResource": "icn_matis",
+      "logoFile": "logo/nikke-squad-icons/icn_matis.webp",
+      "logoStatus": "已匹配本地专属图标"
+    },
+    "C985": {
+      "id": 6,
+      "code": "Wardress",
+      "name": "警备卫士部队",
+      "nameZhCN": "警备卫士部队",
+      "nameEn": "Wardress",
+      "iconResource": "icn_wardress",
+      "logoFile": "logo/nikke-squad-icons/icn_wardress.webp",
+      "logoStatus": "已匹配本地专属图标"
+    },
+    "C570": {
+      "id": 66,
+      "code": "ArkRanger",
+      "name": "女神战队-方舟游侠",
+      "nameZhCN": "女神战队-方舟游侠",
+      "nameEn": "Ark Rangers",
+      "iconResource": "icn_arkranger",
+      "logoFile": "logo/nikke-squad-icons/icn_arkranger.webp",
+      "logoStatus": "已匹配本地专属图标 · 部队名人工修正 2026-12-12"
+    },
+    "C600": {
+      "id": 65,
+      "code": "T.T.STAR",
+      "name": "T.T.STAR",
+      "nameZhCN": "T.T.STAR",
+      "nameEn": "T.T. STAR",
+      "iconResource": "icn_ttstar",
+      "logoFile": "logo/nikke-squad-icons/icn_ttstar.webp",
+      "logoStatus": "已匹配本地专属图标 · 部队名人工修正 2026-12-12"
+    },
+    "C601": {
+      "id": 65,
+      "code": "T.T.STAR",
+      "name": "T.T.STAR",
+      "nameZhCN": "T.T.STAR",
+      "nameEn": "T.T. STAR",
+      "iconResource": "icn_ttstar",
+      "logoFile": "logo/nikke-squad-icons/icn_ttstar.webp",
+      "logoStatus": "已匹配本地专属图标 · 部队名人工修正 2026-12-12"
+    },
+    "C620": {
+      "id": 64,
+      "code": "VeiledOrder",
+      "name": "秘幕秩序部队",
+      "nameZhCN": "秘幕秩序部队",
+      "nameEn": "Veiled Order",
+      "iconResource": "icn_veiledorder",
+      "logoFile": "logo/nikke-squad-icons/icn_veiledorder.webp",
+      "logoStatus": "已匹配本地专属图标 · 部队名人工修正 2026-12-12"
+    },
+    "C925": {
+      "id": 11,
+      "code": "Inherit",
+      "name": "继承者部队",
+      "nameZhCN": "继承者部队",
+      "nameEn": "Inherit",
+      "iconResource": "icn_inherit",
+      "logoFile": "logo/nikke-squad-icons/icn_inherit.webp",
+      "logoStatus": "已匹配本地专属图标"
+    },
+    "C929": {
+      "id": 11,
+      "code": "Inherit",
+      "name": "继承者部队",
+      "nameZhCN": "继承者部队",
+      "nameEn": "Inherit",
+      "iconResource": "icn_inherit",
+      "logoFile": "logo/nikke-squad-icons/icn_inherit.webp",
+      "logoStatus": "已匹配本地专属图标"
+    },
+    "C571": {
+      "id": 66,
+      "code": "ArkRanger",
+      "name": "女神战队-方舟游侠",
+      "nameZhCN": "女神战队-方舟游侠",
+      "nameEn": "Ark Rangers",
+      "iconResource": "icn_arkranger",
+      "logoFile": "logo/nikke-squad-icons/icn_arkranger.webp",
+      "logoStatus": "已匹配本地专属图标"
+    },
+    "C572": {
+      "id": 66,
+      "code": "ArkRanger",
+      "name": "女神战队-方舟游侠",
+      "nameZhCN": "女神战队-方舟游侠",
+      "nameEn": "Ark Rangers",
+      "iconResource": "icn_arkranger",
+      "logoFile": "logo/nikke-squad-icons/icn_arkranger.webp",
+      "logoStatus": "已匹配本地专属图标"
+    },
+    "C013": {
+      "id": 80,
+      "code": "SilverGun",
+      "name": "银枪部队",
+      "nameZhCN": "银枪部队",
+      "nameEn": "Silver Gun",
+      "iconResource": null,
+      "logoFile": null,
+      "logoStatus": "暂无专属图标（仅显示部队名）"
+    },
+    "C480": {
+      "id": 81,
+      "code": "Pathfinder",
+      "name": "探路者部队",
+      "nameZhCN": "探路者部队",
+      "nameEn": "Pathfinder",
+      "iconResource": null,
+      "logoFile": null,
+      "logoStatus": "暂无专属图标（仅显示部队名）"
+    },
+    "C481": {
+      "id": 81,
+      "code": "Pathfinder",
+      "name": "探路者部队",
+      "nameZhCN": "探路者部队",
+      "nameEn": "Pathfinder",
+      "iconResource": null,
+      "logoFile": null,
+      "logoStatus": "暂无专属图标（仅显示部队名）"
+    },
+    "C490": {
+      "id": 82,
+      "code": "HammerDrill",
+      "name": "巨锤&铁钻部队",
+      "nameZhCN": "巨锤&铁钻部队",
+      "nameEn": "Hammer & Drill",
+      "iconResource": null,
+      "logoFile": null,
+      "logoStatus": "暂无专属图标（仅显示部队名）"
+    },
+    "C491": {
+      "id": 82,
+      "code": "HammerDrill",
+      "name": "巨锤&铁钻部队",
+      "nameZhCN": "巨锤&铁钻部队",
+      "nameEn": "Hammer & Drill",
+      "iconResource": null,
+      "logoFile": null,
+      "logoStatus": "暂无专属图标（仅显示部队名）"
+    },
+    "C560": {
+      "id": 83,
+      "code": "FourBeasts",
+      "name": "四兽部队",
+      "nameZhCN": "四兽部队",
+      "nameEn": "Four Beasts",
+      "iconResource": null,
+      "logoFile": null,
+      "logoStatus": "暂无专属图标（仅显示部队名）"
+    },
+    "C561": {
+      "id": 83,
+      "code": "FourBeasts",
+      "name": "四兽部队",
+      "nameZhCN": "四兽部队",
+      "nameEn": "Four Beasts",
+      "iconResource": null,
+      "logoFile": null,
+      "logoStatus": "暂无专属图标（仅显示部队名）"
+    },
+    "C562": {
+      "id": 83,
+      "code": "FourBeasts",
+      "name": "四兽部队",
+      "nameZhCN": "四兽部队",
+      "nameEn": "Four Beasts",
+      "iconResource": null,
+      "logoFile": null,
+      "logoStatus": "暂无专属图标（仅显示部队名）"
+    },
+    "C563": {
+      "id": 83,
+      "code": "FourBeasts",
+      "name": "四兽部队",
+      "nameZhCN": "四兽部队",
+      "nameEn": "Four Beasts",
+      "iconResource": null,
+      "logoFile": null,
+      "logoStatus": "暂无专属图标（仅显示部队名）"
+    },
+    "C992": {
+      "id": 83,
+      "code": "FourBeasts",
+      "name": "四兽部队",
+      "nameZhCN": "四兽部队",
+      "nameEn": "Four Beasts",
+      "iconResource": null,
+      "logoFile": null,
+      "logoStatus": "暂无专属图标（仅显示部队名）"
+    },
+    "C996": {
+      "id": 83,
+      "code": "FourBeasts",
+      "name": "四兽部队",
+      "nameZhCN": "四兽部队",
+      "nameEn": "Four Beasts",
+      "iconResource": null,
+      "logoFile": null,
+      "logoStatus": "暂无专属图标（仅显示部队名）"
+    },
+    "C997": {
+      "id": 83,
+      "code": "FourBeasts",
+      "name": "四兽部队",
+      "nameZhCN": "四兽部队",
+      "nameEn": "Four Beasts",
+      "iconResource": null,
+      "logoFile": null,
+      "logoStatus": "暂无专属图标（仅显示部队名）"
+    },
+    "C971": {
+      "id": 84,
+      "code": "Melee",
+      "name": "近战部队",
+      "nameZhCN": "近战部队",
+      "nameEn": "Melee",
+      "iconResource": null,
+      "logoFile": null,
+      "logoStatus": "暂无专属图标（仅显示部队名）"
+    },
+    "C994": {
+      "id": 85,
+      "code": "Skull",
+      "name": "骷髅头部队",
+      "nameZhCN": "骷髅头部队",
+      "nameEn": "Skull",
+      "iconResource": null,
+      "logoFile": null,
+      "logoStatus": "暂无专属图标（仅显示部队名）"
+    }
+  },
+  "updatedAt": "2026-12-12T11:24:48.024Z"
+}

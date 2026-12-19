@@ -1,0 +1,624 @@
+/* Original browser-native adaptations of premium TCG foil recipes.
+   They share cards-css pointer/tilt variables and its visual sliders. */
+
+/* Starlight-style foil: restrained spectral bands with discrete star glints. */
+.holo-card[data-effect="starlight"] .holo-card__shine {
+  background-image:
+    repeating-linear-gradient(
+      calc(var(--angle) + var(--tilt-x) * 0.25deg),
+      rgba(255, 255, 255, 0.02) 0 calc(var(--space) * 0.45),
+      rgba(187, 220, 255, 0.25) calc(var(--space) * 0.5) calc(var(--space) * 0.62),
+      rgba(255, 233, 249, 0.08) calc(var(--space) * 0.8) var(--space)
+    ),
+    radial-gradient(ellipse at var(--pointer-x) var(--pointer-y), rgba(255,255,255,.6), transparent 55%);
+  background-size: 220% 220%, cover;
+  filter: brightness(calc(.72 * var(--hc-brightness))) contrast(calc(1.75 * var(--hc-contrast))) saturate(calc(.92 * var(--hc-saturate)));
+  mix-blend-mode: screen;
+  opacity: calc(var(--card-opacity) * .78 * var(--hc-shine-opacity));
+}
+.holo-card[data-effect="starlight"] .holo-card__shine::before {
+  content: "";
+  background-image:
+    var(--glitter),
+    radial-gradient(2px 2px at 12% 17%, #fff 58%, transparent 72%),
+    radial-gradient(1.5px 1.5px at 34% 71%, #eff9ff 58%, transparent 72%),
+    radial-gradient(2.2px 2.2px at 68% 29%, #fff6e8 58%, transparent 74%),
+    radial-gradient(1.6px 1.6px at 88% 82%, #ffeaf8 58%, transparent 72%),
+    radial-gradient(1.4px 1.4px at 49% 43%, #fff 58%, transparent 72%);
+  background-size: var(--glittersize) var(--glittersize), cover, cover, cover, cover, cover;
+  background-position: calc(((50% - var(--background-x)) * .22) + 50%) calc(((50% - var(--background-y)) * .22) + 50%), center;
+  mix-blend-mode: screen;
+  filter: brightness(1.45) contrast(1.4);
+  opacity: calc(.28 + var(--pointer-from-center) * .55);
+}
+.holo-card[data-effect="starlight"] .holo-card__shine::after {
+  content: "";
+  background: radial-gradient(ellipse at var(--pointer-x) var(--pointer-y), rgba(255,255,255,.72), rgba(197,225,255,.16) 24%, transparent 62%);
+  mix-blend-mode: color-dodge;
+  opacity: .78;
+}
+
+/* Ultimate-style emboss: a quiet metallic base with two directional relief passes. */
+.holo-card[data-effect="ultimate"] .holo-card__shine {
+  background-image:
+    repeating-linear-gradient(calc(var(--angle) + 90deg), #eef6ff20 0 1px, transparent 1px 4px),
+    linear-gradient(115deg, #8297ad30, #f3f6ff38 34%, #515d7035 52%, #dce8f730 74%, #66798d35),
+    radial-gradient(ellipse at var(--pointer-x) var(--pointer-y), #fff9, transparent 54%);
+  background-size: 100% 100%, 240% 180%, cover;
+  background-blend-mode: overlay, screen, normal;
+  filter: brightness(calc(.82 * var(--hc-brightness))) contrast(calc(1.65 * var(--hc-contrast))) saturate(calc(.68 * var(--hc-saturate)));
+  mix-blend-mode: soft-light;
+  opacity: calc(var(--card-opacity) * .9 * var(--hc-shine-opacity));
+}
+.holo-card[data-effect="ultimate"] .holo-card__shine::before {
+  content: "";
+  background-image:
+    repeating-linear-gradient(45deg, #f8fbff5a 0 1px, transparent 1px 5px),
+    repeating-linear-gradient(-45deg, #111b2a60 0 1px, transparent 1px 5px);
+  background-position: calc(var(--background-x) * .25) calc(var(--background-y) * .25), center;
+  mix-blend-mode: overlay;
+  filter: contrast(1.55);
+  opacity: calc(.3 + var(--pointer-from-center) * .42);
+}
+.holo-card[data-effect="ultimate"] .holo-card__shine::after {
+  content: "";
+  background: radial-gradient(ellipse at var(--pointer-x) var(--pointer-y), #fff9 0, #dce9f830 20%, transparent 56%);
+  mix-blend-mode: screen;
+  opacity: .8;
+}
+
+/* Collector's-style etching: a clean diamond lattice with a moving metal edge. */
+.holo-card[data-effect="collectors"] .holo-card__shine {
+  background-image:
+    repeating-linear-gradient(45deg, #fff5 0 1px, transparent 1px 8px),
+    repeating-linear-gradient(-45deg, #18233454 0 1px, transparent 1px 8px),
+    linear-gradient(115deg, #7d91a820, #fff6 44%, #60708320 58%, #fff3 76%);
+  background-size: 100% 100%, 100% 100%, 220% 180%;
+  background-position: center, center, calc(((50% - var(--background-x)) * 1.2) + 50%) calc(((50% - var(--background-y)) * 1.2) + 50%);
+  background-blend-mode: overlay, multiply, screen;
+  filter: brightness(calc(.8 * var(--hc-brightness))) contrast(calc(1.85 * var(--hc-contrast))) saturate(calc(.78 * var(--hc-saturate)));
+  mix-blend-mode: soft-light;
+  opacity: calc(var(--card-opacity) * .92 * var(--hc-shine-opacity));
+}
+.holo-card[data-effect="collectors"] .holo-card__shine::before {
+  content: "";
+  background-image: repeating-linear-gradient(0deg, transparent 0 6px, #fff2 6px 7px);
+  mix-blend-mode: screen;
+  opacity: .6;
+}
+.holo-card[data-effect="collectors"] .holo-card__shine::after {
+  content: "";
+  background: radial-gradient(ellipse at var(--pointer-x) var(--pointer-y), #fff9 0, #dceeff32 18%, transparent 52%);
+  mix-blend-mode: color-dodge;
+  opacity: .82;
+}
+
+/* Ghost-style foil: silver the card art, then reveal a faint spectral coating at tilt. */
+.holo-card[data-effect="ghost"] img.holo-card__image {
+  filter: grayscale(.82) brightness(1.08) contrast(1.12);
+}
+.holo-card[data-effect="ghost"] .holo-card__shine {
+  background-image:
+    linear-gradient(108deg, #d8e3ef24 0%, #fff9 36%, #b4c4d836 48%, #fff8 61%, #dce6f22b 100%),
+    repeating-linear-gradient(135deg, #eaf5ff16 0 2px, transparent 2px 11px),
+    radial-gradient(ellipse at var(--pointer-x) var(--pointer-y), #fff9, transparent 58%);
+  background-size: 260% 180%, 100% 100%, cover;
+  background-position: calc(((50% - var(--background-x)) * 1.1) + 50%) center, center, center;
+  background-blend-mode: screen, overlay, normal;
+  filter: brightness(calc(.78 * var(--hc-brightness))) contrast(calc(1.6 * var(--hc-contrast))) saturate(calc(.62 * var(--hc-saturate)));
+  mix-blend-mode: screen;
+  opacity: calc(var(--card-opacity) * .78 * var(--hc-shine-opacity));
+}
+.holo-card[data-effect="ghost"] .holo-card__shine::before {
+  content: "";
+  background-image: var(--grain), repeating-linear-gradient(90deg, #fff2 0 1px, transparent 1px 5px);
+  background-blend-mode: screen;
+  opacity: .28;
+}
+.holo-card[data-effect="ghost"] .holo-card__shine::after {
+  content: "";
+  background: radial-gradient(ellipse at var(--pointer-x) var(--pointer-y), #fff 0, #d7ecff56 14%, transparent 48%);
+  mix-blend-mode: color-dodge;
+  opacity: .74;
+}
+
+/* Anniversary-style gold: fine warm foil and small stars, without a large gold wash. */
+.holo-card[data-effect="qcsr"] .holo-card__shine {
+  background-image:
+    repeating-linear-gradient(calc(var(--angle) + var(--tilt-y) * .35deg), #fff2 0 1px, transparent 1px 7px),
+    linear-gradient(112deg, #98652622 0%, #fff0c35d 30%, #b17b2c30 46%, #fff6d35c 58%, #8a5e2d20 100%),
+    radial-gradient(ellipse at var(--pointer-x) var(--pointer-y), #fff8, transparent 52%);
+  background-size: 100% 100%, 260% 180%, cover;
+  background-position: center, calc(((50% - var(--background-x)) * 1.0) + 50%) center, center;
+  background-blend-mode: overlay, screen, normal;
+  filter: brightness(calc(.78 * var(--hc-brightness))) contrast(calc(1.8 * var(--hc-contrast))) saturate(calc(.82 * var(--hc-saturate)));
+  mix-blend-mode: color-dodge;
+  opacity: calc(var(--card-opacity) * .86 * var(--hc-shine-opacity));
+}
+.holo-card[data-effect="qcsr"] .holo-card__shine::before {
+  content: "";
+  background-image:
+    var(--glitter),
+    radial-gradient(2px 2px at 15% 23%, #fff6d8 55%, transparent 75%),
+    radial-gradient(1.7px 1.7px at 58% 63%, #fff 55%, transparent 75%),
+    radial-gradient(2px 2px at 84% 34%, #ffe8ad 55%, transparent 75%);
+  background-size: var(--glittersize) var(--glittersize), cover, cover, cover;
+  mix-blend-mode: screen;
+  filter: brightness(1.25) contrast(1.25);
+  opacity: calc(.18 + var(--pointer-from-center) * .42);
+}
+.holo-card[data-effect="qcsr"] .holo-card__shine::after {
+  content: "";
+  background: radial-gradient(ellipse at var(--pointer-x) var(--pointer-y), #fffbdc 0, #ffd88155 15%, transparent 52%);
+  mix-blend-mode: color-dodge;
+  opacity: .78;
+}
+
+/* HR: an angle-dependent, broad spectral reflection with a faint interference grain. */
+.holo-card[data-effect="ygo_hr_classic"] img.holo-card__image { filter: grayscale(.8) brightness(1.1) contrast(.96); }
+.holo-card[data-effect="ygo_hr_classic"] { --hr-base: rgba(236,244,255,.32); --hr-strength: .55; }
+.holo-card[data-effect="ygo_hr_color"] { --hr-base: rgba(211,235,255,.12); --hr-strength: .85; }
+.holo-card:is([data-effect="ygo_hr_classic"], [data-effect="ygo_hr_color"]) .holo-card__shine {
+  background-image:
+    linear-gradient(calc(var(--angle) + var(--tilt-x) * .5deg), transparent 5%, #c7f5ff5c 24%, #c6bbff70 39%, #fff5d874 51%, #ffb9d260 63%, #bbf6e85c 76%, transparent 95%),
+    radial-gradient(ellipse at var(--pointer-x) var(--pointer-y), #ffffffa0 0%, var(--hr-base) 26%, transparent 68%),
+    repeating-linear-gradient(90deg, #ffffff25 0 1px, transparent 1px 5px);
+  background-size: 240% 220%, cover, 100% 100%;
+  background-position: calc(((50% - var(--background-x)) * 1.8) + 50%) calc(((50% - var(--background-y)) * 1.8) + 50%), center, center;
+  background-blend-mode: screen, screen;
+  filter: brightness(calc(.9 * var(--hc-brightness))) contrast(calc(1.15 * var(--hc-contrast))) saturate(calc(var(--hr-strength) * var(--hc-saturate)));
+  mix-blend-mode: screen;
+  opacity: calc(var(--card-opacity) * .85 * var(--hc-shine-opacity));
+}
+.holo-card:is([data-effect="ygo_hr_classic"], [data-effect="ygo_hr_color"]) .holo-card__shine::before {
+  content: "";
+  background: linear-gradient(115deg, transparent 18%, #ffffff55 35%, #cbdcff22 48%, #ffffff77 58%, transparent 78%);
+  background-size: 240% 180%;
+  background-position: calc(((50% - var(--background-x)) * 2) + 50%) center;
+  mix-blend-mode: screen;
+  opacity: .8;
+}
+
+.foil-material .holo-card__front {
+  position: relative;
+  container-type: inline-size;
+  background: #202029;
+}
+
+.foil-material :is(.holo-card__shine, .holo-card__glare) {
+  display: none;
+}
+
+.focus-stage .foil-material .holo-card__rotator {
+  touch-action: pan-y;
+}
+
+/* Game glitter: tighten the pointer spotlight cone and enhance rainbow iridescence. */
+.holo-card[data-effect="glitter"] .holo-card__shine {
+  background-image:
+    var(--glitter), var(--glitter),
+    radial-gradient(
+      farthest-corner circle at var(--pointer-x) var(--pointer-y),
+      hsla(0, 0%, 18%, .4) 0%,
+      hsla(0, 0%, 82%, .24) 24%,
+      hsla(0, 0%, 95%, .78) 46%,
+      hsla(0, 0%, 95%, 0) 68%
+    );
+  background-size:
+    180px 180px,
+    247px 247px,
+    cover;
+  -webkit-mask-image: radial-gradient(ellipse 52% 44% at var(--pointer-x) var(--pointer-y), #000 0%, #000c 36%, transparent 78%);
+  mask-image: radial-gradient(ellipse 52% 44% at var(--pointer-x) var(--pointer-y), #000 0%, #000c 36%, transparent 78%);
+}
+
+.holo-card[data-effect="glitter"] .holo-card__shine::before {
+  background-image:
+    var(--foil),
+    radial-gradient(
+      farthest-corner circle at var(--pointer-x) var(--pointer-y),
+      hsla(50, 20%, 90%, .56) 0%,
+      rgba(207, 194, 211, .34) 24%,
+      rgba(181, 139, 164, .16) 54%,
+      rgba(0, 0, 0, 0) 74%
+    );
+  background-blend-mode: soft-light;
+  opacity: .38;
+}
+
+.holo-card[data-effect="glitter"] .holo-card__shine::after {
+  background-size: 260% 260%;
+  filter: brightness(calc(1.05 - (var(--pointer-from-center) * 0.25))) contrast(1.3) saturate(1.7);
+  mix-blend-mode: color-dodge;
+  opacity: 0.72;
+  -webkit-mask-image: radial-gradient(ellipse 52% 44% at var(--pointer-x) var(--pointer-y), #000 0%, #000b 36%, transparent 78%) !important;
+  mask-image: radial-gradient(ellipse 52% 44% at var(--pointer-x) var(--pointer-y), #000 0%, #000b 36%, transparent 78%) !important;
+}
+
+.holo-card[data-effect="glitter"]:not(.holo-card--masked) .holo-card__glare,
+.holo-card--masked[data-effect="glitter"] .holo-card__glare {
+  background-image: radial-gradient(
+    farthest-corner circle at var(--pointer-x) var(--pointer-y),
+    hsla(0, 0%, 100%, .54) 0%,
+    hsla(0, 0%, 100%, .36) 22%,
+    hsla(0, 0%, 100%, .12) 48%,
+    hsla(0, 0%, 100%, 0) 72%
+  );
+  filter: brightness(.96) contrast(1.06);
+}
+
+.foil-study-cosmos-sparkles {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  object-fit: fill;
+  z-index: 4;
+  transform: translateZ(1.46px);
+  opacity: .78;
+  mix-blend-mode: screen;
+  pointer-events: none;
+}
+
+.foil-material .foil-material__surface {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  pointer-events: none;
+  z-index: 3;
+  transform: translateZ(1px);
+  opacity: var(--hc-shine-opacity);
+  filter: brightness(var(--hc-brightness)) contrast(var(--hc-contrast)) saturate(var(--hc-saturate));
+}
+
+.foil-material:is(.foil-material--chip-rkc, .foil-material--dtc-squares, .foil-material--dot-blocks) .foil-material__surface {
+  mix-blend-mode: hard-light;
+  filter: brightness(var(--hc-brightness)) contrast(calc(1.06 * var(--hc-contrast))) saturate(calc(1.25 * var(--hc-saturate)));
+}
+
+/* Diagonal Shard: Illustration Rare rainbow + grain strictly inside the 2 canvas bands (zero corner wash) */
+.foil-material.foil-material--diagonal-shard .holo-card__glare {
+  display: block;
+  z-index: 4;
+  background-image: radial-gradient(
+    farthest-corner circle at var(--pointer-x) var(--pointer-y),
+    hsl(0, 0%, 100%) 0%,
+    hsla(0, 0%, 100%, 0.20) 38%,
+    hsl(0, 0%, 0%) 100%
+  );
+  mix-blend-mode: overlay;
+  filter: brightness(.93) contrast(1.16);
+  opacity: calc(var(--card-opacity) * 0.34);
+}
+
+.foil-material--diagonal-shard .foil-material__surface {
+  z-index: 3;
+  transform: translateZ(1.25px);
+  mix-blend-mode: screen;
+  opacity: calc(var(--hc-shine-opacity) * 0.94);
+  filter: brightness(calc(.98 * var(--hc-brightness))) contrast(calc(1.16 * var(--hc-contrast))) saturate(calc(1.32 * var(--hc-saturate)));
+}
+
+.foil-material--ghost-white .foil-material__surface {
+  z-index: 3;
+  transform: translateZ(1.25px);
+  mix-blend-mode: screen;
+  filter: brightness(calc(1.02 * var(--hc-brightness))) contrast(calc(1.12 * var(--hc-contrast))) saturate(calc(1.20 * var(--hc-saturate)));
+}
+
+.foil-material--ghost-white img.holo-card__image:not(.foil-material__ghost-art) {
+  filter: grayscale(.95) contrast(1.15) brightness(1.06) sepia(.08) hue-rotate(188deg) saturate(.36);
+}
+
+.foil-material--ghost-white .foil-material__ghost-art {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  object-fit: var(--imgsize);
+  transform: translateZ(.6px);
+  opacity: calc(.14 + var(--pointer-from-center) * .76);
+  filter: saturate(1.18) contrast(1.06);
+  -webkit-mask-image:
+    radial-gradient(ellipse 54% 64% at var(--pointer-x) var(--pointer-y), #000 0%, #000e 24%, #0007 48%, transparent 78%),
+    linear-gradient(122deg, transparent 22%, #0009 45%, #000e 50%, #0009 55%, transparent 78%);
+  mask-image:
+    radial-gradient(ellipse 54% 64% at var(--pointer-x) var(--pointer-y), #000 0%, #000e 24%, #0007 48%, transparent 78%),
+    linear-gradient(122deg, transparent 22%, #0009 45%, #000e 50%, #0009 55%, transparent 78%);
+  -webkit-mask-size: 100% 100%, 240% 240%;
+  mask-size: 100% 100%, 240% 240%;
+  -webkit-mask-position: center, calc(50% + var(--pointer-dx) * 42%) calc(50% + var(--pointer-dy) * 32%);
+  mask-position: center, calc(50% + var(--pointer-dx) * 42%) calc(50% + var(--pointer-dy) * 32%);
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  pointer-events: none;
+}
+
+.foil-material--ghost-white .holo-card__front::after {
+  border: 1px solid rgba(226, 240, 255, .56);
+  box-shadow: inset 0 0 0 1px rgba(176, 210, 245, .25), inset 0 0 18px rgba(215, 236, 255, .16);
+}
+
+.foil-material .holo-card__front::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  border: 1px solid #ddd4cd54;
+  border-radius: inherit;
+  pointer-events: none;
+  box-shadow: inset 0 0 0 1px #16161b66;
+}
+
+.foil-material:is(.foil-material--flat, .foil-material--silver-text) .holo-card__front::after {
+  display: none;
+}
+
+.foil-material.foil-material--silver-text .holo-card__shine {
+  background-image:
+    linear-gradient(112deg, transparent 22%, rgba(235, 246, 255, .28) 44%, rgba(255, 255, 255, .58) 50%, rgba(210, 232, 252, .24) 56%, transparent 78%),
+    radial-gradient(ellipse at var(--pointer-x) var(--pointer-y), rgba(255, 255, 255, .42), transparent 56%);
+  background-size: 220% 220%, cover;
+  background-position: calc(((50% - var(--background-x)) * 1.1) + 50%) calc(((50% - var(--background-y)) * 1.1) + 50%), center;
+  mix-blend-mode: screen;
+  opacity: calc(var(--card-opacity) * .68 * var(--hc-shine-opacity));
+}
+
+.foil-material--ultimate-relief .holo-card__front::after {
+  border: 1px solid #d8b977a8;
+  box-shadow: inset 0 0 0 1px #211912ba, inset 0 0 0 3px #f4d99146, inset 0 0 0 4px #fff7;
+}
+
+.foil-material--flat.holo-card:not(.holo-card--interactive):hover {
+  --rotate-x: 0deg;
+  --rotate-y: 0deg;
+  --translate-y: 0px;
+  --card-scale: 1;
+}
+
+/* Result cards show their name before the interactive foil attaches. */
+.foil-material, :where(#personCard, .preview-card) {
+  --foil-type-shadow: #626c79;
+  --foil-type-metal: #a9b4c1;
+  --foil-type-light: #fbfdff;
+  --foil-label-gloss: linear-gradient(109deg,
+    var(--foil-type-shadow) 8%, var(--foil-type-metal) 31%, var(--foil-type-light) 42%,
+    var(--foil-type-light) 44%, var(--foil-type-shadow) 52%, var(--foil-type-metal) 66%, var(--foil-type-shadow) 91%);
+  --foil-label-position: calc(50% + var(--pointer-dx) * 38% + var(--pointer-dy) * 14%);
+}
+
+.foil-material :is(.foil-material__title, .foil-material__logo, .foil-material__emblem) {
+  position: absolute;
+  display: block;
+  width: max-content;
+  height: auto;
+  aspect-ratio: auto;
+  border-radius: 0;
+  z-index: 5;
+  transform: translateZ(2px);
+  pointer-events: none;
+}
+
+.foil-material .foil-material__title {
+  top: 2%;
+  left: 5.4%;
+  font: 900 clamp(8px, 6.6cqw, 23px)/1 "Arial Black", Arial, sans-serif;
+  letter-spacing: .14em;
+  color: #e5e6eb;
+}
+
+.foil-material .foil-material__logo {
+  top: 2.85%;
+  right: 14.5%;
+  font: 900 clamp(5px, 3.25cqw, 13px)/1 "Arial Black", Arial, sans-serif;
+  letter-spacing: .15em;
+  color: #cbcdd5;
+}
+
+.foil-material .foil-material__emblem {
+  top: 1.75%;
+  right: 5.05%;
+  width: 7%;
+  height: 4.8%;
+  background: #caced9;
+  /* Alpha mask from logo/nikke-squad-icons/icn_counters.webp for HTTP and file previews. */
+  mask: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADgAAAAtCAQAAABRlGC9AAAFOElEQVR42rWYa4hc5R3Gf+97ZnI1WZukSVppMGmJbkWqeOnGSsJSaZQWIi0sVKKSUFK0F0qL+VCFfAjYgr1BLSUKbVVigmiwGPrBS9RWGtI21gRrEjcYSEiIccmlu93s7sw5v36YM2dnN+lmztS8h2XnZeY/z/v8r887QTpYAQl0ZBo7MSLhus7gOgGMwApe4vMdHtdyTzAa/aP6lBgta18aMBHXWLPuqKvy/WUEDEav8G21pu6yajRcTsAofl9N87/7ynMsxy+4xBNmBeAhFxjKRTKWrL4f8qncKpKynAdLl0cpd97ooJlZzi8zc8Dl5bK1jDujz6t1x1dd/cPlAUzEr1k3NVMzd3nezMzMEVeWgSxTDrvV1FR91/nuKHZ/dpqh3fJon98Dappn6L3irQ6a5ZDr2y+PduN3lR8UX/+a003ExwuOB53XLsd28/Oxgt+Iq8SKuMRjxSE2tRvH9uCu90zhzmZWRvGh/BiZA36uPch20gWf1TxDTxVfHIx2uVdNrRXTI/y/gIl4p2OmedU93MIjinebFq7+cjupc+l0qfqmqWOOmXrAKyf0zmjFl9Qxx8x83eTSqXNpft9r6SzrJ8Upij3WivcfuDTHSt6WG008w5adpFzBDbzFMBnTOcRWIqEQGhkZCX9jE70MAzO5hlmM5hIr5kIry1UQjdfBqedDLExaVY0lZkSA1k8HA1JlLb30s43DwEy+xa3s43ecBm5gA4+RsZHneYOr+SyvAt9mMZtJ+DELGWMGv6CfNXyFSORn9HMT66gwzFb2EpF1rOYZ/tRIDPylelq9X5zuVvUjdZefENepq7xN3Sj2+G8fEXd6yqozfM66+i9vMfgbdY+v+gXxHvVdz3jYheJqz/mGe1wkEVnOd9jJTdzIduBm7uEJutlML3cBdVICKSkjwAgVNvMMszhDhRH62MZJbucfyBB19vAmg0CNlOfYzTK6gAXM5a+s50NCBOZT5S2O8A6jwCJgNwO8hswHEgKDDBGoAJE6B1hLL0MkeUSTPNkiCavpYx4QiTzCXWzhCAk7+Dk/4EkWYAU4SD8PEbmKJ9nHO5xlE12sJeXvwEdE7mWQyAAgc/gJI/yeOXkqVJmWQ1cJ/IrjHM2T5bdsYJA6kSX8k1+zkW7+0ohhr4fVUe8Xsc+T6jkfNDFxjts8b81XXCxe55D3iXe43StFfNqjdon4qOc944C3m9jnqL1u8ZzLxJUe96w77TIEG+JoHtdykiP5qefzGY5yurhJXEuVg4wAM+jmKGdJmUWNGrCU2bxHBnyaRQwReB+o0M0RIt30cxpYzDW8zSChUYexpdYCgblcT5XZ1JnGAd5vUW3jtZhdRNPN5kukzCSQsJ8PJrzX/D/hztBsV08Uzeq8PYYJCrv5anwfi7670PcKy/12mVjJPxebdhebfrc5YpZPv5+WEEhR/Lp162bW1R9drLNeaDTNl4vp1++iEoANL72YC4/M4y69UJdfOB2+2SKWvlvySpaIX3S48M+WCzlOnn5d7i+k0V7n5L5v/2mKq7qZqcPePBlycgw2Fiol86sd3P+CuNQTmnPcaTLRR61wwWWeMstDvr30vbjhjUrLsVNT+yYee3weBmQLG8jy0bmXY1TzmgtTzrvGM76vMZcVBCAjso+VDLVM0JZw9/if/O7w8a00H2txMsNI4AXWkJLkZ5Es7xChg99xmjYZkROs4FjRmwp+38hLtrNnao6Pj3NslsMnPeTlW8P2NCErOc3Aw6T5IP1fF+Wpr9FTiajAh00pFTr8Bavj9V/gIcnDVFH0FQAAAABJRU5ErkJggg==") center / contain no-repeat;
+}
+
+.foil-material:is(.foil-material--silver-text, .foil-material--silver-shard,
+  .foil-material--diagonal-shard, .foil-material--gold-flash, .foil-material--gold-shards,
+  .foil-material--ultimate-relief, .foil-material--ghost-white, .foil-material--red-shards) .foil-material__title,
+.foil-material--silver-text .foil-material__logo {
+  color: transparent;
+  background-image: var(--foil-label-gloss);
+  background-size: 195% 100%;
+  background-position: var(--foil-label-position) 50%;
+  background-clip: text;
+}
+
+.foil-material--silver-text .foil-material__emblem {
+  background-image: var(--foil-label-gloss);
+  background-size: 195% 100%;
+  background-position: var(--foil-label-position) 50%;
+}
+
+.foil-material:is(.foil-material--gold-flash, .foil-material--gold-shards, .foil-material--ultimate-relief),
+#personCard.finish-foil_gold_flash {
+  --foil-type-shadow: #a07a3d;
+  --foil-type-metal: #dcb462;
+  --foil-type-light: #fff1bf;
+}
+
+.foil-material--red-shards {
+  --foil-type-shadow: #9b2c50;
+  --foil-type-metal: #e85f78;
+  --foil-type-light: #ffe3ea;
+}
+
+.foil-material.foil-material--silver-shard .foil-material__title {
+  background-image:
+    radial-gradient(ellipse at 32% 25%, #fff 0 15%, transparent 29%),
+    radial-gradient(ellipse at 68% 61%, #273642 0 17%, transparent 34%),
+    var(--foil-label-gloss);
+  background-size: 3px 3.4px, 3px 3.4px, 195% 100%;
+  background-position: center, center, var(--foil-label-position) 50%;
+  background-blend-mode: overlay, multiply, normal;
+}
+
+/* YGO AI Card Creator reference: locally generated foil previews, not its third-party textures. */
+.foil-material:is(.foil-material--ygo-ur, .foil-material--ygo-ser, .foil-material--ygo-pser,
+  .foil-material--ygo-ghost, .foil-material--ygo-utr) .foil-material__title {
+  color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+  background-size: 190% 100%;
+  background-position: var(--foil-label-position) 50%;
+  text-shadow: 2px 3px 4px #0009;
+}
+
+.foil-material--ygo-ur .foil-material__title,
+.foil-material--ygo-utr .foil-material__title {
+  background-image: linear-gradient(180deg, #fff6b0 0%, #ffd54f 20%, #d48806 45%,
+    #fff9c4 70%, #f59e0b 85%, #b45309 100%);
+}
+
+.foil-material--ygo-ser .foil-material__title,
+.foil-material--ygo-pser .foil-material__title,
+.foil-material--ygo-ghost .foil-material__title {
+  background-image: linear-gradient(180deg, #fff 0%, #e2e8f0 25%, #94a3b8 50%,
+    #fff 75%, #64748b 100%);
+}
+
+.foil-material--ygo-ser, #personCard.finish-foil_ygo_ser {
+  --foil-type-shadow: #526273;
+  --foil-type-metal: #a5c2d3;
+  --foil-type-light: #f8fdff;
+}
+
+.foil-material--ygo-pser, #personCard.finish-foil_ygo_pser {
+  --foil-type-shadow: #565b83;
+  --foil-type-metal: #b2a8dc;
+  --foil-type-light: #fff4dc;
+}
+
+.foil-material--ygo-ghost, #personCard.finish-foil_ygo_ghost {
+  --foil-type-shadow: #536a80;
+  --foil-type-metal: #adc8df;
+  --foil-type-light: #ffffff;
+}
+
+.foil-material--ygo-utr {
+  --foil-type-shadow: #72511d;
+  --foil-type-metal: #d2a952;
+  --foil-type-light: #fff0bb;
+}
+
+/* Harmonized metallic text palettes for Classes V, IV, and III. */
+.foil-material--ghost-white, :is(#personCard, .preview-card).finish-foil_ghost_white {
+  --foil-type-shadow: #7d8fa6;
+  --foil-type-metal: #cedbea;
+  --foil-type-light: #ffffff;
+}
+
+.foil-material--diagonal-shard, :is(#personCard, .preview-card).finish-foil_diagonal_shard {
+  --foil-type-shadow: #5c7e96;
+  --foil-type-metal: #b7deec;
+  --foil-type-light: #f7feff;
+}
+
+:is(#personCard, .preview-card).finish-pokemon_swsh_v_star {
+  --foil-type-shadow: #74829c;
+  --foil-type-metal: #ccd8ee;
+  --foil-type-light: #ffffff;
+}
+
+:is(#personCard, .preview-card).finish-pokemon_p151_hyper_rare {
+  --foil-type-shadow: #a07a3d;
+  --foil-type-metal: #e2bc67;
+  --foil-type-light: #fff3c4;
+}
+
+:is(#personCard, .preview-card).finish-pokemon_swsh_shiny_v {
+  --foil-type-shadow: #6f7791;
+  --foil-type-metal: #c3cce3;
+  --foil-type-light: #fafcff;
+}
+
+:is(#personCard, .preview-card).finish-pokemon_swsh_rainbow_holo {
+  --foil-type-shadow: #848da1;
+  --foil-type-metal: #d8e0ee;
+  --foil-type-light: #ffffff;
+}
+
+:is(#personCard, .preview-card).finish-pokemon_p151_illustration_rare {
+  --foil-type-shadow: #6c788a;
+  --foil-type-metal: #b9c6d6;
+  --foil-type-light: #f8fbff;
+}
+
+:is(#personCard, .preview-card).finish-pokemon_swsh_trainer_gallery_holo {
+  --foil-type-shadow: #9c8456;
+  --foil-type-metal: #dec896;
+  --foil-type-light: #fff8df;
+}
+
+:is(#personCard, .preview-card).finish-glitter {
+  --foil-type-shadow: #747b8e;
+  --foil-type-metal: #c6cde0;
+  --foil-type-light: #ffffff;
+}
+
+/* 斜碎 · 扫光分支 A–D：画布层叠加（颗粒与彩带仅来自 canvas） */
+.foil-material[class*="foil-material--diagonal-shard-"] .holo-card__glare {
+  display: block;
+  z-index: 4;
+  background-image: radial-gradient(farthest-corner circle at var(--pointer-x) var(--pointer-y), hsl(0, 0%, 100%) 0%, hsla(0, 0%, 100%, 0.20) 38%, hsl(0, 0%, 0%) 100%);
+  mix-blend-mode: overlay;
+  filter: brightness(.93) contrast(1.16);
+  opacity: calc(var(--card-opacity) * 0.24);
+}
+.foil-material[class*="foil-material--diagonal-shard-"] .foil-material__surface {
+  z-index: 3;
+  transform: translateZ(1.25px);
+  mix-blend-mode: screen;
+  opacity: calc(var(--hc-shine-opacity) * 0.98);
+  filter: brightness(var(--hc-brightness)) contrast(calc(1.1 * var(--hc-contrast))) saturate(calc(1.2 * var(--hc-saturate)));
+}
+
+/* 斜碎 · C 白底立绘叠加：白底 -> 斜碎 C 闪膜 -> 透明立绘 */
+.foil-material.foil-material--diagonal-shard-c-white .holo-card__front {
+  background: #ffffff;
+}
+.foil-material.foil-material--diagonal-shard-c-white .holo-card__image {
+  opacity: 0;
+}
+.foil-material.foil-material--diagonal-shard-c-white .foil-material__surface {
+  mix-blend-mode: normal;
+  opacity: calc(var(--hc-shine-opacity) * 0.96);
+  filter: brightness(var(--hc-brightness)) contrast(calc(1.06 * var(--hc-contrast))) saturate(calc(1.18 * var(--hc-saturate)));
+}
+.foil-material.foil-material--diagonal-shard-c-white .holo-card__glare {
+  display: none;
+}
+.foil-material.foil-material--diagonal-shard-c-white .foil-material__cutout {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 10%;
+  z-index: 5;
+  pointer-events: none;
+  transform: translateZ(2px);
+}
+.foil-material.foil-material--diagonal-shard-c-white :is(.foil-material__title, .foil-material__logo, .foil-material__emblem) {
+  z-index: 6;
+  color: #364272;
+  text-shadow: 0 1px 4px rgba(255, 255, 255, 0.92);
+}

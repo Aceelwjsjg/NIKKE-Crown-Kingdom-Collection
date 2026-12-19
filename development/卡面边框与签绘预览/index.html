@@ -1,0 +1,832 @@
+<!doctype html>
+<html lang="zh-CN" data-asset-root="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>卡面稀有度边框与角色最高等级签绘 · 美术方案对比预览</title>
+<link rel="stylesheet" href="../../prototype/style.css">
+<style>
+  /* Override game viewport lock for scrollable design review gallery */
+  html, body {
+    height: auto !important;
+    overflow: auto !important;
+    overflow-x: hidden !important;
+    background: radial-gradient(ellipse at 18% 0%, #1b2538 0%, transparent 40%),
+                radial-gradient(ellipse at 85% 16%, #1f1932 0%, transparent 35%),
+                #080c14 !important;
+    color: #eef2f7;
+    font-family: Archive, system-ui, "PingFang SC", "Microsoft YaHei", sans-serif;
+  }
+  body::before, body::after { display: none !important; }
+  .page-wrap {
+    width: min(1440px, 100% - 48px);
+    margin: 0 auto;
+    padding: 36px 0 72px;
+  }
+  .hero {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 20px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid rgba(255,255,255,.1);
+  }
+  .hero-kicker {
+    font: 700 11px/1 "Courier New", monospace;
+    letter-spacing: .24em;
+    color: #e0c182;
+    margin-bottom: 10px;
+  }
+  .hero h1 {
+    margin: 0;
+    font-size: clamp(24px, 3.2vw, 36px);
+    font-weight: 800;
+    letter-spacing: .04em;
+    background: none;
+    color: #f6f8fc;
+    filter: none;
+    text-indent: 0;
+  }
+  .hero p {
+    margin: 8px 0 0;
+    max-width: 780px;
+    font-size: 13px;
+    line-height: 1.7;
+    color: #9ba8be;
+  }
+  .section {
+    margin-top: 38px;
+    padding: 24px;
+    border-radius: 18px;
+    border: 1px solid rgba(255,255,255,.09);
+    background: rgba(13, 19, 32, .72);
+  }
+  .sec-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid rgba(255,255,255,.08);
+  }
+  .sec-head h2 {
+    margin: 0;
+    font-size: 19px;
+    font-weight: 780;
+    letter-spacing: .06em;
+    color: #f6efe2;
+  }
+  .sec-head span {
+    font-size: 12px;
+    color: #93a2ba;
+  }
+  .sub-label {
+    margin: 22px 0 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 12.5px;
+    font-weight: 700;
+    letter-spacing: .08em;
+    color: #d7c08e;
+  }
+  .sub-label::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(90deg, rgba(224,193,130,.32), transparent);
+  }
+  .toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 14px;
+    align-items: center;
+    padding: 12px 14px;
+    margin-bottom: 18px;
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,.1);
+    background: rgba(8, 12, 22, .75);
+    font-size: 12px;
+  }
+  .toolbar label {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: #b7c4d9;
+  }
+  .toolbar select, .toolbar button {
+    height: 32px;
+    padding: 0 10px;
+    border-radius: 7px;
+    border: 1px solid rgba(255,255,255,.16);
+    background: #141d31;
+    color: #eef2f8;
+    font: inherit;
+    font-size: 12px;
+  }
+  .toolbar button { cursor: pointer; }
+  .toolbar button.active {
+    border-color: rgba(224,193,130,.75);
+    background: rgba(224,193,130,.18);
+    color: #ffe8b3;
+  }
+  .grid-5 {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 18px;
+  }
+  .grid-4 {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+  }
+  .grid-6 {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 16px;
+  }
+  @media (max-width: 1100px) {
+    .grid-5, .grid-6 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 640px) {
+    .grid-5, .grid-4, .grid-6 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  .card-slot {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+  }
+  .slot-cap {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px;
+    font-size: 11px;
+    line-height: 1.35;
+    color: #9fb0c8;
+  }
+  .slot-cap b {
+    color: #f3f6fb;
+    font-weight: 700;
+  }
+  .slot-cap code {
+    font-family: "Courier New", monospace;
+    font-size: 10px;
+    color: #e0c182;
+  }
+  .preview-card {
+    width: 100%;
+    cursor: pointer;
+    box-shadow: 0 18px 34px -16px rgba(0,0,0,.88);
+  }
+  .preview-card .card-body {
+    transition: transform .16s ease-out;
+  }
+  /* Alternative Border Scheme B for direct side-by-side comparison */
+  .scheme-b .preview-card.N {
+    --card-metal: linear-gradient(155deg, #1b1d22 0%, #111317 55%, #181a1f 100%);
+    --frame-texture: radial-gradient(circle at 20% 20%, rgba(255,255,255,.03) 0 1px, transparent 1.2px) 0 0/6px 6px;
+    --frame-bevel: inset 0 0 0 1px rgba(255,255,255,.08), inset 0 0 0 2.5px rgba(0,0,0,.65);
+    --face-border: rgba(255,255,255,.09);
+  }
+  .scheme-b .preview-card.R {
+    --card-metal: linear-gradient(134deg, #647182 0%, #2f3844 28%, #778598 52%, #262e38 78%, #546070 100%);
+    --frame-bevel: inset 0 0 0 1px rgba(190,212,235,.42), inset 0 0 0 2.5px rgba(18,24,32,.62);
+  }
+  .scheme-b .preview-card.SR {
+    --card-metal: linear-gradient(130deg, #dde5ef 0%, #8f9cad 22%, #f4f8fc 48%, #758294 70%, #e7eef6 100%);
+    --frame-bevel: inset 0 0 0 1px rgba(255,255,255,.82), inset 0 0 0 2.5px rgba(68,80,96,.42);
+  }
+  .scheme-b .preview-card.SSR {
+    --card-metal: linear-gradient(130deg, #f6e4b4 0%, #b88c3e 24%, #fff3cc 48%, #7d571e 70%, #f4dfa6 100%);
+    --frame-bevel: inset 0 0 0 1px rgba(255,246,210,.88), inset 0 0 0 2.5px rgba(88,58,14,.46);
+  }
+  .scheme-b .preview-card.UR {
+    --card-metal: linear-gradient(126deg, #ffffff 0%, #c8d2e2 20%, #e5e8f6 38%, #98a9c0 54%, #f7f4eb 72%, #c9dff0 88%, #ffffff 100%);
+    --frame-bevel: inset 0 0 0 1px #ffffff, inset 0 0 0 2.8px rgba(96,112,136,.44), inset 0 0 0 4.2px rgba(235,244,255,.72);
+  }
+  /* UR Blue-White Metal / Gemstone Variants for comparison */
+  .preview-card.UR.ur-gem-sapphire {
+    --card-metal: linear-gradient(130deg, #f3f8ff 0%, #9ec2ea 20%, #e6f2ff 38%, #527db5 56%, #d9ecff 74%, #82aedf 88%, #f8fbff 100%);
+    --frame-texture: repeating-linear-gradient(126deg, rgba(255,255,255,.12) 0 1px, rgba(36,72,126,.09) 1px 3px), radial-gradient(ellipse at 18% 14%, rgba(168,214,255,.36), transparent 48%), radial-gradient(ellipse at 82% 86%, rgba(114,174,242,.28), transparent 50%);
+    --frame-sheen: linear-gradient(114deg, transparent 26%, rgba(255,255,255,.58) 46%, rgba(162,216,255,.36) 52%, rgba(220,242,255,.34) 58%, transparent 74%);
+    --frame-bevel: inset 0 0 0 1px rgba(245,250,255,.96), inset 0 0 0 2.4px rgba(38,68,116,.58), inset 0 0 0 3.8px rgba(176,216,255,.72), inset 0 0 0 5px rgba(72,118,176,.28);
+    --face-border: rgba(212,234,255,.9);
+    --face-ring: inset 0 0 0 1px rgba(232,244,255,.76), inset 0 0 18px rgba(18,44,82,.36);
+  }
+  .preview-card.UR.ur-gem-cobalt {
+    --card-metal: linear-gradient(132deg, #edf4fc 0%, #6d89ad 19%, #d8e6f7 37%, #2f496e 56%, #b6cde8 75%, #4e6c94 89%, #f3f8ff 100%);
+    --frame-texture: repeating-linear-gradient(135deg, rgba(255,255,255,.10) 0 1px, rgba(16,32,58,.14) 1px 2.5px), radial-gradient(ellipse at 22% 18%, rgba(138,188,248,.28), transparent 46%), radial-gradient(ellipse at 80% 84%, rgba(72,126,204,.28), transparent 48%);
+    --frame-sheen: linear-gradient(114deg, transparent 28%, rgba(242,249,255,.56) 46%, rgba(124,186,255,.34) 51%, rgba(255,255,255,.32) 56%, transparent 72%);
+    --frame-bevel: inset 0 0 0 1px rgba(238,246,255,.92), inset 0 0 0 2.5px rgba(20,38,68,.72), inset 0 0 0 3.9px rgba(146,192,246,.64), inset 0 0 0 5px rgba(32,58,98,.38);
+    --face-border: rgba(192,220,252,.84);
+    --face-ring: inset 0 0 0 1px rgba(220,238,255,.68), inset 0 0 18px rgba(10,24,48,.46);
+  }
+  .preview-card.UR.ur-gem-aqua {
+    --card-metal: linear-gradient(128deg, #f6fcff 0%, #a9d6e4 21%, #ebfbff 40%, #689fb4 57%, #dff5fb 75%, #96c8d9 89%, #ffffff 100%);
+    --frame-texture: repeating-linear-gradient(122deg, rgba(255,255,255,.12) 0 1px, rgba(40,94,114,.08) 1px 3px), radial-gradient(ellipse at 20% 16%, rgba(176,244,255,.34), transparent 50%), radial-gradient(ellipse at 84% 84%, rgba(132,222,238,.28), transparent 50%);
+    --frame-sheen: linear-gradient(114deg, transparent 27%, rgba(255,255,255,.58) 46%, rgba(168,246,255,.34) 51%, rgba(218,252,255,.32) 57%, transparent 73%);
+    --frame-bevel: inset 0 0 0 1px rgba(246,254,255,.96), inset 0 0 0 2.4px rgba(42,92,110,.48), inset 0 0 0 3.8px rgba(188,240,250,.72), inset 0 0 0 5px rgba(84,146,166,.26);
+    --face-border: rgba(216,248,255,.90);
+    --face-ring: inset 0 0 0 1px rgba(234,252,255,.74), inset 0 0 18px rgba(16,52,66,.32);
+  }
+  .preview-card.UR.ur-gem-tanzanite {
+    --card-metal: linear-gradient(128deg, #f6f8ff 0%, #b4c2ea 21%, #ebe8fc 40%, #6b76b0 57%, #e4ecff 75%, #9aa8dc 89%, #fbfcff 100%);
+    --frame-texture: repeating-linear-gradient(124deg, rgba(255,255,255,.11) 0 1px, rgba(48,54,108,.09) 1px 3px), radial-gradient(ellipse at 20% 15%, rgba(178,196,255,.34), transparent 50%), radial-gradient(ellipse at 82% 85%, rgba(202,174,255,.28), transparent 50%);
+    --frame-sheen: linear-gradient(114deg, transparent 27%, rgba(255,255,255,.56) 46%, rgba(186,204,255,.34) 51%, rgba(226,196,255,.30) 57%, transparent 73%);
+    --frame-bevel: inset 0 0 0 1px rgba(248,250,255,.96), inset 0 0 0 2.4px rgba(52,58,112,.52), inset 0 0 0 3.8px rgba(202,214,255,.70), inset 0 0 0 5px rgba(96,104,170,.28);
+    --face-border: rgba(224,232,255,.88);
+    --face-ring: inset 0 0 0 1px rgba(238,242,255,.74), inset 0 0 18px rgba(24,28,68,.36);
+  }
+  /* Optional right-edge vertical/angled signature preset for comparison */
+  .preview-card .nikke-card-overlay .nikke-signature.pos-rt {
+    right: clamp(12px, 5cqi, 20px);
+    bottom: 34%;
+    align-items: flex-end;
+    text-align: right;
+    transform: rotate(-16deg);
+    transform-origin: right bottom;
+  }
+  .playground-layout {
+    display: grid;
+    grid-template-columns: 310px minmax(0, 1fr);
+    gap: 24px;
+    align-items: start;
+  }
+  @media (max-width: 820px) {
+    .playground-layout { grid-template-columns: 1fr; }
+  }
+  .playground-meta {
+    font-size: 12.5px;
+    line-height: 1.75;
+    color: #aebcd2;
+  }
+  .playground-meta code {
+    color: #ffe8b3;
+    font-family: "Courier New", monospace;
+    background: rgba(255,255,255,.06);
+    padding: 1px 5px;
+    border-radius: 4px;
+  }
+</style>
+</head>
+<body>
+<div class="page-wrap">
+  <header class="hero">
+    <div>
+      <div class="hero-kicker">ARK CARD ARCHIVE · VISUAL DESIGN REVIEW</div>
+      <h1>卡面稀有度边框材质 &amp; 角色最高等级签绘对比预览</h1>
+      <p>
+        本页直接读取游戏真实卡面数据与 <code>prototype/style.css</code> 样式。包含：① <b>N→R→SR→SSR→UR</b> 五档边框材质过渡（低调高贵路线）与备选对比方案；② 角色卡最高稀有度（普通妮姬 SSR / 朝圣者·超标准·转盘皮肤 UR）的英文艺术字签绘，支持 Seed 个性化与统一方案实时对比；③ 极端卡名排版压力测试。鼠标悬停任意卡片可预览 3D 倾斜与金属反光。
+      </p>
+    </div>
+  </header>
+
+  <!-- Section 1: 5-tier Border Material Progression -->
+  <section class="section" id="secBorders">
+    <div class="sec-head">
+      <h2>一、卡牌边框稀有度材质阶梯（低调高贵升级）</h2>
+      <span>黑卡纸 (N) → 锻铁枪灰 (R) → 拉丝缎面银 (SR) → 香槟鎏金 (SSR) → 典藏珠光白金 (UR)</span>
+    </div>
+
+    <div class="sub-label">方案 A（当前游戏实装）· 同角色五档边框材质对比（拉毗 · Rapi）</div>
+    <div class="grid-5" id="borderRowA"></div>
+
+    <div class="sub-label">方案 B（对比备选）· 更高反差金属拉丝与更深黑卡纸压边</div>
+    <div class="grid-5 scheme-b" id="borderRowB"></div>
+
+    <div class="sub-label">CG 插画卡边框联动（取消统一银灰覆盖，随 SR / SSR / UR 切换边框材质）</div>
+    <div class="grid-6" id="borderRowCG"></div>
+  </section>
+
+  <!-- Section 1B: UR Blue-White Metal / Gemstone Variants -->
+  <section class="section" id="secUrGemVariants">
+    <div class="sec-head">
+      <h2>一B、UR 蓝白色金属 / 宝石边框配色挑选</h2>
+      <span>对比现行珠光白金与 4 款蓝白金属/宝石切面方案（上排：暗调角色签绘；下排：亮调 CG）</span>
+    </div>
+    <div class="grid-5" id="urGemCharRow"></div>
+    <div style="height:14px"></div>
+    <div class="grid-5" id="urGemCgRow"></div>
+  </section>
+
+  <!-- Section 2: Max-Tier Character Signature Cards -->
+  <section class="section" id="secSigned">
+    <div class="sec-head">
+      <h2>二、角色最高等级「签绘」设计总览与方案对比</h2>
+      <span>普通妮姬最高 SSR 触发签绘；朝圣者 / 超标准 / 转盘皮肤最高 UR 触发签绘；CG 卡保持原版</span>
+    </div>
+
+    <div class="sub-label">默认方案（Seed 个性化签绘 · 角色固定笔迹 + 卡面安全区微调）· 10 张代表卡面</div>
+    <div class="grid-5" id="signedShowcaseGrid"></div>
+
+    <div class="sub-label">签绘规则与配色/位置对比（同一张卡对比 Seed vs 统一字体/配色/位置）</div>
+    <div class="grid-5" id="signedComparisonGrid"></div>
+
+    <div class="sub-label">交互式单卡试验台（可选任意角色卡面，实时切换签绘规则并悬停倾斜预览）</div>
+    <div class="toolbar" id="playgroundToolbar">
+      <label>卡面
+        <select id="pgArtSelect"></select>
+      </label>
+      <label>模式
+        <select id="pgModeSelect">
+          <option value="seed">Seed 个性化（当前实装）</option>
+          <option value="unified">全角色统一字体与位置</option>
+        </select>
+      </label>
+      <label>字体
+        <select id="pgFontSelect">
+          <option value="auto">按规则自动</option>
+          <option value="vibes">Great Vibes（古典花体）</option>
+          <option value="allura">Allura（修长手写）</option>
+          <option value="dafoe">Mr Dafoe（潇洒斜体）</option>
+          <option value="windsong">WindSong（时尚艺术签名）</option>
+          <option value="satisfy">Satisfy（干练钢笔）</option>
+        </select>
+      </label>
+      <label>箔墨配色
+        <select id="pgInkSelect">
+          <option value="auto">按等级/Seed 自动</option>
+          <option value="champagne-gold">香槟金箔</option>
+          <option value="rose-gold">玫瑰金箔</option>
+          <option value="platinum-silver">白金冷银</option>
+          <option value="pearl-prism">珠光幻彩白金</option>
+          <option value="element-gold">属性微染鎏金</option>
+        </select>
+      </label>
+      <label>位置
+        <select id="pgPosSelect">
+          <option value="auto">按规则自动</option>
+          <option value="rt">右腰侧斜签（推荐）</option>
+          <option value="br">右下角</option>
+          <option value="bc">中下居中</option>
+          <option value="bl">左下角</option>
+        </select>
+      </label>
+    </div>
+    <div class="playground-layout">
+      <div id="pgCardSlot"></div>
+      <div class="playground-meta" id="pgMeta"></div>
+    </div>
+  </section>
+
+  <!-- Section 3: Extreme Name Length & Bright/Dark Art Stress Test -->
+  <section class="section" id="secEdgeCases">
+    <div class="sec-head">
+      <h2>三、极端卡名与明暗立绘适配检查</h2>
+      <span>单字母（D / K）、超短名（Rei）、冒号副标题（D: Killer Wife / Rapi: Red Hood）、超长名（25-26 字符）</span>
+    </div>
+    <div class="grid-4" id="edgeCaseGrid"></div>
+  </section>
+</div>
+
+<script src="../../prototype/data/cards.js"></script>
+<script>
+(() => {
+  const assetRoot = document.documentElement.dataset.assetRoot || '../../';
+  const DATA = window.NIKKE_CARD_DATA;
+  const characters = (DATA.characters || []).filter(r => r.artwork?.hasLocalArtwork && r.artwork.files?.length);
+  const illustrations = (DATA.illustrations || []).filter(r => r.artwork?.hasLocalArtwork && r.artwork.files?.length);
+  const byCode = new Map([...characters, ...illustrations].map(r => [r.characterCode, r]));
+  const overspec = new Set(DATA.characterRarity?.overspecCharacterCodes || []);
+  const gachaSkins = new Set(DATA.characterRarity?.costumeGachaArtworkIds || []);
+
+  const RARITIES = [
+    { key: 'N', label: '常见' },
+    { key: 'R', label: '稀有' },
+    { key: 'SR', label: '超稀有' },
+    { key: 'SSR', label: '极稀有' },
+    { key: 'UR', label: '至臻' },
+  ];
+  const ELEM_PRES = {
+    Fire: ['fire', '#ff2a2a', 'rgba(255,42,42,.55)'],
+    Water: ['water', '#28a8ff', 'rgba(40,168,255,.55)'],
+    Electronic: ['electric', '#b366ff', 'rgba(179,102,255,.55)'],
+    Wind: ['wind', '#3be08c', 'rgba(59,224,140,.55)'],
+    Iron: ['iron', '#f0a830', 'rgba(240,168,48,.55)'],
+  };
+
+  const safe = v => String(v).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
+  const assetUrl = file => file ? assetRoot + file.split('/').map(encodeURIComponent).join('/') : '';
+  const hexRgb = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
+  const mixHex = (a, b, t) => { const x = hexRgb(a), y = hexRgb(b); return '#' + x.map((v, i) => Math.round(v + (y[i] - v) * t).toString(16).padStart(2, '0')).join(''); };
+  const rgba = (h, a) => { const [r, g, b] = hexRgb(h); return `rgba(${r},${g},${b},${a})`; };
+
+  const randomFor = (id, salt = 0) => {
+    const mix = seed => {
+      let x = Math.imul(seed ^ (seed >>> 16), 0x21f0aaad);
+      x = Math.imul(x ^ (x >>> 15), 0x735a2d97);
+      return x ^ (x >>> 15);
+    };
+    const high = Math.floor(id / 4294967296);
+    let a = mix((id | 0) ^ salt), b = mix(high ^ salt ^ 0x85ebca6b);
+    let c = mix((id | 0) ^ 0x9e3779b9), d = mix(high ^ 0x6d2b79f5);
+    return () => {
+      const value = (a + b + d) | 0;
+      d = (d + 1) | 0;
+      a = b ^ (b >>> 9);
+      b = (c + (c << 3)) | 0;
+      c = (((c << 21) | (c >>> 11)) + value) | 0;
+      return (value >>> 0) / 4294967296;
+    };
+  };
+  function weighted(items, rng) {
+    let value = rng() * items.reduce((s, x) => s + x[0], 0);
+    for (const [w, item] of items) if ((value -= w) < 0) return item;
+    return items.at(-1)[1];
+  }
+  function hashString(text) {
+    let h = 2166136261;
+    const s = String(text || '');
+    for (let i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 16777619);
+    return h >>> 0;
+  }
+
+  const SIGNATURE_FONTS = [
+    { key: 'vibes', family: "'SigVibes',cursive", scale: 1.05, label: 'Great Vibes' },
+    { key: 'allura', family: "'SigAllura',cursive", scale: 1.08, label: 'Allura' },
+    { key: 'dafoe', family: "'SigDafoe',cursive", scale: .94, label: 'Mr Dafoe' },
+    { key: 'windsong', family: "'SigWindSong',cursive", scale: .94, label: 'WindSong' },
+    { key: 'satisfy', family: "'SigSatisfy',cursive", scale: .90, label: 'Satisfy' },
+  ];
+  const SIGNATURE_INK_STOPS = {
+    'champagne-gold': ['#b8893c', '#f8e7b2', '#fff7da', '#d2a95c'],
+    'rose-gold': ['#b47068', '#f4cbc0', '#fff2ed', '#cf9086'],
+    'platinum-silver': ['#98a6b8', '#eef4fb', '#ffffff', '#b9c6d6'],
+    'pearl-prism': ['#b4c8e2', '#f7dff0', '#fffbe9', '#bce6f6'],
+  };
+  const SIGNATURE_CURATED = {
+    C470: { font: 'dafoe', pos: 'rt' },
+  };
+  const SIGNATURE_FLOURISH_PATHS = [
+    { d: 'M8 18 C 52 24, 124 8, 212 10', accent: 'M174 16 C 188 15, 200 13, 210 11', spark: false },
+    { d: 'M10 15 C 48 6, 94 24, 146 14 C 174 9, 194 12, 212 9', accent: 'M22 20 C 56 17, 94 22, 128 19', spark: false },
+    { d: 'M12 20 C 62 21, 128 13, 198 8', accent: 'M156 16 L 194 12', spark: true },
+    { d: 'M14 14 C 40 24, 58 6, 38 6 C 24 6, 36 20, 96 16 C 144 13, 182 11, 212 9', accent: '', spark: false },
+    { d: 'M10 17 Q 108 8, 212 13', accent: 'M134 15 Q 172 13, 204 16', spark: false },
+  ];
+  let sigGradSeq = 0;
+
+  function parseSignatureName(nameEn) {
+    const trimmed = String(nameEn || '').trim();
+    if (!trimmed) return null;
+    const colon = trimmed.indexOf(':');
+    if (colon > 0) {
+      let primary = trimmed.slice(0, colon).trim();
+      const subtitle = trimmed.slice(colon + 1).trim();
+      if (primary.length === 1) primary += '.';
+      return { primary, subtitle, isMonogram: false };
+    }
+    return { primary: trimmed, subtitle: '', isMonogram: trimmed.length <= 2 };
+  }
+
+  function signatureFlourishMarkup(index, ink, elementAccent) {
+    const spec = SIGNATURE_FLOURISH_PATHS[index % SIGNATURE_FLOURISH_PATHS.length];
+    const id = `psigg_${++sigGradSeq}`;
+    const stops = ink === 'element-gold'
+      ? [mixHex('#b68b3e', elementAccent, .26), mixHex('#f8e8b6', elementAccent, .2), mixHex('#fff8e0', elementAccent, .14), mixHex('#d2a95e', elementAccent, .22)]
+      : (SIGNATURE_INK_STOPS[ink] || SIGNATURE_INK_STOPS['champagne-gold']);
+    const grad = `<linearGradient id="${id}" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="${stops[0]}" stop-opacity=".68"/><stop offset="35%" stop-color="${stops[1]}"/><stop offset="62%" stop-color="${stops[2]}"/><stop offset="100%" stop-color="${stops[3]}" stop-opacity=".8"/></linearGradient>`;
+    const accent = spec.accent ? `<path d="${spec.accent}" fill="none" stroke="url(#${id})" stroke-width="1.05" stroke-linecap="round" opacity=".75"/>` : '';
+    const spark = spec.spark ? `<path d="M206 3 L207.8 7.2 L212 9 L207.8 10.8 L206 15 L204.2 10.8 L200 9 L204.2 7.2 Z" fill="url(#${id})" opacity=".92"/>` : '';
+    return `<svg viewBox="0 0 220 28" preserveAspectRatio="none" aria-hidden="true"><defs>${grad}</defs><path d="${spec.d}" fill="none" stroke="url(#${id})" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>${accent}${spark}</svg>`;
+  }
+
+  function buildSignature(nikke, artId, tier, elementAccent, overrides = {}) {
+    const parsed = parseSignatureName(nikke?.nameEn || nikke?.name || '');
+    if (!parsed) return null;
+    const mode = overrides.mode || 'seed';
+    const charRng = randomFor(hashString(nikke?.characterCode || parsed.primary), 0x516a);
+    const artRng = randomFor(hashString(artId || nikke?.characterCode || parsed.primary), 0x7369);
+    const curated = mode === 'seed' ? SIGNATURE_CURATED[nikke?.characterCode] : null;
+    let font = mode === 'unified'
+      ? SIGNATURE_FONTS[0]
+      : ((curated?.font && SIGNATURE_FONTS.find(f => f.key === curated.font)) || SIGNATURE_FONTS[Math.floor(charRng() * SIGNATURE_FONTS.length)]);
+    if (overrides.font && overrides.font !== 'auto') {
+      font = SIGNATURE_FONTS.find(f => f.key === overrides.font) || font;
+    }
+    const flourishIdx = mode === 'unified' ? 2 : Math.floor(charRng() * SIGNATURE_FLOURISH_PATHS.length);
+    const baseTilt = mode === 'unified' ? -5.5 : (-8.5 + charRng() * 5);
+    let pos = mode === 'unified' ? 'br' : (curated?.pos || weighted([[55, 'br'], [25, 'bc'], [20, 'bl']], artRng));
+    if (overrides.pos && overrides.pos !== 'auto') pos = overrides.pos;
+    const fullNameLen = String(nikke?.nameEn || '').trim().length;
+    const nameplateClearance = (fullNameLen > 18 ? 5.2 : fullNameLen > 13 ? 2.4 : 0) + (parsed.subtitle ? 3.6 : 0);
+    const bottomPct = (mode === 'unified' ? 26.5 + nameplateClearance : 25.8 + nameplateClearance + artRng() * 3.4);
+    const tilt = pos === 'rt' ? (mode === 'unified' ? -15 : (-15.5 + artRng() * 3)) : (mode === 'unified' ? -5.5 : baseTilt + (artRng() - .5) * 2.2);
+    const scaleNudge = mode === 'unified' ? 1 : (.94 + artRng() * .12);
+    let ink = tier >= 4
+      ? (mode === 'unified' ? 'pearl-prism' : weighted([[50, 'pearl-prism'], [30, 'platinum-silver'], [20, 'champagne-gold']], artRng))
+      : (mode === 'unified' ? 'champagne-gold' : weighted([[50, 'champagne-gold'], [25, 'rose-gold'], [25, 'element-gold']], artRng));
+    if (overrides.ink && overrides.ink !== 'auto') ink = overrides.ink;
+
+    const len = parsed.primary.length;
+    const lenScale = parsed.isMonogram ? 1.42 : len <= 4 ? 1.12 : len <= 8 ? 1 : len <= 11 ? .84 : Math.max(.58, 9.2 / len);
+    const finalScale = (lenScale * font.scale * scaleNudge).toFixed(3);
+    const tintVars = ink === 'element-gold'
+      ? `--sig-ink-lo:${mixHex('#b68b3e', elementAccent, .28)};--sig-ink-mid:${mixHex('#f9e9b8', elementAccent, .2)};--sig-ink-hi:${mixHex('#fff9e2', elementAccent, .14)};--sig-glow:${rgba(mixHex('#f3cb72', elementAccent, .35), .42)};`
+      : '';
+    const style = `--sig-font:${font.family};--sig-scale:${finalScale};--sig-bottom:${bottomPct.toFixed(1)}%;--sig-tilt:${tilt.toFixed(2)}deg;${tintVars}`;
+    const monoTag = parsed.isMonogram ? `<span class="sig-mono-tag">ARCHIVE NO.${safe(String(nikke?.characterCode || '000').replace(/^C/i, ''))}</span>` : '';
+    const subTag = parsed.subtitle ? `<span class="sig-sub">${safe(parsed.subtitle)}</span>` : '';
+    const markup = `<div class="nikke-signature pos-${pos} ink-${ink} font-${font.key}${parsed.isMonogram ? ' is-monogram' : ''}${parsed.subtitle ? ' has-sub' : ''}" aria-hidden="true" style="${style}"><span class="sig-main">${safe(parsed.primary)}</span>${monoTag}<span class="sig-flourish">${signatureFlourishMarkup(flourishIdx, ink, elementAccent)}</span>${subTag}</div>`;
+    return { markup, ink, pos, font, bottomPct, tilt, finalScale, parsed };
+  }
+
+  function resolveArtwork(codeOrArtId) {
+    if (codeOrArtId.startsWith('ILLUSTRATION_')) {
+      const row = byCode.get(codeOrArtId);
+      return { row, file: row.artwork.files[0], artId: codeOrArtId };
+    }
+    const baseCode = codeOrArtId.split('_')[0];
+    const row = byCode.get(baseCode);
+    if (!row) return null;
+    const file = codeOrArtId.includes('_')
+      ? row.artwork.files.find(f => f.toUpperCase().includes(codeOrArtId.toUpperCase())) || row.artwork.files[0]
+      : row.artwork.files[0];
+    const artId = file.match(/_(c\d{3}_\d{2})\.webp$/i)?.[1]?.toUpperCase() || baseCode;
+    return { row, file, artId };
+  }
+
+  function maxTierFor(row, artId) {
+    if (row.isIllustration) return 4;
+    const eligible = row.corporation?.code === 'PILGRIM' || overspec.has(row.characterCode) || gachaSkins.has(artId);
+    return eligible ? 4 : 3;
+  }
+
+  function renderPreviewCard({ target, tier, signed = false, portraitFile = '', sigOverrides = {}, captionLeft = '', captionRight = '' }) {
+    const resolved = resolveArtwork(target);
+    if (!resolved) return null;
+    const { row, artId } = resolved;
+    const file = portraitFile || resolved.file;
+    const isPortraitCard = Boolean(portraitFile);
+    const grade = RARITIES[tier].key;
+    const rarityLabel = RARITIES[tier].label;
+    const cardName = DATA.artworkDisplayNames?.[artId] || row.name;
+    const companyCode = row.corporation?.code || 'NIKKE';
+    const element = row.tags?.element?.[0] || '';
+    const [elFile, elAccent, elGlow] = ELEM_PRES[element] || ['', '#a7c7d0', 'rgba(167,199,208,.45)'];
+    const elMark = elFile ? `<img class="nikke-element-icon" src="${safe(assetUrl(`logo/native/element/${elFile}.avif`))}" alt="">` : '';
+    const squadLogoUrl = !row.hideCornerBadges && row.squad?.logoFile ? assetUrl(row.squad.logoFile) : '';
+    const companyUrl = !row.hideCornerBadges && row.corporation?.logoFile ? assetUrl(row.corporation.logoFile) : '';
+    const cornerWatermark = squadLogoUrl
+      ? `<img class="nikke-squad-watermark" style="--sq-w:24%;--sq-h:12%" src="${safe(squadLogoUrl)}" alt="">`
+      : (companyUrl ? `<img class="nikke-company-watermark" src="${safe(companyUrl)}" alt="">` : '');
+    const squadCode = row.squad?.code || '';
+    const squadTag = squadCode ? `<span class="nikke-squad-tag">${safe(squadCode.toUpperCase())}</span>` : '';
+    const burst = row.tags?.burst?.[0] || '';
+    const uid = String(hashString(artId + tier)).slice(-6).padStart(6, '0');
+
+    let overlayMarkup = '';
+    let extraClasses = '';
+    let cgThemeAttr = '';
+    let accentStyle = `--nikke-accent:${elAccent};--nikke-accent-glow:${elGlow};`;
+    let sigMeta = null;
+
+    if (row.isIllustration) {
+      extraClasses = ' cg-card';
+      const cgTitleEn = row.nameEn && row.nameEn.trim().toLowerCase() !== cardName.trim().toLowerCase() ? row.nameEn : '';
+      const theme = row.cgTheme === 'light' ? 'light' : 'dark';
+      const acc = row.cgAccent || (theme === 'light' ? '#e86a92' : '#00f0c8');
+      cgThemeAttr = ` data-cg-theme="${theme}"`;
+      accentStyle = `--nikke-accent:${acc};--nikke-accent-glow:${rgba(acc, .55)};`;
+      overlayMarkup = `<div class="nikke-hud-frame" aria-hidden="true"><i class="corner-bl"></i><i class="corner-br"></i></div>
+        <div class="nikke-archive is-cg-minimal"><span class="nikke-uid">UID.${uid}</span></div>
+        <div class="nikke-nameplate"><div class="nikke-name"><h2>${safe(cardName)}</h2>${cgTitleEn ? `<div class="cg-title-en">${safe(cgTitleEn)}</div>` : ''}</div><i class="nikke-accent-bar" aria-hidden="true"></i></div>`;
+    } else {
+      sigMeta = signed ? buildSignature(row, artId, tier, elAccent, sigOverrides) : null;
+      if (sigMeta) extraClasses = ' character-signed';
+      const nameEn = row.nameEn || '';
+      const sameName = Boolean(nameEn) && cardName.trim().toLowerCase() === nameEn.trim().toLowerCase();
+      const primaryName = sameName ? cardName : nameEn;
+      const len = primaryName.length;
+      const lenClass = len > 16 ? ' is-xlong-name' : len > 10 ? ' is-long-name' : '';
+      const nameEnMarkup = sameName
+        ? `<h2 class="nikke-name-en${lenClass}">${safe(cardName)}</h2>`
+        : (nameEn ? `<div class="nikke-name-en${lenClass}">${safe(nameEn)}</div>` : '');
+      const nameSubMarkup = sameName
+        ? (row.squad?.name ? `<span class="nikke-name-sub">${safe(row.squad.name)}</span>` : '')
+        : `<h2>${safe(cardName)}</h2>`;
+      if (tier === 0) {
+        const nameSubRow = nameSubMarkup ? `<div class="nikke-name-cn-row">${nameSubMarkup}</div>` : '';
+        overlayMarkup = `<div class="nikke-archive is-plain"><span class="nikke-uid">UID.${uid}</span></div>
+          <div class="nikke-nameplate is-plain">
+            <div class="nikke-identity-row"><div class="nikke-name">${nameEnMarkup}${nameSubRow}</div></div>
+          </div>`;
+      } else if (tier === 1) {
+        const nameSubRow = nameSubMarkup ? `<div class="nikke-name-cn-row">${nameSubMarkup}</div>` : '';
+        overlayMarkup = `<div class="nikke-hud-frame is-minimal" aria-hidden="true"><i class="corner-bl"></i><i class="corner-br"></i></div>
+          <div class="nikke-archive is-plain"><span class="nikke-uid">UID.${uid}</span></div>
+          <div class="nikke-nameplate is-compact">
+            <div class="nikke-identity-row">${elMark}<div class="nikke-name">${nameEnMarkup}${nameSubRow}</div></div>
+          </div>`;
+      } else {
+        const nameSubRow = (nameSubMarkup || squadTag) ? `<div class="nikke-name-cn-row">${nameSubMarkup}${squadTag}</div>` : '';
+        const archiveLine = `${sigMeta ? 'SIGNED' : 'NIKKE ARCHIVE'}${burst ? ` // BURST ${burst}` : ''}`;
+        overlayMarkup = `<div class="nikke-hud-frame" aria-hidden="true"><i class="corner-bl"></i><i class="corner-br"></i></div>
+          <div class="nikke-archive"><span class="nikke-corp-tag">${safe(companyCode)}</span><span class="nikke-uid">UID.${uid}</span></div>
+          ${sigMeta ? sigMeta.markup : ''}
+          <div class="nikke-nameplate">
+            <div class="nikke-identity-row">${elMark}<div class="nikke-name">${nameEnMarkup}${nameSubRow}</div></div>
+            <div class="nikke-tactical-footer"><i class="nikke-accent-bar"></i><span>${safe(archiveLine)}</span></div>
+          </div>`;
+      }
+    }
+
+    const ribbonHtml = isPortraitCard
+      ? `<div class="portrait-ribbon" aria-hidden="true"><img class="portrait-ribbon-art" src="${safe(assetUrl(file))}" alt="" decoding="async"></div>`
+      : '';
+    if (isPortraitCard) extraClasses += ' portrait-card';
+    const slot = document.createElement('div');
+    slot.className = 'card-slot';
+    slot.innerHTML = `
+      <article class="card preview-card rarity-frame ${grade}${extraClasses}"${cgThemeAttr} style="${accentStyle}">
+        <div class="card-body">
+          <div class="card-inner">
+            <div class="nikke-face">
+              <div class="portrait">${ribbonHtml}<img class="nikke-artwork" src="${safe(assetUrl(file))}" alt="" decoding="async"></div>
+              ${cornerWatermark}
+              <div class="nikke-vignette" aria-hidden="true"></div>
+              <div class="nikke-card-overlay">${overlayMarkup}</div>
+            </div>
+          </div>
+        </div>
+      </article>
+      <div class="slot-cap"><b>${safe(captionLeft || cardName)}</b><code>${safe(captionRight || grade)}</code></div>
+    `;
+    const cardEl = slot.querySelector('.preview-card');
+    cardEl.addEventListener('pointermove', e => {
+      const r = cardEl.getBoundingClientRect();
+      const px = ((e.clientX - r.left) / r.width) * 100;
+      const py = ((e.clientY - r.top) / r.height) * 100;
+      const nx = (px / 50) - 1, ny = (py / 50) - 1;
+      cardEl.style.setProperty('--pointer-x', `${px.toFixed(1)}%`);
+      cardEl.style.setProperty('--card-mouse-x', `${(-ny * 6).toFixed(2)}deg`);
+      cardEl.style.setProperty('--card-mouse-y', `${(nx * 8).toFixed(2)}deg`);
+    });
+    cardEl.addEventListener('pointerleave', () => {
+      cardEl.style.removeProperty('--pointer-x');
+      cardEl.style.removeProperty('--card-mouse-x');
+      cardEl.style.removeProperty('--card-mouse-y');
+    });
+    return { slot, sigMeta, row, artId, cardName };
+  }
+
+  // 1. Border progression
+  const borderRowA = document.getElementById('borderRowA');
+  const borderRowB = document.getElementById('borderRowB');
+  const tierLabels = ['N · 立绘+黑卡纸', 'R · 立绘+锻铁冷钢', 'SR · 爆裂+缎面银', 'SSR · 爆裂+香槟金', 'UR · 爆裂+冰蓝宝石铂金'];
+  for (let t = 0; t < 5; t++) {
+    const pFile = t < 2 ? '立绘卡面处理/高清/portrait_c010.webp' : '';
+    borderRowA.appendChild(renderPreviewCard({ target: 'C010', tier: t, portraitFile: pFile, signed: false, captionLeft: tierLabels[t], captionRight: `方案A · ${RARITIES[t].key}` }).slot);
+    borderRowB.appendChild(renderPreviewCard({ target: 'C010', tier: t, portraitFile: pFile, signed: false, captionLeft: tierLabels[t], captionRight: `方案B · ${RARITIES[t].key}` }).slot);
+  }
+  const borderRowCG = document.getElementById('borderRowCG');
+  for (const [cgId, tag] of [['ILLUSTRATION_054', '暗调CG'], ['ILLUSTRATION_041', '亮调CG']]) {
+    for (const t of [2, 3, 4]) {
+      borderRowCG.appendChild(renderPreviewCard({ target: cgId, tier: t, captionLeft: `${tag} · ${RARITIES[t].key}`, captionRight: RARITIES[t].key }).slot);
+    }
+  }
+
+  // 1B. UR Blue-White Metal / Gemstone Variants
+  const urGemCharRow = document.getElementById('urGemCharRow');
+  const urGemCgRow = document.getElementById('urGemCgRow');
+  const urGemVariants = [
+    { cls: '', label: '基准 · 现行珠光白金', code: '当前方案' },
+    { cls: 'ur-gem-sapphire', label: '① 冰蓝宝石铂金', code: 'Sapphire' },
+    { cls: 'ur-gem-cobalt', label: '② 苍穹星蓝钛银', code: 'Cobalt' },
+    { cls: 'ur-gem-aqua', label: '③ 冰川海蓝宝', code: 'Aquamarine' },
+    { cls: 'ur-gem-tanzanite', label: '④ 蓝紫坦桑石白金', code: 'Tanzanite' },
+  ];
+  for (const v of urGemVariants) {
+    const ch = renderPreviewCard({ target: 'C470', tier: 4, signed: true, captionLeft: v.label, captionRight: v.code });
+    if (v.cls) ch.slot.querySelector('.preview-card').classList.add(v.cls);
+    urGemCharRow.appendChild(ch.slot);
+
+    const cg = renderPreviewCard({ target: 'ILLUSTRATION_041', tier: 4, captionLeft: v.label, captionRight: v.code });
+    if (v.cls) cg.slot.querySelector('.preview-card').classList.add(v.cls);
+    urGemCgRow.appendChild(cg.slot);
+  }
+
+  // 2. Signed character showcase (10 cards: 4 normal SSR max + 6 Pilgrim/Overspec/Gacha UR max)
+  const signedShowcaseGrid = document.getElementById('signedShowcaseGrid');
+  const showcaseTargets = [
+    ['C010', '普通妮姬 · 最高SSR'],
+    ['C011', '普通妮姬 · 最高SSR'],
+    ['C070', '普通妮姬 · 最高SSR'],
+    ['C190', '普通妮姬 · 最高SSR'],
+    ['C043_02', '转盘皮肤 · 最高UR'],
+    ['C016', '超标准 · 最高UR'],
+    ['C017', '超标准 · 最高UR'],
+    ['C260', '朝圣者 · 最高UR'],
+    ['C470', '朝圣者 · 最高UR'],
+    ['C515', '朝圣者 · 最高UR'],
+  ];
+  for (const [id, tag] of showcaseTargets) {
+    const res = resolveArtwork(id);
+    const mt = maxTierFor(res.row, res.artId);
+    const out = renderPreviewCard({
+      target: id, tier: mt, signed: true,
+      captionLeft: `${res.row.nameEn}`,
+      captionRight: `${RARITIES[mt].key} · ${outLabel(tag)}`,
+    });
+    function outLabel(s) { return s.split(' · ')[0]; }
+    out.slot.querySelector('.slot-cap code').textContent = `${RARITIES[mt].key} · ${out.sigMeta.font.label} · ${out.sigMeta.ink}`;
+    signedShowcaseGrid.appendChild(out.slot);
+  }
+
+  // 2B. Signed scheme comparison (same card C470 Red Hood & C010 Rapi across presets)
+  const signedComparisonGrid = document.getElementById('signedComparisonGrid');
+  const comparisons = [
+    { target: 'C470', tier: 4, label: '小红帽 · 右腰斜签（预设）', ov: { mode: 'seed' } },
+    { target: 'C016', tier: 4, label: '拉毗：小红帽 · Seed 原版', ov: { mode: 'seed' } },
+    { target: 'C470', tier: 4, label: '统一古典花体 · 珠光白金', ov: { mode: 'unified', font: 'vibes', ink: 'pearl-prism', pos: 'br' } },
+    { target: 'C470', tier: 4, label: '统一时尚斜签 · 香槟金', ov: { mode: 'unified', font: 'windsong', ink: 'champagne-gold', pos: 'br' } },
+    { target: 'C470', tier: 4, label: '居中款 · 玫瑰金箔', ov: { mode: 'unified', font: 'allura', ink: 'rose-gold', pos: 'bc' } },
+  ];
+  for (const c of comparisons) {
+    signedComparisonGrid.appendChild(renderPreviewCard({
+      target: c.target, tier: c.tier, signed: true, sigOverrides: c.ov,
+      captionLeft: c.label, captionRight: `${c.ov.pos || 'seed'} / ${c.ov.ink || 'seed'}`,
+    }).slot);
+  }
+
+  // 2C. Interactive playground
+  const pgArtSelect = document.getElementById('pgArtSelect');
+  const pgModeSelect = document.getElementById('pgModeSelect');
+  const pgFontSelect = document.getElementById('pgFontSelect');
+  const pgInkSelect = document.getElementById('pgInkSelect');
+  const pgPosSelect = document.getElementById('pgPosSelect');
+  const pgCardSlot = document.getElementById('pgCardSlot');
+  const pgMeta = document.getElementById('pgMeta');
+
+  for (const row of characters) {
+    for (const file of row.artwork.files) {
+      const artId = file.match(/_(c\d{3}_\d{2})\.webp$/i)?.[1]?.toUpperCase() || row.characterCode;
+      const opt = document.createElement('option');
+      opt.value = artId;
+      const mt = maxTierFor(row, artId);
+      opt.textContent = `${DATA.artworkDisplayNames?.[artId] || row.name} (${row.nameEn}) · max ${RARITIES[mt].key}`;
+      if (artId === 'C016_00') opt.selected = true;
+      pgArtSelect.appendChild(opt);
+    }
+  }
+  function updatePlayground() {
+    const artId = pgArtSelect.value;
+    const res = resolveArtwork(artId);
+    const mt = maxTierFor(res.row, res.artId);
+    const ov = {
+      mode: pgModeSelect.value,
+      font: pgFontSelect.value,
+      ink: pgInkSelect.value,
+      pos: pgPosSelect.value,
+    };
+    const out = renderPreviewCard({
+      target: artId, tier: mt, signed: true, sigOverrides: ov,
+      captionLeft: `${outName(res)}`, captionRight: `${RARITIES[mt].key} MAX`,
+    });
+    function outName(r) { return DATA.artworkDisplayNames?.[r.artId] || r.row.name; }
+    pgCardSlot.innerHTML = '';
+    pgCardSlot.appendChild(out.slot);
+    const s = out.sigMeta;
+    pgMeta.innerHTML = `
+      <div><b>角色编号：</b><code>${safe(res.row.characterCode)}</code> / <b>卡面编号：</b><code>${safe(res.artId)}</code></div>
+      <div><b>英文签绘正文：</b><code>${safe(s.parsed.primary)}</code>${s.parsed.subtitle ? ` + 副标题 <code>${safe(s.parsed.subtitle)}</code>` : ''}</div>
+      <div><b>最高稀有度上限：</b><code>${RARITIES[mt].key}</code>（${mt >= 4 ? '朝圣者 / 超标准 / 转盘皮肤' : '常规妮姬'}）</div>
+      <div><b>当前字体：</b><code>${safe(s.font.label)}</code>（同角色跨皮肤笔迹一致）</div>
+      <div><b>当前箔墨：</b><code>${safe(s.ink)}</code></div>
+      <div><b>当前位置：</b><code>pos-${safe(s.pos)}</code>（距底 <code>${s.bottomPct.toFixed(1)}%</code>，倾角 <code>${s.tilt.toFixed(1)}°</code>，自适应缩放 <code>${s.finalScale}x</code>）</div>
+      <p style="margin-top:12px;color:#93a2ba;">提示：将鼠标移至左侧卡面上可实时观察边框材质高光与签绘金属反光的联动效果。</p>
+    `;
+  }
+  [pgArtSelect, pgModeSelect, pgFontSelect, pgInkSelect, pgPosSelect].forEach(el => el.addEventListener('change', updatePlayground));
+  updatePlayground();
+
+  // 3. Edge case stress test
+  const edgeCaseGrid = document.getElementById('edgeCaseGrid');
+  const edgeTargets = [
+    ['C040', '单字母 D'],
+    ['C041', '单字母 K'],
+    ['C392', '三字母 Rei'],
+    ['C043', '单字母+冒号 D: Killer Wife'],
+    ['C016', '超标准 Rapi: Red Hood'],
+    ['C224', '25字符 Snow White: Innocent Days'],
+    ['C105', '26字符 Maxwell: Ordinary Mechanic'],
+    ['C221', '亮调浅色立绘 Rapunzel'],
+  ];
+  for (const [id, note] of edgeTargets) {
+    const res = resolveArtwork(id);
+    const mt = maxTierFor(res.row, res.artId);
+    edgeCaseGrid.appendChild(renderPreviewCard({
+      target: id, tier: mt, signed: true,
+      captionLeft: note, captionRight: `${RARITIES[mt].key} · ${res.row.nameEn.length}字`,
+    }).slot);
+  }
+})();
+</script>
+</body>
+</html>

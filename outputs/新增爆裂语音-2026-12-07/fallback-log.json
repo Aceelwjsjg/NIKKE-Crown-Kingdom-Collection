@@ -1,0 +1,38 @@
+[
+  {
+    "key": "c140_03",
+    "group": "Gacha_Get",
+    "source": "U:\\nikke视频\\开包小游戏\\release\\全量661-WebP-发布版-2026-12-07\\assets\\voice\\Gacha_Get\\c140_Gacha_Get_1.ogg",
+    "source_bytes": 5410,
+    "target": "U:\\nikke视频\\开包小游戏\\outputs\\新增爆裂语音-2026-12-07\\ogg\\Gacha_Get\\c140_03_Gacha_Get_1.ogg",
+    "target_bytes": 5410,
+    "fallback": "c140"
+  },
+  {
+    "key": "c140_03",
+    "group": "Party_Deploy",
+    "source": "U:\\nikke视频\\开包小游戏\\release\\全量661-WebP-发布版-2026-12-07\\assets\\voice\\Party_Deploy\\c140_Party_Deploy_1.ogg",
+    "source_bytes": 3524,
+    "target": "U:\\nikke视频\\开包小游戏\\outputs\\新增爆裂语音-2026-12-07\\ogg\\Party_Deploy\\c140_03_Party_Deploy_1.ogg",
+    "target_bytes": 3524,
+    "fallback": "c140"
+  },
+  {
+    "key": "c511_03",
+    "group": "Gacha_Get",
+    "source": "U:\\nikke视频\\开包小游戏\\release\\全量661-WebP-发布版-2026-12-07\\assets\\voice\\Gacha_Get\\c511_Gacha_Get_1.ogg",
+    "source_bytes": 20520,
+    "target": "U:\\nikke视频\\开包小游戏\\outputs\\新增爆裂语音-2026-12-07\\ogg\\Gacha_Get\\c511_03_Gacha_Get_1.ogg",
+    "target_bytes": 20520,
+    "fallback": "c511"
+  },
+  {
+    "key": "c511_03",
+    "group": "Party_Deploy",
+    "source": "U:\\nikke视频\\开包小游戏\\release\\全量661-WebP-发布版-2026-12-07\\assets\\voice\\Party_Deploy\\c511_Party_Deploy_1.ogg",
+    "source_bytes": 3284,
+    "target": "U:\\nikke视频\\开包小游戏\\outputs\\新增爆裂语音-2026-12-07\\ogg\\Party_Deploy\\c511_03_Party_Deploy_1.ogg",
+    "target_bytes": 3284,
+    "fallback": "c511"
+  }
+]

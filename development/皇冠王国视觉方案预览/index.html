@@ -1,0 +1,1492 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-scheme="obsidian" data-title-mode="archive">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>皇冠王国主题 · 美术重置与视觉预览工作台</title>
+<style>
+@font-face{font-family:Archive;font-style:normal;font-weight:400;font-display:swap;src:url("../../prototype/fonts/archive-regular.woff") format('woff')}
+@font-face{font-family:Archive;font-style:normal;font-weight:750;font-display:swap;src:url("../../prototype/fonts/archive-bold.woff") format('woff')}
+
+:root{
+  --sans:Archive,system-ui,"PingFang SC","Microsoft YaHei",sans-serif;
+  --ease:cubic-bezier(.22,1,.36,1);
+
+  /* Studio outer tokens (theme-aware) */
+  --st-bg:#0d0b12;
+  --st-bg-2:#171320;
+  --st-card:rgba(24,20,33,.9);
+  --st-card-2:rgba(32,27,44,.94);
+  --st-ink:#f5efe3;
+  --st-soft:#c7bfb2;
+  --st-dim:#8f877b;
+  --st-line:rgba(229,193,108,.22);
+  --st-gold:#e5c16c;
+  --st-gold-hi:#fff0c4;
+  --st-crimson:#c82e46;
+  --st-sky:#6da3e8;
+
+  /* In-game Simulator tokens (default: Scheme A Royal Obsidian & Alabaster Gold) */
+  --sim-bg:#121017;
+  --sim-bg-rad-1:#2a2235;
+  --sim-bg-rad-2:#2b1521;
+  --sim-grid:rgba(229,193,108,.055);
+  --sim-panel:rgba(26,21,34,.9);
+  --sim-panel-2:rgba(17,14,24,.95);
+  --sim-surface:rgba(255,250,240,.045);
+  --sim-ink:#f6f1e6;
+  --sim-soft:#cfc6b8;
+  --sim-dim:#958b7e;
+  --sim-border:rgba(229,193,108,.24);
+  --sim-border-strong:rgba(229,193,108,.56);
+  --sim-gold:#e5c16c;
+  --sim-gold-hi:#fff0c4;
+  --sim-gold-ink:#2c1b04;
+  --sim-accent:#c82e46;
+  --sim-accent-hi:#f26b7e;
+  --sim-sky:#6da3e8;
+  --sim-exp-on:linear-gradient(180deg,#fff0be,#d8a845);
+  --sim-exp-glow:rgba(229,193,108,.5);
+  --sim-btn-bg:linear-gradient(180deg,#30273d,#1a1524);
+  --sim-dock-bg:linear-gradient(180deg,rgba(28,23,37,.95),rgba(14,12,20,.98));
+  --sim-dock-active:linear-gradient(180deg,rgba(78,60,44,.9),rgba(34,27,24,.96));
+  --sim-binder-bg:linear-gradient(155deg,rgba(31,25,40,.96),rgba(15,13,22,.98) 68%);
+  --sim-spine:linear-gradient(90deg,rgba(12,9,16,.8) 0 5px,rgba(229,193,108,.24) 6px,transparent 10px);
+  --sim-pocket-bg:#15121d;
+  --sim-free-bg:linear-gradient(155deg,rgba(27,36,56,.94),rgba(14,18,30,.98));
+  --sim-paid-bg:linear-gradient(155deg,rgba(44,24,33,.92),rgba(18,13,22,.98));
+  --sim-slot-bg:linear-gradient(175deg,rgba(31,26,40,.95),rgba(16,13,22,.98));
+  --sim-shadow:rgba(0,0,0,.78);
+  --sim-title-grad:linear-gradient(180deg,#fffdf8 14%,#f2dfc0 60%,#cda14b 100%);
+  --sim-kicker:rgba(229,193,108,.86);
+  --sim-halo-1:rgba(229,193,108,.26);
+  --sim-halo-2:rgba(200,46,70,.16);
+}
+
+html[data-scheme="alabaster"]{
+  --st-bg:#eee6d7;
+  --st-bg-2:#e3d7c3;
+  --st-card:rgba(252,248,240,.94);
+  --st-card-2:rgba(244,236,222,.96);
+  --st-ink:#241d1a;
+  --st-soft:#574b43;
+  --st-dim:#7d7066;
+  --st-line:rgba(168,122,42,.26);
+  --st-gold:#a97620;
+  --st-gold-hi:#7a5210;
+  --st-crimson:#a82438;
+  --st-sky:#3b6cb0;
+
+  --sim-bg:#f4ede0;
+  --sim-bg-rad-1:#fffdf8;
+  --sim-bg-rad-2:#e2d4ba;
+  --sim-grid:rgba(168,122,42,.075);
+  --sim-panel:rgba(253,249,241,.94);
+  --sim-panel-2:rgba(241,232,216,.96);
+  --sim-surface:rgba(82,58,30,.065);
+  --sim-ink:#241d1a;
+  --sim-soft:#584c43;
+  --sim-dim:#827469;
+  --sim-border:rgba(168,122,42,.34);
+  --sim-border-strong:rgba(168,122,42,.68);
+  --sim-gold:#a97620;
+  --sim-gold-hi:#7e5310;
+  --sim-gold-ink:#fffaf0;
+  --sim-accent:#a82438;
+  --sim-accent-hi:#c83349;
+  --sim-sky:#3b6cb0;
+  --sim-exp-on:linear-gradient(180deg,#d8a846,#a97620);
+  --sim-exp-glow:rgba(169,118,32,.36);
+  --sim-btn-bg:linear-gradient(180deg,#c83349,#921d2f);
+  --sim-dock-bg:linear-gradient(180deg,rgba(252,247,238,.96),rgba(239,229,211,.98));
+  --sim-dock-active:linear-gradient(180deg,rgba(229,193,108,.34),rgba(194,146,58,.18));
+  --sim-binder-bg:linear-gradient(160deg,#fbf6ec,#eee2cd 72%);
+  --sim-spine:linear-gradient(90deg,rgba(116,84,42,.22) 0 5px,rgba(168,122,42,.34) 6px,transparent 10px);
+  --sim-pocket-bg:#ebe0cb;
+  --sim-free-bg:linear-gradient(160deg,#f5f8fc,#e8eef6);
+  --sim-paid-bg:linear-gradient(160deg,#fcf5f2,#f1e3de);
+  --sim-slot-bg:linear-gradient(175deg,#fffcf6,#f0e5d1);
+  --sim-shadow:rgba(66,46,24,.18);
+  --sim-title-grad:linear-gradient(180deg,#3d2b18 10%,#7c5522 65%,#a97620 100%);
+  --sim-kicker:#8d6219;
+  --sim-halo-1:rgba(218,176,88,.34);
+  --sim-halo-2:rgba(168,36,56,.12);
+}
+
+html[data-scheme="original"]{
+  --st-bg:#070a13;
+  --st-bg-2:#0d1424;
+  --st-card:rgba(16,24,42,.92);
+  --st-card-2:rgba(19,29,51,.94);
+  --st-ink:#f4efe5;
+  --st-soft:#bac5da;
+  --st-dim:#8391aa;
+  --st-line:rgba(108,217,245,.22);
+  --st-gold:#e0c182;
+  --st-gold-hi:#ffe8b3;
+  --st-crimson:#6cd9f5;
+  --st-sky:#6cd9f5;
+
+  --sim-bg:#070a13;
+  --sim-bg-rad-1:#1b294d;
+  --sim-bg-rad-2:#1e1738;
+  --sim-grid:rgba(130,170,220,.055);
+  --sim-panel:rgba(16,24,42,.88);
+  --sim-panel-2:rgba(10,15,27,.94);
+  --sim-surface:rgba(255,255,255,.05);
+  --sim-ink:#f4efe5;
+  --sim-soft:#bac5da;
+  --sim-dim:#8391aa;
+  --sim-border:rgba(255,255,255,.12);
+  --sim-border-strong:rgba(224,193,130,.48);
+  --sim-gold:#e0c182;
+  --sim-gold-hi:#ffe8b3;
+  --sim-gold-ink:#2c1b04;
+  --sim-accent:#6cd9f5;
+  --sim-accent-hi:#9ee7fa;
+  --sim-sky:#6cd9f5;
+  --sim-exp-on:linear-gradient(180deg,#89f08a,#2da854);
+  --sim-exp-glow:rgba(74,222,128,.45);
+  --sim-btn-bg:linear-gradient(180deg,#253352,#131c31);
+  --sim-dock-bg:linear-gradient(180deg,rgba(19,27,46,.92),rgba(9,14,26,.96));
+  --sim-dock-active:linear-gradient(180deg,rgba(48,60,90,.88),rgba(21,28,48,.94));
+  --sim-binder-bg:linear-gradient(155deg,rgba(22,34,52,.94),rgba(10,16,28,.98) 65%);
+  --sim-spine:linear-gradient(90deg,rgba(6,10,18,.65) 0 5px,rgba(108,217,245,.18) 6px,transparent 9px);
+  --sim-pocket-bg:#0a1321;
+  --sim-free-bg:linear-gradient(155deg,rgba(20,34,56,.92),rgba(9,15,28,.97) 68%);
+  --sim-paid-bg:linear-gradient(165deg,rgba(19,28,47,.9),rgba(9,14,26,.96) 72%);
+  --sim-slot-bg:linear-gradient(175deg,rgba(23,32,54,.94),rgba(10,15,28,.98));
+  --sim-shadow:rgba(0,0,0,.82);
+  --sim-title-grad:linear-gradient(180deg,#ffffff 12%,#e2e8f5 66%,#a1b1cb 100%);
+  --sim-kicker:rgba(224,193,130,.78);
+  --sim-halo-1:rgba(115,175,235,.26);
+  --sim-halo-2:rgba(224,193,130,.15);
+}
+
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;min-height:100%;background:var(--st-bg);color:var(--st-ink);font-family:var(--sans);transition:background .3s var(--ease),color .3s var(--ease);-webkit-font-smoothing:antialiased}
+body{
+  background:
+    radial-gradient(120% 70% at 15% -10%,rgba(229,193,108,.11),transparent 52%),
+    radial-gradient(90% 60% at 88% 0%,rgba(200,46,70,.09),transparent 55%),
+    linear-gradient(180deg,var(--st-bg),var(--st-bg-2));
+  background-attachment:fixed;
+}
+button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer}
+img{display:block}
+
+/* Sticky Studio Control Bar */
+.studio-bar{
+  position:sticky;top:0;z-index:50;
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  background:color-mix(in srgb,var(--st-bg) 84%,transparent);
+  border-bottom:1px solid var(--st-line);
+}
+.studio-bar-inner{
+  max-width:1380px;margin:auto;padding:12px 24px;
+  display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;
+}
+.studio-brand{display:flex;align-items:center;gap:12px}
+.studio-crest{
+  width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
+  border:1px solid var(--st-line);background:var(--st-card);
+  box-shadow:0 6px 16px -8px rgba(0,0,0,.5);
+}
+.studio-crest img{width:28px;height:28px;object-fit:contain}
+.studio-brand small{display:block;font-size:10px;letter-spacing:.26em;color:var(--st-gold);font-weight:750;text-transform:uppercase}
+.studio-brand strong{display:block;font-size:16px;letter-spacing:.06em;font-weight:750}
+
+.studio-controls{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.ctrl-group{
+  display:inline-flex;align-items:center;gap:4px;padding:4px;
+  border-radius:12px;border:1px solid var(--st-line);background:var(--st-card);
+}
+.ctrl-label{font-size:11px;color:var(--st-dim);padding:0 8px 0 6px;font-weight:700;letter-spacing:.06em}
+.ctrl-btn{
+  padding:7px 12px;border-radius:8px;font-size:12px;font-weight:750;letter-spacing:.04em;
+  color:var(--st-soft);transition:background .2s,color .2s,box-shadow .2s;
+}
+.ctrl-btn:hover{color:var(--st-ink)}
+.ctrl-btn[aria-pressed="true"]{
+  background:linear-gradient(180deg,var(--st-gold),color-mix(in srgb,var(--st-gold) 78%,#6f4a12));
+  color:#231705;box-shadow:0 4px 12px -4px rgba(0,0,0,.45);
+}
+html[data-scheme="alabaster"] .ctrl-btn[aria-pressed="true"]{color:#fffaf0}
+
+/* Main Container */
+.wrap{max-width:1380px;margin:auto;padding:28px 24px 72px;display:flex;flex-direction:column;gap:42px}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:12px;border-bottom:1px solid var(--st-line);padding-bottom:14px;margin-bottom:20px}
+.section-tag{font-size:10.5px;font-weight:750;letter-spacing:.28em;color:var(--st-gold);text-transform:uppercase;margin-bottom:4px}
+.section-head h2{margin:0;font-size:clamp(20px,2.4vw,27px);font-weight:750;letter-spacing:.05em}
+.section-head p{margin:0;font-size:13px;color:var(--st-soft);max-width:640px;line-height:1.65}
+
+/* Module 1: DNA + Swatches + Naming */
+.dna-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:20px}
+@media(max-width:1040px){.dna-grid{grid-template-columns:1fr}}
+.panel{
+  border-radius:18px;border:1px solid var(--st-line);background:var(--st-card);
+  padding:18px 20px;box-shadow:0 18px 40px -24px rgba(0,0,0,.6);
+}
+.panel h3{margin:0 0 12px;font-size:15px;font-weight:750;letter-spacing:.06em;display:flex;align-items:center;gap:8px}
+.panel h3::before{content:"";width:4px;height:14px;border-radius:2px;background:var(--st-gold)}
+
+.ref-strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+@media(max-width:680px){.ref-strip{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ref-item{
+  border-radius:12px;overflow:hidden;border:1px solid var(--st-line);background:var(--st-card-2);
+  display:flex;flex-direction:column;
+}
+.ref-thumb{height:108px;background:radial-gradient(circle at 50% 45%,rgba(229,193,108,.12),rgba(10,9,15,.45));display:grid;place-items:center;overflow:hidden}
+.ref-thumb img{width:100%;height:100%;object-fit:cover;object-position:center 20%}
+.ref-thumb.contain img{object-fit:contain;padding:10px}
+.ref-meta{padding:8px 9px}
+.ref-meta b{display:block;font-size:11.5px;margin-bottom:2px}
+.ref-meta span{display:block;font-size:10.5px;color:var(--st-dim);line-height:1.35}
+
+.swatch-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px}
+@media(max-width:680px){.swatch-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.swatch{
+  display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:12px;
+  border:1px solid var(--st-line);background:var(--st-card-2);
+}
+.swatch i{width:32px;height:32px;border-radius:8px;flex:none;border:1px solid rgba(255,255,255,.22);box-shadow:inset 0 1px 2px rgba(255,255,255,.25)}
+.swatch b{display:block;font-size:11.5px}
+.swatch code{display:block;font-size:10.5px;color:var(--st-gold);font-family:ui-monospace,Consolas,monospace;margin:1px 0}
+.swatch span{display:block;font-size:10px;color:var(--st-dim)}
+
+.naming-cards{display:grid;gap:12px}
+.name-option{
+  border-radius:14px;border:1px solid var(--st-line);background:var(--st-card-2);padding:14px 16px;
+  display:flex;flex-direction:column;gap:6px;cursor:pointer;text-align:left;transition:border-color .2s,transform .2s;
+}
+.name-option:hover{transform:translateY(-1px);border-color:var(--st-gold)}
+.name-option.active{border-color:var(--st-gold);box-shadow:inset 0 0 0 1px var(--st-gold)}
+.name-option-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.name-option-top strong{font-size:18px;letter-spacing:.06em}
+.pill{
+  display:inline-flex;align-items:center;padding:3px 9px;border-radius:99px;font-size:10.5px;font-weight:750;letter-spacing:.06em;
+  border:1px solid var(--st-line);color:var(--st-gold);background:rgba(229,193,108,.1);
+}
+.pill.crimson{color:#ff93a3;border-color:rgba(200,46,70,.42);background:rgba(200,46,70,.16)}
+html[data-scheme="alabaster"] .pill.crimson{color:#a82438;background:rgba(168,36,56,.1)}
+.pill.keep{color:#8be2b4;border-color:rgba(70,196,134,.35);background:rgba(70,196,134,.12)}
+html[data-scheme="alabaster"] .pill.keep{color:#1f7a4d}
+.name-kicker{font-size:10.5px;letter-spacing:.26em;color:var(--st-dim);font-weight:750}
+.name-desc{font-size:12px;color:var(--st-soft);line-height:1.55}
+
+/* Module 2: Three Live Mobile Screen Simulators */
+.sim-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:start}
+@media(max-width:1180px){.sim-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:780px){.sim-grid{grid-template-columns:1fr}}
+
+.phone-wrap{display:flex;flex-direction:column;gap:10px;align-items:center}
+.phone-cap{width:100%;max-width:390px;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:0 4px}
+.phone-cap b{font-size:13px;letter-spacing:.06em}
+.phone-cap span{font-size:11px;color:var(--st-dim)}
+.mini-toggle{
+  display:inline-flex;gap:3px;padding:3px;border-radius:8px;border:1px solid var(--st-line);background:var(--st-card);
+}
+.mini-toggle button{padding:4px 8px;border-radius:6px;font-size:11px;font-weight:700;color:var(--st-soft)}
+.mini-toggle button[aria-pressed="true"]{background:var(--st-gold);color:#231705}
+html[data-scheme="alabaster"] .mini-toggle button[aria-pressed="true"]{color:#fffaf0}
+
+.phone{
+  width:100%;max-width:390px;height:760px;border-radius:30px;overflow:hidden;position:relative;
+  border:1px solid var(--sim-border-strong);
+  box-shadow:0 28px 60px -22px var(--sim-shadow),inset 0 1px 0 rgba(255,255,255,.16);
+  background:
+    radial-gradient(110% 65% at 50% -10%,var(--sim-bg-rad-1) 0%,transparent 65%),
+    radial-gradient(90% 55% at 50% 108%,var(--sim-bg-rad-2) 0%,transparent 70%),
+    var(--sim-bg);
+  color:var(--sim-ink);display:flex;flex-direction:column;
+}
+/* Background pattern: Diamond lattice for Crown Kingdom, telemetry grid for Original */
+.phone::before{
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:0;
+  background:
+    linear-gradient(135deg,var(--sim-grid) 1px,transparent 1px) 0 0/28px 28px,
+    linear-gradient(45deg,var(--sim-grid) 1px,transparent 1px) 0 0/28px 28px;
+  -webkit-mask:radial-gradient(ellipse 92% 80% at 50% 42%,#000 22%,transparent 88%);
+  mask:radial-gradient(ellipse 92% 80% at 50% 42%,#000 22%,transparent 88%);
+}
+html[data-scheme="original"] .phone::before{
+  background:
+    linear-gradient(var(--sim-grid) 1px,transparent 1px) 0 0/100% 34px,
+    linear-gradient(90deg,var(--sim-grid) 1px,transparent 1px) 0 0/34px 100%;
+}
+/* Subtle castle battlement silhouette in Crown Kingdom themes */
+.castle-bg{
+  position:absolute;left:0;right:0;bottom:76px;height:140px;pointer-events:none;z-index:0;opacity:.08;
+  color:var(--sim-gold);
+}
+html[data-scheme="original"] .castle-bg{display:none}
+.sun-dust{position:absolute;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.sun-dust i{
+  position:absolute;border-radius:50%;background:var(--sim-gold-hi);opacity:.26;
+  box-shadow:0 0 8px var(--sim-gold);animation:dust-float 7s ease-in-out infinite;
+}
+@keyframes dust-float{0%,100%{transform:translateY(0);opacity:.2}50%{transform:translateY(-14px);opacity:.48}}
+
+.phone-inner{position:relative;z-index:1;flex:1;min-height:0;display:flex;flex-direction:column;padding:12px 14px 0}
+.sim-topbar{display:flex;align-items:center;justify-content:space-between;height:38px;flex:none}
+.sim-pill-btn{
+  height:34px;padding:0 11px;border-radius:11px;display:inline-flex;align-items:center;gap:6px;
+  border:1px solid var(--sim-border);background:var(--sim-panel);color:var(--sim-ink);font-size:11.5px;font-weight:750;
+  box-shadow:0 6px 14px -8px var(--sim-shadow);
+}
+.sim-pill-btn.sq{width:34px;padding:0;justify-content:center}
+.sim-pill-btn svg{width:15px;height:15px;color:var(--sim-gold)}
+
+/* Simulator 1: Home */
+.sim-intro{text-align:center;margin-top:4px;flex:none}
+.sim-crown-badge{display:inline-flex;align-items:center;gap:7px;font-size:9px;font-weight:750;letter-spacing:.28em;color:var(--sim-kicker);text-transform:uppercase}
+.sim-crown-badge svg{width:14px;height:14px;color:var(--sim-gold)}
+html[data-scheme="original"] .sim-crown-badge svg{display:none}
+.sim-title{
+  margin:2px 0 0;font-size:clamp(22px,6vw,27px);font-weight:780;letter-spacing:.07em;line-height:1.12;
+  background:var(--sim-title-grad);-webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 3px 10px rgba(0,0,0,.22));
+}
+.sim-rule{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:6px;color:var(--sim-gold);opacity:.78}
+.sim-rule::before,.sim-rule::after{content:"";width:46px;height:1px;background:linear-gradient(90deg,transparent,currentColor)}
+.sim-rule::after{transform:scaleX(-1)}
+.sim-rule svg{width:10px;height:10px}
+
+.sim-level-row{
+  margin:8px auto 0;width:92%;display:flex;align-items:center;gap:7px;padding:5px 9px 5px 11px;
+  border-radius:999px;border:1px solid var(--sim-border);background:var(--sim-panel);
+  box-shadow:0 10px 22px -14px var(--sim-shadow);flex:none;
+}
+.sim-lv-num{font-size:12px;font-weight:750;color:var(--sim-gold-hi);white-space:nowrap}
+.sim-lv-info{
+  width:17px;height:17px;border-radius:50%;display:grid;place-items:center;flex:none;
+  font:italic 700 10.5px Georgia,serif;color:var(--sim-gold);border:1px solid var(--sim-border);
+}
+.sim-lv-bar{flex:1;display:grid;grid-template-columns:repeat(10,1fr);gap:3px;height:7px}
+.sim-lv-bar i{border-radius:2px;background:var(--sim-surface)}
+.sim-lv-bar i.on{background:var(--sim-exp-on);box-shadow:0 0 8px var(--sim-exp-glow)}
+.sim-chest{position:relative;width:28px;height:26px;flex:none}
+.sim-chest b{
+  position:absolute;top:-5px;right:-5px;min-width:14px;height:14px;border-radius:7px;padding:0 3px;
+  background:linear-gradient(135deg,#e53d56,#a81d33);color:#fff;font-size:9px;line-height:14px;text-align:center;
+  box-shadow:0 0 0 1.5px var(--sim-bg);
+}
+
+.sim-stage{
+  flex:1;min-height:0;position:relative;display:grid;place-items:center;margin:4px 0;
+}
+.sim-halo{
+  position:absolute;width:270px;height:270px;border-radius:50%;
+  background:radial-gradient(circle,var(--sim-halo-1) 0%,var(--sim-halo-2) 38%,transparent 70%);
+}
+.sim-astrolabe{
+  position:absolute;width:252px;height:252px;border-radius:50%;pointer-events:none;
+  border:1px dashed var(--sim-border);opacity:.72;
+}
+.sim-astrolabe::before{
+  content:"";position:absolute;inset:18px;border-radius:50%;border:1px solid var(--sim-border);opacity:.65;
+}
+.sim-astrolabe::after{
+  content:"✦";position:absolute;left:50%;top:-7px;transform:translateX(-50%);font-size:11px;color:var(--sim-gold);
+}
+.sim-pack-mock{
+  position:relative;width:154px;height:222px;z-index:2;
+  filter:drop-shadow(0 20px 22px rgba(0,0,0,.45));
+  transition:transform .3s var(--ease);
+}
+.sim-pack-mock:hover{transform:translateY(-4px) scale(1.02)}
+.sim-pack-mock svg{width:100%;height:100%;display:block}
+.sim-tear-hint{
+  position:absolute;left:20%;right:20%;top:15%;height:2px;z-index:3;pointer-events:none;
+  background:linear-gradient(90deg,transparent,var(--sim-gold-hi),#fff);border-radius:2px;
+}
+.sim-tear-hint::after{
+  content:"";position:absolute;right:-3px;top:-3px;width:8px;height:8px;border-radius:50%;
+  background:#fff;box-shadow:0 0 0 2px var(--sim-gold),0 0 12px var(--sim-gold-hi);
+}
+
+.sim-actions{flex:none;display:grid;gap:7px;margin-bottom:8px}
+.sim-cta-row{display:grid;grid-template-columns:1fr auto;gap:8px}
+.sim-open-btn{
+  height:42px;border-radius:13px;border:1px solid var(--sim-border-strong);
+  background:var(--sim-btn-bg);color:#fff8ec;font-size:14px;font-weight:750;letter-spacing:.16em;
+  box-shadow:0 10px 20px -12px var(--sim-shadow),inset 0 1px 0 rgba(255,255,255,.22);
+}
+.sim-batch-btn{
+  height:42px;padding:0 13px;border-radius:13px;border:1px solid var(--sim-border);
+  background:var(--sim-panel);color:var(--sim-gold-hi);font-size:12.5px;font-weight:750;
+}
+.sim-burst-bar{
+  display:flex;align-items:center;gap:8px;padding:6px 10px;border-radius:11px;
+  border:1px solid color-mix(in srgb,var(--sim-accent) 45%,var(--sim-border));
+  background:var(--sim-panel);font-size:11px;font-weight:750;
+}
+.sim-burst-bar span{color:var(--sim-accent-hi);white-space:nowrap}
+html[data-scheme="alabaster"] .sim-burst-bar span{color:var(--sim-accent)}
+.sim-burst-track{flex:1;height:5px;border-radius:99px;background:var(--sim-surface);overflow:hidden}
+.sim-burst-track i{display:block;height:100%;width:72%;border-radius:99px;background:linear-gradient(90deg,var(--sim-accent),var(--sim-gold))}
+.sim-burst-bar b{color:var(--sim-soft);font-variant-numeric:tabular-nums}
+
+.sim-tray{
+  flex:none;display:flex;gap:8px;padding:7px 10px;border-radius:14px;margin-bottom:8px;
+  border:1px solid var(--sim-border);background:var(--sim-panel-2);overflow:hidden;
+}
+.tray-mini{flex:none;width:44px;height:62px;position:relative}
+.tray-mini svg{width:100%;height:100%}
+.tray-mini b{
+  position:absolute;top:-2px;right:-4px;padding:1px 5px;border-radius:99px;font-size:9px;
+  background:var(--sim-panel);color:var(--sim-gold-hi);border:1px solid var(--sim-border);
+}
+
+/* Shared Dock */
+.sim-dock-wrap{flex:none;padding-bottom:10px}
+.sim-dock{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:4px;padding:4px;border-radius:15px;
+  border:1px solid var(--sim-border);background:var(--sim-dock-bg);
+  box-shadow:0 12px 24px -12px var(--sim-shadow);
+}
+.sim-tab{
+  height:38px;border-radius:11px;display:flex;align-items:center;justify-content:center;gap:5px;
+  font-size:11.5px;font-weight:750;color:var(--sim-soft);position:relative;
+}
+.sim-tab svg{width:16px;height:16px}
+.sim-tab.active{
+  background:var(--sim-dock-active);color:var(--sim-gold-hi);
+  box-shadow:inset 0 0 0 1px var(--sim-border);
+}
+.sim-tab .dot-badge{
+  position:absolute;top:2px;right:6px;min-width:14px;height:14px;border-radius:7px;padding:0 3px;
+  background:linear-gradient(135deg,#e53d56,#a81d33);color:#fff;font-size:8.5px;line-height:14px;text-align:center;
+}
+.sim-foot{display:flex;align-items:center;justify-content:space-between;padding:5px 2px 0;font-size:10.5px;color:var(--sim-dim)}
+.sim-foot b{color:var(--sim-gold-hi)}
+
+/* Simulator 2: Binder */
+.sim-binder{
+  flex:1;min-height:0;display:flex;flex-direction:column;gap:8px;margin-top:6px;margin-bottom:8px;
+  padding:12px 12px 10px 15px;border-radius:16px;border:1px solid var(--sim-border);
+  background:var(--sim-spine),var(--sim-binder-bg);
+  box-shadow:0 16px 32px -18px var(--sim-shadow);overflow:hidden;
+}
+.sim-binder-head{display:flex;align-items:baseline;justify-content:space-between}
+.sim-binder-head h3{margin:0;font-size:20px;letter-spacing:.06em}
+.sim-binder-head span{font-size:12px;font-weight:750;color:var(--sim-gold-hi)}
+.sim-progress{height:7px;border-radius:99px;background:var(--sim-surface);overflow:hidden}
+.sim-progress i{display:block;height:100%;width:64%;border-radius:99px;background:linear-gradient(90deg,var(--sim-accent),var(--sim-gold))}
+.sim-layers{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:6px 8px;border-radius:10px;background:var(--sim-surface);border:1px solid var(--sim-border);font-size:10px}
+.sim-layers div span{display:block;color:var(--sim-dim)}
+.sim-layers div b{display:block;color:var(--sim-ink);font-size:11px;margin-top:1px}
+.sim-chips{display:flex;gap:5px;overflow:hidden}
+.sim-chip{padding:5px 9px;border-radius:8px;font-size:11px;font-weight:700;border:1px solid var(--sim-border);background:var(--sim-surface);color:var(--sim-soft);white-space:nowrap}
+.sim-chip.on{background:linear-gradient(180deg,var(--sim-gold),color-mix(in srgb,var(--sim-gold) 75%,#6e4912));color:#231705;border-color:transparent}
+html[data-scheme="alabaster"] .sim-chip.on{color:#fffaf0}
+
+.sim-album-grid{
+  flex:1;min-height:0;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;
+  padding:8px;border-radius:12px;border:1px solid var(--sim-border);background:var(--sim-panel-2);
+}
+.pocket{display:flex;flex-direction:column;gap:4px;min-width:0}
+.pocket-art{
+  aspect-ratio:59/86;border-radius:7px;position:relative;overflow:hidden;background:var(--sim-pocket-bg);
+  border:1px solid var(--sim-border);box-shadow:0 6px 12px -8px var(--sim-shadow);
+}
+.pocket-art.studio{
+  background:linear-gradient(160deg,#f7f3ea 0%,#e9e0cf 58%,#dacdb5 100%);
+}
+html[data-scheme="original"] .pocket-art.studio{
+  background:linear-gradient(160deg,#f3f6f9 0%,#e1e8f0 56%,#cfd9e4 100%);
+}
+.pocket-art.studio::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  clip-path:polygon(14% 0%,48% 0%,78% 100%,44% 100%);
+  background:rgba(210,170,92,.22);
+}
+html[data-scheme="original"] .pocket-art.studio::after{background:rgba(126,160,184,.24)}
+.pocket-art img{position:relative;z-index:2;width:100%;height:100%;object-fit:cover;object-position:center top}
+.pocket-art.studio img{object-fit:contain;object-position:center bottom;transform:scale(.95)}
+.pocket-count{
+  position:absolute;z-index:3;right:4px;bottom:4px;padding:1px 5px;border-radius:4px;font-size:9px;font-weight:750;
+  background:rgba(16,13,22,.88);color:var(--st-gold-hi);border:1px solid rgba(229,193,108,.45);
+}
+.pocket-empty{display:grid;place-items:center}
+.pocket-empty-frame{
+  width:68%;height:68%;border-radius:6px;border:1px dashed var(--sim-border);
+  display:grid;place-items:center;color:var(--sim-gold);opacity:.55;
+}
+.pocket-name{font-size:10.5px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--sim-ink)}
+.pocket.dim .pocket-name{color:var(--sim-dim)}
+
+/* Simulator 3: Market */
+.sim-market{flex:1;min-height:0;display:flex;flex-direction:column;gap:8px;margin-top:6px;margin-bottom:8px;overflow:hidden}
+.sim-market-box{
+  padding:9px;border-radius:14px;border:1px solid var(--sim-border);background:var(--sim-free-bg);
+}
+.sim-market-box.paid{background:var(--sim-paid-bg);flex:1;min-height:0;display:flex;flex-direction:column}
+.sim-mhead{display:flex;align-items:center;justify-content:space-between;margin-bottom:7px}
+.sim-mhead b{font-size:12.5px;letter-spacing:.06em;padding-left:8px;border-left:3px solid var(--sim-sky)}
+.sim-market-box.paid .sim-mhead b{border-left-color:var(--sim-accent)}
+.sim-timer{font-size:10px;padding:2px 8px;border-radius:99px;border:1px solid var(--sim-border);background:var(--sim-panel);color:var(--sim-soft)}
+.sim-specials{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.sim-free-card{
+  display:flex;align-items:center;gap:8px;padding:7px;border-radius:11px;border:1px solid var(--sim-border);background:var(--sim-panel);
+}
+.sim-free-card svg{width:34px;height:48px;flex:none}
+.sim-free-card b{display:block;font-size:11px;margin-bottom:2px}
+.sim-free-card button{
+  width:100%;height:24px;border-radius:7px;font-size:10.5px;font-weight:750;
+  background:linear-gradient(180deg,var(--sim-gold),color-mix(in srgb,var(--sim-gold) 75%,#734d14));color:#231705;
+}
+html[data-scheme="alabaster"] .sim-free-card button{color:#fffaf0}
+
+.sim-paid-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;flex:1}
+.sim-offer{
+  border-radius:11px;border:1px solid var(--sim-border);background:var(--sim-slot-bg);
+  padding:7px 6px;display:flex;flex-direction:column;align-items:center;gap:4px;
+}
+.sim-offer svg{width:46px;height:64px}
+.sim-offer-card-art{width:46px;height:64px;border-radius:5px;overflow:hidden;border:1px solid var(--sim-gold)}
+.sim-offer-card-art img{width:100%;height:100%;object-fit:cover;object-position:center top}
+.sim-offer b{font-size:10.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.sim-price{
+  margin-top:auto;width:100%;height:24px;border-radius:7px;border:1px solid var(--sim-border);
+  background:var(--sim-panel);display:inline-flex;align-items:center;justify-content:center;gap:4px;
+  font-size:11px;font-weight:750;color:var(--sim-gold-hi);
+}
+.sim-price img{width:14px;height:14px;object-fit:contain}
+
+/* Module 3: Covers & Card Backs & Icon Comparisons */
+.compare-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+@media(max-width:960px){.compare-grid{grid-template-columns:1fr}}
+.cover-pair{
+  border-radius:18px;border:1px solid var(--st-line);background:var(--st-card);padding:16px 18px;
+  display:flex;flex-direction:column;gap:12px;
+}
+.cover-pair-head{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.cover-pair-head strong{font-size:15px}
+.cover-pair-stages{display:grid;grid-template-columns:1fr 24px 1fr;align-items:center;gap:10px}
+.cover-box{display:flex;flex-direction:column;align-items:center;gap:8px;padding:12px;border-radius:13px;background:var(--st-card-2);border:1px solid var(--st-line)}
+.cover-box img,.cover-box svg{width:100%;max-width:170px;height:auto;filter:drop-shadow(0 14px 16px rgba(0,0,0,.48))}
+.cover-box span{font-size:11px;color:var(--st-dim);font-weight:700}
+.cover-arrow{text-align:center;color:var(--st-gold);font-weight:800;font-size:18px}
+
+/* Interactive 3D Flippable Card Backs */
+.cardback-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+@media(max-width:940px){.cardback-row{grid-template-columns:1fr}}
+.flip-demo{
+  border-radius:18px;border:1px solid var(--st-line);background:var(--st-card);padding:18px;
+  display:flex;flex-direction:column;align-items:center;gap:12px;
+}
+.flip-demo-meta{width:100%;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.flip-demo-meta strong{font-size:14px}
+.flip-stage{width:220px;aspect-ratio:59/86;perspective:1000px;cursor:pointer}
+.flip-body{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .72s cubic-bezier(.34,1.28,.5,1)}
+.flip-stage.is-front .flip-body{transform:rotateY(180deg)}
+.flip-face{
+  position:absolute;inset:0;border-radius:12px;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden;
+  box-shadow:0 18px 34px -14px rgba(0,0,0,.72);
+}
+.flip-front{transform:rotateY(180deg);padding:6px;background:linear-gradient(132deg,#eedbb0,#b08a48 30%,#f8ebca 52%,#7a5928 74%,#f2e4ba)}
+.flip-front-inner{
+  position:relative;width:100%;height:100%;border-radius:8px;overflow:hidden;
+  background:linear-gradient(160deg,#f7f3ea 0%,#e9e0cf 58%,#dacdb5 100%);
+  border:1px solid rgba(255,236,184,.72);
+}
+.flip-front-inner.cold-studio{background:linear-gradient(160deg,#f3f6f9 0%,#e1e8f0 56%,#cfd9e4 100%)}
+.flip-front-inner.cg-bg{background:#121017}
+.flip-front-inner.portrait::before{
+  content:"";position:absolute;inset:0;clip-path:polygon(12% 0%,46% 0%,78% 100%,44% 100%);
+  background:rgba(210,170,92,.25);
+}
+.flip-front-inner.cold-studio.portrait::before{background:rgba(126,160,184,.25)}
+.flip-front-inner img{position:relative;z-index:2;width:100%;height:100%;object-fit:cover;object-position:center top}
+.flip-front-inner.portrait img{object-fit:contain;object-position:center bottom;transform:scale(.95)}
+.flip-nameplate{
+  position:absolute;left:8px;right:8px;bottom:8px;z-index:3;padding:7px 9px;border-radius:7px;
+  background:linear-gradient(180deg,rgba(18,16,24,.72),rgba(14,12,18,.92));
+  border:1px solid rgba(229,193,108,.45);color:#f6f1e6;
+}
+.flip-nameplate small{display:block;font-size:8.5px;letter-spacing:.18em;color:#e5c16c}
+.flip-nameplate b{display:block;font-size:13px;margin-top:1px}
+
+/* New Crown Kingdom Card Back Styles */
+.ck-back{
+  --cb-hi:#e5c16c;--cb-mid:#282135;--cb-lo:#120f1a;--cb-rule:rgba(229,193,108,.34);
+  background:
+    repeating-linear-gradient(135deg,transparent 0 13px,var(--cb-rule) 13px 14px,transparent 14px 28px),
+    radial-gradient(ellipse at 50% 42%,var(--cb-mid),var(--cb-lo) 74%);
+  box-shadow:inset 0 0 0 1.5px var(--cb-hi),inset 0 0 0 4px rgba(0,0,0,.45),0 18px 34px -14px rgba(0,0,0,.72);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;padding:18px;
+}
+.ck-back.pilgrim{--cb-hi:#f1dfc0;--cb-mid:#3d2330;--cb-lo:#171019;--cb-rule:rgba(241,223,192,.26)}
+.ck-back.cg{--cb-hi:#e9c372;--cb-mid:#2d1a26;--cb-lo:#100b14;--cb-rule:rgba(233,195,114,.3)}
+.ck-back-frame{
+  position:absolute;inset:10px;border:1px solid var(--cb-hi);border-radius:8px;opacity:.62;pointer-events:none;
+}
+.ck-back-frame::after{
+  content:"✦";position:absolute;top:-7px;left:50%;transform:translateX(-50%);background:var(--cb-lo);padding:0 5px;font-size:9px;color:var(--cb-hi);
+}
+.ck-medallion{
+  width:118px;height:118px;border-radius:50%;border:1.5px solid var(--cb-hi);
+  background:radial-gradient(circle,var(--cb-mid),var(--cb-lo) 78%);
+  display:grid;place-items:center;position:relative;
+  box-shadow:0 0 0 5px rgba(0,0,0,.35),0 0 26px -6px var(--cb-hi);
+}
+.ck-medallion::before{content:"";position:absolute;inset:7px;border-radius:50%;border:1px dashed var(--cb-rule)}
+.ck-medallion img{width:76px;height:76px;object-fit:contain;filter:drop-shadow(0 0 8px rgba(255,236,184,.45))}
+.ck-medallion svg{width:72px;height:72px;color:var(--cb-hi);filter:drop-shadow(0 0 8px rgba(229,193,108,.45))}
+.ck-back-label{margin-top:16px;padding-top:8px;width:78%;border-top:1px solid var(--cb-rule);text-align:center;color:#f7f2e6}
+.ck-back-label b{display:block;font-size:14px;letter-spacing:.14em}
+.ck-back-label small{display:block;margin-top:4px;font-size:8px;letter-spacing:.26em;color:var(--cb-hi);font-family:ui-monospace,Consolas,monospace}
+
+/* Icon & Asset Comparison Cards */
+.icon-audit-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+@media(max-width:900px){.icon-audit-grid{grid-template-columns:1fr}}
+.icon-card{border-radius:18px;border:1px solid var(--st-line);background:var(--st-card);padding:18px 20px;display:flex;flex-direction:column;gap:14px}
+.icon-card-head{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.icon-card-head strong{font-size:15px}
+.icon-vs{display:grid;grid-template-columns:1fr 24px 1fr;align-items:center;gap:12px}
+.icon-well{
+  border-radius:13px;border:1px solid var(--st-line);background:var(--st-card-2);padding:14px 12px;
+  display:flex;flex-direction:column;align-items:center;gap:9px;text-align:center;
+}
+.icon-well span{font-size:11px;color:var(--st-dim);font-weight:700}
+.icon-row{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap}
+.icon-row svg,.icon-row img{width:34px;height:34px;object-fit:contain}
+.icon-row.big svg,.icon-row.big img{width:54px;height:54px}
+
+/* Module 4: Full Asset Audit Table */
+.audit-table-wrap{overflow:auto;border-radius:16px;border:1px solid var(--st-line);background:var(--st-card)}
+.audit-table{width:100%;border-collapse:collapse;font-size:12.5px;text-align:left}
+.audit-table th,.audit-table td{padding:11px 14px;border-bottom:1px solid var(--st-line);vertical-align:top}
+.audit-table th{font-size:11px;letter-spacing:.08em;color:var(--st-gold);background:var(--st-card-2);white-space:nowrap}
+.audit-table tr:last-child td{border-bottom:0}
+.audit-table code{font-family:ui-monospace,Consolas,monospace;font-size:11px;color:var(--st-gold);background:rgba(229,193,108,.1);padding:2px 5px;border-radius:4px}
+</style>
+</head>
+<body>
+
+<header class="studio-bar">
+  <div class="studio-bar-inner">
+    <div class="studio-brand">
+      <div class="studio-crest"><img src="../../logo/nikke-squad-icons/icn_weissritter.avif" alt="白骑士部队徽记"></div>
+      <div>
+        <small>CROWN KINGDOM REBRAND STUDIO</small>
+        <strong>皇冠王国主题 · 美术重置与视觉预览工作台</strong>
+      </div>
+    </div>
+    <div class="studio-controls">
+      <div class="ctrl-group" role="group" aria-label="视觉配色方案">
+        <span class="ctrl-label">视觉方案</span>
+        <button type="button" class="ctrl-btn" data-scheme-btn="obsidian" aria-pressed="true">方案 A · 圣殿黑曜金（主推）</button>
+        <button type="button" class="ctrl-btn" data-scheme-btn="alabaster" aria-pressed="false">方案 B · 晨曦白石城堡</button>
+        <button type="button" class="ctrl-btn" data-scheme-btn="original" aria-pressed="false">原版对照 · 方舟卡册</button>
+      </div>
+      <div class="ctrl-group" role="group" aria-label="游戏名称切换">
+        <span class="ctrl-label">定名对比</span>
+        <button type="button" class="ctrl-btn" data-title-btn="archive" aria-pressed="true">皇冠王国收藏册</button>
+        <button type="button" class="ctrl-btn" data-title-btn="collection" aria-pressed="false">皇冠王国典藏卡</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- MODULE 1: DNA & PALETTE & NAMING -->
+  <section id="secDna">
+    <div class="section-head">
+      <div>
+        <div class="section-tag">01 / VISUAL DNA &amp; NAMING</div>
+        <h2>皇冠王国美术元素采集、配色定义与改名建议</h2>
+      </div>
+      <p>从工作区现有官方素材（白骑士徽记、皇冠/钟鸣立绘、LAST KINGDOM 活动 CG）中提取王权与白石视觉基因，并针对开包与全息闪箔展示构建可切换配色。</p>
+    </div>
+
+    <div class="dna-grid">
+      <div class="panel">
+        <h3>官方视觉素材依据与提取色卡</h3>
+        <div class="ref-strip">
+          <div class="ref-item">
+            <div class="ref-thumb contain"><img src="../../logo/nikke-squad-icons/icn_weissritter.avif" alt="白骑士部队徽记"></div>
+            <div class="ref-meta"><b>白骑士徽记</b><span>盾徽 · 三塔城垛 · 四芒星</span></div>
+          </div>
+          <div class="ref-item">
+            <div class="ref-thumb"><img src="../../卡面图3/c330.avif" alt="皇冠立绘"></div>
+            <div class="ref-meta"><b>皇冠 C330</b><span>象牙白 · 黑曜 · 锻金 · 红宝</span></div>
+          </div>
+          <div class="ref-item">
+            <div class="ref-thumb"><img src="../../卡面图3/c331.avif" alt="钟鸣立绘"></div>
+            <div class="ref-meta"><b>钟鸣 C331</b><span>明黄锻金 · 黑白金菱格</span></div>
+          </div>
+          <div class="ref-item">
+            <div class="ref-thumb"><img src="../../archive/01-备份/_backup/card-art-2-originals-2026-12-03/EventScene_lastkingdom_09.png" alt="Last Kingdom 城堡"></div>
+            <div class="ref-meta"><b>城堡白昼</b><span>石灰岩城墙 · 暖金尘光</span></div>
+          </div>
+          <div class="ref-item">
+            <div class="ref-thumb"><img src="../../archive/01-备份/_backup/card-art-2-originals-2026-12-03/EventScene_lastkingdom_14.png" alt="Last Kingdom 麦浪"></div>
+            <div class="ref-meta"><b>光耀麦田</b><span>天穹蔚蓝 · 圣光金辉</span></div>
+          </div>
+        </div>
+
+        <div class="swatch-grid">
+          <div class="swatch"><i style="background:#121017"></i><div><b>圣殿黑曜底色</b><code>#121017</code><span>皇冠内衬战靴 · 方案 A 基底</span></div></div>
+          <div class="swatch"><i style="background:#f6f1e6"></i><div><b>珍珠象牙白石</b><code>#F6F1E6</code><span>皇冠披风 · 方案 B 基底</span></div></div>
+          <div class="swatch"><i style="background:#e5c16c"></i><div><b>王室锻金</b><code>#E5C16C</code><span>王冠长枪 · 核心金边主色</span></div></div>
+          <div class="swatch"><i style="background:#c82e46"></i><div><b>骑士绯红</b><code>#C82E46</code><span>领口宝石 · 王权解放/角标</span></div></div>
+          <div class="swatch"><i style="background:#6da3e8"></i><div><b>天穹蓝宝</b><code>#6DA3E8</code><span>皇冠双眸 · 免费补给/高光</span></div></div>
+          <div class="swatch"><i style="background:#b5842a"></i><div><b>古铜铭刻金</b><code>#B5842A</code><span>白昼阳光铜 · 方案 B 边框</span></div></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3>游戏改名方案对比（点击切换下方实时预览）</h3>
+        <div class="naming-cards">
+          <button type="button" class="name-option active" data-title-btn="archive">
+            <div class="name-option-top">
+              <strong>皇冠王国收藏册</strong>
+              <span class="pill">推荐 · 贴合图鉴收集核心</span>
+            </div>
+            <div class="name-kicker">CROWN KINGDOM ARCHIVE</div>
+            <div class="name-desc">
+              7 字标题完美贴合「开包 → 收录 672 格图鉴 → 收集 27 款闪箔」的核心玩法，“收藏册”自然延续原「方舟卡册」品牌认知；英文副标 <code>CROWN KINGDOM ARCHIVE</code> 与现有卡背铭文结构无缝兼容。
+            </div>
+          </button>
+
+          <button type="button" class="name-option" data-title-btn="collection">
+            <div class="name-option-top">
+              <strong>皇冠王国典藏卡</strong>
+              <span class="pill crimson">备选 · 强化集换商品感</span>
+            </div>
+            <div class="name-kicker">CROWN KINGDOM COLLECTION</div>
+            <div class="name-desc">
+              更偏向实体 TCG 典藏卡系列，对“抽卡 / 闪箔稀有度 / 签绘卡”的吸引力很强，但与「图鉴」「档案等级」的语义关联略弱于“收藏册”。可将“典藏卡”作为卡包封套副标（如 <code>皇冠王国收藏册 · 典藏卡系列</code>）。
+            </div>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODULE 2: 3 LIVE MOBILE SCREEN SIMULATORS -->
+  <section id="secScreens">
+    <div class="section-head">
+      <div>
+        <div class="section-tag">02 / LIVE UI PROTOTYPE (390px MOBILE)</div>
+        <h2>三大核心界面实时配色与布局预览</h2>
+      </div>
+      <p>使用顶部控制台一键在「方案 A 圣殿黑曜金」「方案 B 晨曦白石城堡」「原版方舟卡册」与两个新名称之间切换，即时对比层次、可读性与皇冠王国氛围。</p>
+    </div>
+
+    <div class="sim-grid">
+
+      <!-- SIM 1: HOME -->
+      <div class="phone-wrap">
+        <div class="phone-cap">
+          <b>01 · 主页与开包舞台</b>
+          <div class="mini-toggle" role="group" aria-label="预览卡包切换">
+            <button type="button" id="simPackBase" aria-pressed="true">普通包</button>
+            <button type="button" id="simPackPilgrim" aria-pressed="false">朝圣者包</button>
+          </div>
+        </div>
+        <div class="phone" id="simHome">
+          <svg class="castle-bg" viewBox="0 0 390 140" preserveAspectRatio="none" aria-hidden="true">
+            <path fill="currentColor" d="M0 140 V88 H24 V66 H36 V88 H48 V66 H60 V88 H84 V44 H96 V30 H108 V44 H120 V30 H132 V44 H146 V92 H174 V26 L195 6 L216 26 V92 H244 V44 H258 V30 H270 V44 H282 V30 H294 V44 H306 V88 H330 V66 H342 V88 H354 V66 H366 V88 H390 V140 Z"/>
+          </svg>
+          <div class="sun-dust" aria-hidden="true">
+            <i style="left:16%;top:22%;width:3px;height:3px;animation-delay:0s"></i>
+            <i style="left:78%;top:28%;width:4px;height:4px;animation-delay:1.4s"></i>
+            <i style="left:26%;top:58%;width:2.5px;height:2.5px;animation-delay:2.6s"></i>
+            <i style="left:82%;top:64%;width:3px;height:3px;animation-delay:3.8s"></i>
+          </div>
+          <div class="phone-inner">
+            <div class="sim-topbar">
+              <button type="button" class="sim-pill-btn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3.5 19.5v-7h5.7v7m0 0V5h5.6v14.5m0 0V9h5.7v10.5H3.5"/></svg>
+                <span>排行榜</span>
+              </button>
+              <button type="button" class="sim-pill-btn sq" aria-label="音效">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg>
+              </button>
+            </div>
+
+            <div class="sim-intro">
+              <div class="sim-crown-badge">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 18h18v2H3v-2zm0-2l2-9 4.5 4L12 4l2.5 7L19 7l2 9H3z"/></svg>
+                <span data-bind-kicker>CROWN KINGDOM ARCHIVE</span>
+              </div>
+              <h3 class="sim-title" data-bind-title>皇冠王国收藏册</h3>
+              <div class="sim-rule">
+                <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></svg>
+              </div>
+            </div>
+
+            <div class="sim-level-row">
+              <b class="sim-lv-num">Lv.38</b>
+              <span class="sim-lv-info">i</span>
+              <div class="sim-lv-bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div>
+              <div class="sim-chest">
+                <svg viewBox="0 0 32 30" width="28" height="26"><defs><linearGradient id="scE" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7f2e7"/><stop offset="1" stop-color="#cfc3ae"/></linearGradient><linearGradient id="scG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3c4"/><stop offset=".5" stop-color="#e5c16c"/><stop offset="1" stop-color="#9e6d21"/></linearGradient></defs><path d="M4 15h24v9a2.4 2.4 0 0 1-2.4 2.4H6.4A2.4 2.4 0 0 1 4 24z" fill="url(#scE)" stroke="url(#scG)" stroke-width="1.2"/><path d="M4 15v-3c0-3 5-5 12-5s12 2 12 5v3z" fill="#fffaf0" stroke="url(#scG)" stroke-width="1.2"/><path d="M8 7V9M12 6V9M20 6V9M24 7V9M3.5 15h25M9 15v11.4M23 15v11.4" stroke="url(#scG)" stroke-width="1.5" stroke-linecap="round"/><circle cx="16" cy="15.8" r="3.4" fill="url(#scG)"/><path d="M16 13.4l2 2.4-2 2.6-2-2.6z" fill="#c82e46"/></svg>
+                <b>3</b>
+              </div>
+            </div>
+
+            <div class="sim-stage">
+              <div class="sim-halo"></div>
+              <div class="sim-astrolabe"></div>
+              <div class="sim-pack-mock" id="simStagePack"></div>
+              <div class="sim-tear-hint"></div>
+            </div>
+
+            <div class="sim-actions">
+              <div class="sim-cta-row">
+                <button type="button" class="sim-open-btn">开启卡包</button>
+                <button type="button" class="sim-batch-btn">连开 ×5</button>
+              </div>
+              <div class="sim-burst-bar">
+                <span data-bind-burst>王权解放</span>
+                <div class="sim-burst-track"><i></i></div>
+                <b>72 / 100</b>
+              </div>
+            </div>
+
+            <div class="sim-tray" id="simTray"></div>
+
+            <div class="sim-dock-wrap">
+              <div class="sim-dock" data-dock-active="0"></div>
+              <div class="sim-foot"><span>🌐 中文 · ℹ</span><span>已开启 <b>128</b> 包</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SIM 2: BINDER -->
+      <div class="phone-wrap">
+        <div class="phone-cap">
+          <b>02 · 图鉴（皇冠王国收藏册）</b>
+          <span>精装书脊 · 王冠压印空槽</span>
+        </div>
+        <div class="phone">
+          <div class="phone-inner">
+            <div class="sim-topbar">
+              <button type="button" class="sim-pill-btn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3.5 19.5v-7h5.7v7m0 0V5h5.6v14.5m0 0V9h5.7v10.5H3.5"/></svg>
+                <span>排行榜</span>
+              </button>
+              <button type="button" class="sim-pill-btn sq" aria-label="音效">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg>
+              </button>
+            </div>
+
+            <div class="sim-binder">
+              <div class="sim-binder-head">
+                <h3 data-bind-binder-title>皇家图鉴</h3>
+                <span>64.3%</span>
+              </div>
+              <div class="sim-progress"><i></i></div>
+              <div class="sim-layers">
+                <div><span>卡面收集</span><b>432 / 672</b></div>
+                <div><span>闪箔收集</span><b>1,208 / 6,994</b></div>
+                <div><span>满闪箔卡面</span><b>19</b></div>
+              </div>
+              <div class="sim-chips">
+                <span class="sim-chip on">全部</span>
+                <span class="sim-chip">已收录</span>
+                <span class="sim-chip">朝圣者</span>
+                <span class="sim-chip">插画</span>
+                <span class="sim-chip">已收藏</span>
+              </div>
+
+              <div class="sim-album-grid">
+                <div class="pocket">
+                  <div class="pocket-art studio"><img src="../../卡面图3/c330.avif" alt="皇冠立绘"><span class="pocket-count">8/13</span></div>
+                  <span class="pocket-name">皇冠 · 立绘</span>
+                </div>
+                <div class="pocket">
+                  <div class="pocket-art"><img src="../../卡面图/burst_c330_00.avif" alt="皇冠爆裂" onerror="this.src='../../卡面图3/c330.avif'"><span class="pocket-count">14/14</span></div>
+                  <span class="pocket-name">皇冠 · 爆裂</span>
+                </div>
+                <div class="pocket">
+                  <div class="pocket-art studio"><img src="../../卡面图3/c331.avif" alt="钟鸣立绘"><span class="pocket-count">4/13</span></div>
+                  <span class="pocket-name">钟鸣 · 立绘</span>
+                </div>
+                <div class="pocket">
+                  <div class="pocket-art"><img src="../../archive/01-备份/_backup/card-art-2-originals-2026-12-03/EventScene_lastkingdom_09.png" alt="吉洛与塔洛斯"><span class="pocket-count">3/4</span></div>
+                  <span class="pocket-name">吉洛 &amp; 塔洛斯</span>
+                </div>
+                <div class="pocket dim">
+                  <div class="pocket-art pocket-empty">
+                    <div class="pocket-empty-frame">
+                      <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M3 18h18v2H3v-2zm0-2l2-9 4.5 4L12 4l2.5 7L19 7l2 9H3z"/></svg>
+                    </div>
+                  </div>
+                  <span class="pocket-name">白骑士 · 未收录</span>
+                </div>
+                <div class="pocket dim">
+                  <div class="pocket-art pocket-empty">
+                    <div class="pocket-empty-frame">
+                      <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 2l2.6 7.4L22 12l-7.4 2.6L12 22l-2.6-7.4L2 12l7.4-2.6z"/></svg>
+                    </div>
+                  </div>
+                  <span class="pocket-name">释放 · 未收录</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="sim-dock-wrap">
+              <div class="sim-dock" data-dock-active="1"></div>
+              <div class="sim-foot"><span>🌐 中文 · ℹ</span><span>已开启 <b>128</b> 包</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SIM 3: MARKET -->
+      <div class="phone-wrap">
+        <div class="phone-cap">
+          <b>03 · 商店（王国补给库）</b>
+          <span>天蓝免费区 × 绯红兑换架</span>
+        </div>
+        <div class="phone">
+          <div class="phone-inner">
+            <div class="sim-topbar">
+              <button type="button" class="sim-pill-btn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3.5 19.5v-7h5.7v7m0 0V5h5.6v14.5m0 0V9h5.7v10.5H3.5"/></svg>
+                <span>排行榜</span>
+              </button>
+              <button type="button" class="sim-pill-btn sq" aria-label="音效">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg>
+              </button>
+            </div>
+
+            <div class="sim-market">
+              <div class="sim-market-box">
+                <div class="sim-mhead">
+                  <b>免费补给</b>
+                  <span class="sim-timer">补货 09:42</span>
+                </div>
+                <div class="sim-specials">
+                  <div class="sim-free-card">
+                    <div data-mini-pack="base"></div>
+                    <div style="min-width:0;flex:1"><b>基础补给 ×10</b><button type="button">领取</button></div>
+                  </div>
+                  <div class="sim-free-card">
+                    <div data-mini-pack="pilgrim"></div>
+                    <div style="min-width:0;flex:1"><b>朝圣者单张</b><button type="button">领取</button></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="sim-market-box paid">
+                <div class="sim-mhead">
+                  <b>王室兑换货架</b>
+                  <span class="sim-timer">余额 148 · 刷新 5</span>
+                </div>
+                <div class="sim-paid-grid">
+                  <div class="sim-offer">
+                    <div data-mini-pack="base"></div>
+                    <b>普通包 3张</b>
+                    <button type="button" class="sim-price"><img src="../../logo/crown_voucher.svg" alt="">18</button>
+                  </div>
+                  <div class="sim-offer">
+                    <div data-mini-pack="pilgrim"></div>
+                    <b>朝圣者包 1张</b>
+                    <button type="button" class="sim-price"><img src="../../logo/crown_voucher.svg" alt="">18</button>
+                  </div>
+                  <div class="sim-offer">
+                    <div data-mini-pack="iron"></div>
+                    <b>铁属性 3张</b>
+                    <button type="button" class="sim-price"><img src="../../logo/crown_voucher.svg" alt="">22</button>
+                  </div>
+                  <div class="sim-offer">
+                    <div data-mini-pack="bunny"></div>
+                    <b>兔女郎 1张</b>
+                    <button type="button" class="sim-price"><img src="../../logo/crown_voucher.svg" alt="">18</button>
+                  </div>
+                  <div class="sim-offer">
+                    <div data-mini-pack="other"></div>
+                    <b>其他包 3张</b>
+                    <button type="button" class="sim-price"><img src="../../logo/crown_voucher.svg" alt="">14</button>
+                  </div>
+                  <div class="sim-offer">
+                    <div class="sim-offer-card-art"><img src="../../卡面图3/c330.avif" alt="直购皇冠"></div>
+                    <b>皇冠 · 闪箔</b>
+                    <button type="button" class="sim-price"><img src="../../logo/crown_voucher.svg" alt="">60</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="sim-dock-wrap">
+              <div class="sim-dock" data-dock-active="3"></div>
+              <div class="sim-foot"><span>🌐 中文 · ℹ</span><span>已开启 <b>128</b> 包</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- MODULE 3: PACK COVERS, CARD BACKS & ICONS -->
+  <section id="secAssets">
+    <div class="section-head">
+      <div>
+        <div class="section-tag">03 / ASSET UPGRADE &amp; RESET SHOWCASE</div>
+        <h2>重点美术资产升级 / 重置对照</h2>
+      </div>
+      <p>左侧为当前「方舟卡册」原版资产，右侧为「皇冠王国」升级/重置版预览。卡背支持点击 3D 翻转查看正面与立绘底纹对比。</p>
+    </div>
+
+    <div class="compare-grid">
+      <div class="cover-pair">
+        <div class="cover-pair-head"><strong>01 · 普通包（主推重置）</strong><span class="pill crimson">重置中心徽章与封套</span></div>
+        <div class="cover-pair-stages">
+          <div class="cover-box"><img src="../卡包封面方案/covers/01-普通包.svg" alt="原版普通包"><span>原版：方舟 &lt;A&gt; 铁灰铝箔</span></div>
+          <div class="cover-arrow">→</div>
+          <div class="cover-box" data-new-cover="base"><span>新版：白骑士王冠盾徽 × 香槟金封口</span></div>
+        </div>
+      </div>
+
+      <div class="cover-pair">
+        <div class="cover-pair-head"><strong>05 · 朝圣者包（皇家主力升级）</strong><span class="pill">升级：象牙白 × 绯红 × 锻金</span></div>
+        <div class="cover-pair-stages">
+          <div class="cover-box"><img src="../卡包封面方案/covers/05-朝圣者包.svg" alt="原版朝圣者包"><span>原版：深炭灰铝箔</span></div>
+          <div class="cover-arrow">→</div>
+          <div class="cover-box" data-new-cover="pilgrim"><span>新版：皇家白金圣殿 + 原生朝圣者徽记</span></div>
+        </div>
+      </div>
+
+      <div class="cover-pair">
+        <div class="cover-pair-head"><strong>14 · 兔女郎包（统一皇家封套）</strong><span class="pill">升级：保留图标，统一金框封口</span></div>
+        <div class="cover-pair-stages">
+          <div class="cover-box"><img src="../卡包封面方案/covers/14-兔女郎包.svg" alt="原版兔女郎包"><span>原版：冷银方舟封套</span></div>
+          <div class="cover-arrow">→</div>
+          <div class="cover-box" data-new-cover="bunny"><span>新版：皇家玫金封套 + 四芒星框线</span></div>
+        </div>
+      </div>
+
+      <div class="cover-pair">
+        <div class="cover-pair-head"><strong>19 · 其他包（统一皇家封套）</strong><span class="pill">升级：保留矩阵徽，换暖金封套</span></div>
+        <div class="cover-pair-stages">
+          <div class="cover-box"><img src="../卡包封面方案/covers/19-其他包.svg" alt="原版其他包"><span>原版：冷蓝灰封套</span></div>
+          <div class="cover-arrow">→</div>
+          <div class="cover-box" data-new-cover="other"><span>新版：皇家钴蓝金框封套</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel" style="margin-top:20px">
+      <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:14px">
+        <h3 style="margin:0">卡背重置与透明立绘底纹对照（点击任意卡背即可 3D 翻面）</h3>
+        <div class="mini-toggle" role="group" aria-label="立绘摄影棚底纹对比">
+          <button type="button" id="studioWarmBtn" aria-pressed="true">立绘底纹：皇冠暖象牙白（建议）</button>
+          <button type="button" id="studioColdBtn" aria-pressed="false">原版冷灰底纹</button>
+        </div>
+      </div>
+      <div class="cardback-row">
+        <div class="flip-demo">
+          <div class="flip-demo-meta"><strong>默认 / 无企业卡背</strong><span class="pill crimson">重置方舟 &lt;A&gt; → 王冠盾徽</span></div>
+          <div class="flip-stage" data-flip>
+            <div class="flip-body">
+              <div class="flip-face ck-back">
+                <div class="ck-back-frame"></div>
+                <div class="ck-medallion">
+                  <svg viewBox="0 0 64 64" fill="currentColor"><path d="M16 14h32l-3 7H19l-3-7zm-2 10h36v13c0 11-7.5 18.5-18 22C21.5 55.5 14 48 14 37V24zm6-15h5v4h5V8h4v5h5V9h5v6H20V9zm12 20l3 7.5 7.5 3-7.5 3L32 50l-3-7.5-7.5-3 7.5-3L32 29z"/></svg>
+                </div>
+                <div class="ck-back-label"><b data-bind-title>皇冠王国收藏册</b><small data-bind-kicker>CROWN KINGDOM ARCHIVE</small></div>
+              </div>
+              <div class="flip-face flip-front">
+                <div class="flip-front-inner portrait">
+                  <img src="../../卡面图3/c330.avif" alt="皇冠">
+                  <div class="flip-nameplate"><small>PILGRIM // WEISSRITTER</small><b>皇冠 · 透明立绘</b></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <span style="font-size:11px;color:var(--st-dim)">点击卡片翻转查看透明立绘底纹</span>
+        </div>
+
+        <div class="flip-demo">
+          <div class="flip-demo-meta"><strong>朝圣者（PILGRIM）卡背</strong><span class="pill">白金绯红强化 · 原生徽记保留</span></div>
+          <div class="flip-stage" data-flip>
+            <div class="flip-body">
+              <div class="flip-face ck-back pilgrim">
+                <div class="ck-back-frame"></div>
+                <div class="ck-medallion">
+                  <img src="../../logo/native/manufacturer/pilgrim.avif" alt="Pilgrim">
+                </div>
+                <div class="ck-back-label"><b>朝圣者</b><small data-bind-kicker>CROWN KINGDOM ARCHIVE</small></div>
+              </div>
+              <div class="flip-face flip-front">
+                <div class="flip-front-inner portrait">
+                  <img src="../../卡面图3/c331.avif" alt="钟鸣">
+                  <div class="flip-nameplate"><small>PILGRIM // WEISSRITTER</small><b>钟鸣 · 透明立绘</b></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <span style="font-size:11px;color:var(--st-dim)">点击卡片翻转查看钟鸣立绘</span>
+        </div>
+
+        <div class="flip-demo">
+          <div class="flip-demo-meta"><strong>典藏映像（CG）卡背</strong><span class="pill">黑曜绯红金 · 四芒星胶片纹章</span></div>
+          <div class="flip-stage" data-flip>
+            <div class="flip-body">
+              <div class="flip-face ck-back cg">
+                <div class="ck-back-frame"></div>
+                <div class="ck-medallion">
+                  <svg viewBox="0 0 120 120" fill="currentColor"><path fill-rule="evenodd" d="M60 10 L96 24 L110 60 L96 96 L60 110 L24 96 L10 60 L24 24 Z M60 22 L87 33 L98 60 L87 87 L60 98 L33 87 L22 60 L33 33 Z"/><path fill-rule="evenodd" d="M60 28 L68 52 L92 60 L68 68 L60 92 L52 68 L28 60 L52 52 Z M60 51 L65 60 L60 69 L55 60 Z"/></svg>
+                </div>
+                <div class="ck-back-label"><b>典藏映像</b><small>ROYAL MEMORIAL ARCHIVE</small></div>
+              </div>
+              <div class="flip-face flip-front">
+                <div class="flip-front-inner cg-bg">
+                  <img src="../../archive/01-备份/_backup/card-art-2-originals-2026-12-03/EventScene_lastkingdom_14.png" alt="Last Kingdom CG">
+                  <div class="flip-nameplate"><small>UR // CG ARCHIVE</small><b>释放 · 典藏映像</b></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <span style="font-size:11px;color:var(--st-dim)">点击卡片翻转查看 LAST KINGDOM CG</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="icon-audit-grid" style="margin-top:20px">
+      <div class="icon-card">
+        <div class="icon-card-head"><strong>宝箱 SVG（主界面等级条旁）</strong><span class="pill crimson">重置为白骑士圣匣</span></div>
+        <div class="icon-vs">
+          <div class="icon-well">
+            <div class="icon-row big">
+              <svg viewBox="0 0 32 30"><defs><linearGradient id="ocE" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f3270"/><stop offset="1" stop-color="#140f28"/></linearGradient><linearGradient id="ocG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3c4"/><stop offset=".5" stop-color="#f1c75e"/><stop offset="1" stop-color="#b07a26"/></linearGradient></defs><path d="M3.5 15h25v8.9a2.6 2.6 0 0 1-2.6 2.6H6.1a2.6 2.6 0 0 1-2.6-2.6z" fill="url(#ocE)" stroke="url(#ocG)" stroke-width=".9"/><path d="M3.5 15v-3.1C3.5 8.6 8.5 6.5 16 6.5s12.5 2.1 12.5 5.4V15z" fill="#4f3e8c" stroke="url(#ocG)" stroke-width=".9"/><path d="M8.6 7.8V26.5M23.4 7.8V26.5M3.2 15h25.6" stroke="url(#ocG)" stroke-width="1.5" stroke-linecap="round"/><circle cx="16" cy="16.4" r="3.6" fill="url(#ocG)"/><path d="M16 13.7l2.1 2.5-2.1 3-2.1-3z" fill="#b77dff"/></svg>
+            </div>
+            <span>原版：暗紫方舟宝箱 + 紫晶</span>
+          </div>
+          <div class="cover-arrow">→</div>
+          <div class="icon-well">
+            <div class="icon-row big">
+              <svg viewBox="0 0 32 30"><defs><linearGradient id="ncE" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7f2e7"/><stop offset="1" stop-color="#cfc3ae"/></linearGradient><linearGradient id="ncG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3c4"/><stop offset=".5" stop-color="#e5c16c"/><stop offset="1" stop-color="#9e6d21"/></linearGradient></defs><path d="M4 15h24v9a2.4 2.4 0 0 1-2.4 2.4H6.4A2.4 2.4 0 0 1 4 24z" fill="url(#ncE)" stroke="url(#ncG)" stroke-width="1.2"/><path d="M4 15v-3c0-3 5-5 12-5s12 2 12 5v3z" fill="#fffaf0" stroke="url(#ncG)" stroke-width="1.2"/><path d="M8 7V9M12 6V9M20 6V9M24 7V9M3.5 15h25M9 15v11.4M23 15v11.4" stroke="url(#ncG)" stroke-width="1.5" stroke-linecap="round"/><circle cx="16" cy="15.8" r="3.4" fill="url(#ncG)"/><path d="M16 13.4l2 2.4-2 2.6-2-2.6z" fill="#c82e46"/></svg>
+            </div>
+            <span>新版：白骑士象牙圣匣 + 城垛 + 红宝</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="icon-card">
+        <div class="icon-card-head"><strong>底部导航 Dock 图标（4 枚）</strong><span class="pill crimson">重置为皇家纹章线稿</span></div>
+        <div class="icon-vs">
+          <div class="icon-well">
+            <div class="icon-row" style="color:var(--st-soft)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6.5 3.5h11l-1 3.5v11.5l1 2H6.5l1-2V7z"/><path d="M7.5 7h9M12 10.5l2.5 3-2.5 3-2.5-3z"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 7.5 13 5.5l2.5 13-8 2z"/><path d="M10.5 4.5h8.5v14h-8.5z"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 4.5h10v4.8c0 2.7-2.2 4.7-5 4.7s-5-2-5-4.7z"/><path d="M12 14v3.5M8.5 20.5h7"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3.5 9.5 5.6 4.5h12.8l2.1 5H3.5z"/><path d="M5.5 9.5v10h13v-10"/></svg>
+            </div>
+            <span>原版：方舟战术冷灰图标</span>
+          </div>
+          <div class="cover-arrow">→</div>
+          <div class="icon-well">
+            <div class="icon-row" style="color:var(--st-gold)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h12l-1 3v10.5l1 2.5H6l1-2.5V7z"/><path d="M7 7h10M12 10.5l1.1 2.4 2.4 1.1-2.4 1.1L12 17.5l-1.1-2.4L8.5 14l2.4-1.1z"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 4.5h11.5a1.5 1.5 0 0 1 1.5 1.5v12.5a1.5 1.5 0 0 1-1.5 1.5H5.5z"/><path d="M8.5 4.5v15.5M11.5 12.5l1-3.5 2 2 1.5-2.5 1.5 2.5 2-2 1 3.5z"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17h16v2.5H4zM4.5 14.5l1.5-7 3.8 3.5L12 5l2.2 6L18 7.5l1.5 7z"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 9l1.8-4.5h13.4L20.5 9c0 1.4-1.1 2.5-2.5 2.5S15.5 10.4 15.5 9c0 1.4-1.1 2.5-2.5 2.5S10.5 10.4 10.5 9c0 1.4-1.1 2.5-2.5 2.5S5.5 10.4 5.5 9"/><path d="M5.5 11.5v8h13v-8M10 19.5V15h4v4.5"/></svg>
+            </div>
+            <span>新版：封蜡卡包 · 王冠图鉴 · 王冠 · 城堡市集</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="icon-card">
+        <div class="icon-card-head"><strong>奖杯等级图标（5 阶圣杯）</strong><span class="pill">升级：王冠底座圣杯</span></div>
+        <div class="icon-vs">
+          <div class="icon-well">
+            <div class="icon-row">
+              <svg viewBox="0 0 32 32"><path d="M9 5h14v7a7 7 0 0 1-14 0z" fill="#e2e8f0" stroke="#7d8a9e"/><path d="M14.2 18.5h3.6l.7 4.5h-5z" fill="#7d8a9e"/><rect x="10" y="23" width="12" height="3.4" rx="1.2" fill="#e2e8f0" stroke="#7d8a9e"/></svg>
+              <svg viewBox="0 0 32 32"><path d="M9 5h14v7a7 7 0 0 1-14 0z" fill="#ffb347" stroke="#c96a08"/><path d="M14.2 18.5h3.6l.7 4.5h-5z" fill="#c96a08"/><rect x="10" y="23" width="12" height="3.4" rx="1.2" fill="#ffb347" stroke="#c96a08"/></svg>
+            </div>
+            <span>原版：通用平滑奖杯</span>
+          </div>
+          <div class="cover-arrow">→</div>
+          <div class="icon-well">
+            <div class="icon-row">
+              <svg viewBox="0 0 32 32"><path d="M8 7l3 3 5-5 5 5 3-3v5H8z" fill="#f6f1e6" stroke="#b5842a"/><path d="M9.5 12h13v5a6.5 6.5 0 0 1-13 0z" fill="#e5c16c" stroke="#9e6d21"/><path d="M14 23h4l.8 4h-5.6z" fill="#9e6d21"/><rect x="10" y="26.5" width="12" height="2.8" rx="1" fill="#f6f1e6" stroke="#9e6d21"/></svg>
+              <svg viewBox="0 0 32 32"><path d="M8 7l3 3 5-5 5 5 3-3v5H8z" fill="#fff0c4" stroke="#c82e46"/><path d="M9.5 12h13v5a6.5 6.5 0 0 1-13 0z" fill="#c82e46" stroke="#fff0c4"/><path d="M14 23h4l.8 4h-5.6z" fill="#e5c16c"/><rect x="10" y="26.5" width="12" height="2.8" rx="1" fill="#e5c16c" stroke="#8c5e14"/></svg>
+            </div>
+            <span>新版：白骑士王冠圣杯（金/绯红高阶）</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="icon-card">
+        <div class="icon-card-head"><strong>兑换券货币图标（二选一待确认）</strong><span class="pill">保留原生 vs 王室金徽券</span></div>
+        <div class="icon-vs">
+          <div class="icon-well">
+            <div class="icon-row big"><img src="../../logo/crown_voucher.svg" alt="sim_1007"></div>
+            <span>方案 1（保留）：游戏原生兑换券</span>
+          </div>
+          <div class="cover-arrow">vs</div>
+          <div class="icon-well">
+            <div class="icon-row big">
+              <svg viewBox="0 0 48 48"><defs><linearGradient id="tkG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff4cc"/><stop offset=".5" stop-color="#e5c16c"/><stop offset="1" stop-color="#9e6e1e"/></linearGradient></defs><path d="M6 15a4 4 0 0 0 4-4h28a4 4 0 0 0 4 4v5a3.5 3.5 0 0 0 0 7v5a4 4 0 0 0-4 4H10a4 4 0 0 0-4-4v-5a3.5 3.5 0 0 0 0-7z" fill="#231c2c" stroke="url(#tkG)" stroke-width="2"/><path d="M11 15h26v18H11z" fill="none" stroke="rgba(229,193,108,.4)" stroke-dasharray="2 2"/><path d="M18 28h12v2H18zm0-2l1.2-5 2.8 2.2 2-4.2 2 4.2 2.8-2.2 1.2 5z" fill="url(#tkG)"/><circle cx="24" cy="25.5" r="1.3" fill="#c82e46"/></svg>
+            </div>
+            <span>方案 2（重置）：王室金徽印章券</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODULE 4: COMPLETE AUDIT TABLE -->
+  <section id="secAudit">
+    <div class="section-head">
+      <div>
+        <div class="section-tag">04 / FULL ASSET INVENTORY</div>
+        <h2>全量美术资源升级 / 重置 / 保留清单</h2>
+      </div>
+      <p>正式施工前先冻结改动边界：核心卡面、27 款闪箔算法、签绘系统及玩家本地存档 Key 严格保持不变。</p>
+    </div>
+
+    <div class="audit-table-wrap">
+      <table class="audit-table">
+        <thead>
+          <tr><th>模块</th><th>对应源码 / 素材路径</th><th>动作</th><th>具体改造内容与注意事项</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><b>全局配色 Token</b></td><td><code>prototype/style.css</code> (<code>:root</code>)</td><td><span class="pill crimson">重置</span></td><td>移除冷调方舟夜空蓝（<code>#070a13</code> / <code>#6cd9f5</code>），切换为圣殿黑曜金（或晨曦白石）变量体系。</td></tr>
+          <tr><td><b>背景网格与星空 Canvas</b></td><td><code>prototype/style.css</code> + <code>06-visual-effects.js</code></td><td><span class="pill crimson">重置</span></td><td>36px 测绘网格改为钟鸣菱格暗纹 + 城堡剪影；青蓝散景粒子改为暖金日光尘埃与金色流星。</td></tr>
+          <tr><td><b>主标题区与 Kicker</b></td><td><code>prototype/方舟卡册.html</code> + <code>05-localization.js</code></td><td><span class="pill crimson">重置</span></td><td>增加白骑士王冠城垛徽记；标题改名并换象牙金渐变；<code>intro-rule</code> 改为四芒星分界。</td></tr>
+          <tr><td><b>等级条 / 全爆裂 / 宝箱</b></td><td><code>方舟卡册.html</code> (<code>#levelChest</code>) + <code>style.css</code></td><td><span class="pill crimson">重置</span></td><td>经验格改圣辉锻金；全爆裂改为「王权解放」绯红金条；宝箱重置为象牙白×城垛金×红宝石圣匣。</td></tr>
+          <tr><td><b>3D 卡包舞台与光环</b></td><td><code>style.css</code> + <code>03-art-and-pack-rendering.js</code></td><td><span class="pill">升级</span></td><td>保留 WebGL 鼓包/撕口引擎；雷达准星改皇家星盘与四芒星节点；<code>PACK_STAGE_GLOW</code> 调暖。</td></tr>
+          <tr><td><b>19 种卡包封面 SVG</b></td><td><code>development/卡包封面方案/生成封面.py</code> + <code>03-pack-cover-data.js</code></td><td><span class="pill">升级/重置</span></td><td>全 19 款换香槟金封口与皇家双线切角金框；<code>01 普通包</code> 重置为白骑士盾徽，<code>05 朝圣者包</code> 强化白金绯红；15 款原生图标保留。</td></tr>
+          <tr><td><b>卡背系统（6 种企业/CG）</b></td><td><code>07-card-interface.js</code> + <code>style.css</code></td><td><span class="pill">升级/重置</span></td><td>默认卡背方舟 <code>&lt;A&gt;</code> 重置为白骑士王冠盾徽；底标改 <code>CROWN KINGDOM ARCHIVE</code>；统一暖金光扫。</td></tr>
+          <tr><td><b>卡面主体、27 款闪箔与签绘</b></td><td><code>foil-runtime/</code> + <code>cards-css-runtime/</code> + <code>07-card-interface.js</code></td><td><span class="pill keep">保留</span></td><td>全息着色器、27 款闪箔材质、签绘字体与稀有度字形完全保留（透明立绘底纹可选微调暖白石色温）。</td></tr>
+          <tr><td><b>底部 Dock 与 4 枚图标</b></td><td><code>09-game-interface.js</code> (<code>ENTRY_ICONS</code>) + <code>style.css</code></td><td><span class="pill crimson">重置</span></td><td>替换为封蜡卡包、王冠图鉴册、王冠、城堡市集 4 枚皇家线稿图标；Dock 换黑曜锻金框与绯红角标。</td></tr>
+          <tr><td><b>图鉴 / 商店 / 奖杯 / 弹窗</b></td><td><code>style.css</code> + <code>11-trophies-and-startup.js</code></td><td><span class="pill">升级</span></td><td>图鉴加精装书脊与王冠空卡槽；商店分层白蓝免费区+绯红付费区；奖杯升级王冠圣杯；弹窗与榜单跟随主题色。</td></tr>
+          <tr><td><b>兑换券图标</b></td><td><code>logo/crown_voucher.svg</code></td><td><span class="pill">待确认</span></td><td>保留原生游戏券图标，或替换为本页展示的「王室金徽印章券」SVG。</td></tr>
+          <tr><td><b>构建脚本、本地化与存档</b></td><td><code>build-main.mjs</code> + <code>05-localization.js</code> + <code>05-save.js</code></td><td><span class="pill keep">保护兼容</span></td><td>同步更新构建入口名与 5 语翻译；<b>严禁修改 <code>nikke-card-archive-v3</code> 存档键</b>，确保老玩家收藏零丢失。</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+</main>
+
+<script>
+(() => {
+  const NAMES = {
+    archive: { zh: '皇冠王国收藏册', en: 'CROWN KINGDOM ARCHIVE', binder: '皇家收藏册' },
+    collection: { zh: '皇冠王国典藏卡', en: 'CROWN KINGDOM COLLECTION', binder: '皇家图鉴' },
+  };
+
+  function makePackSvg(kind, scheme, countLabel = '5张') {
+    const uid = 'pk_' + kind + '_' + Math.random().toString(36).slice(2, 7);
+    const isOrig = scheme === 'original';
+    const isLight = scheme === 'alabaster';
+
+    const palettes = {
+      base: isOrig
+        ? { bg1: '#202730', bg2: '#243c4b', bg3: '#0a1018', foil1: '#6c7376', foil2: '#edf0ea', accent: '#b9c8d4', title: '普通包', en: 'STANDARD / 01' }
+        : isLight
+          ? { bg1: '#fcf7ec', bg2: '#e7dac2', bg3: '#cdb997', foil1: '#a97620', foil2: '#fff2c8', accent: '#9d6d1e', title: '普通包', en: 'CROWN KINGDOM / 01', text: '#2b2017' }
+          : { bg1: '#292234', bg2: '#1d1727', bg3: '#0e0b14', foil1: '#9d7228', foil2: '#ffeec0', accent: '#e5c16c', title: '普通包', en: 'CROWN KINGDOM / 01' },
+      pilgrim: isOrig
+        ? { bg1: '#202730', bg2: '#34383a', bg3: '#0a1018', foil1: '#6c7376', foil2: '#edf0ea', accent: '#e2e3db', title: '朝圣者包', en: 'PILGRIM / 05' }
+        : { bg1: '#42222f', bg2: '#2b1623', bg3: '#140b12', foil1: '#b88630', foil2: '#fff5d6', accent: '#f3d99b', title: '朝圣者包', en: 'PILGRIM / 05' },
+      bunny: { bg1: '#491f34', bg2: '#2c1222', bg3: '#140912', foil1: '#a8782d', foil2: '#ffefc8', accent: '#f4a6c2', title: '兔女郎包', en: 'BUNNY / 14' },
+      iron: { bg1: '#352b42', bg2: '#241c2e', bg3: '#110d17', foil1: '#9e742c', foil2: '#ffefc8', accent: '#e5b869', title: '铁属性包', en: 'IRON / 13' },
+      other: { bg1: '#222d46', bg2: '#171f33', bg3: '#0b101c', foil1: '#9e742c', foil2: '#ffefc8', accent: '#9bbdf0', title: '其他包', en: 'OTHER / 19' },
+    };
+    const p = palettes[kind] || palettes.base;
+    const textInk = p.text || '#f8f5ec';
+    const subInk = p.text ? '#6d563f' : '#d8cfc0';
+
+    let centerArt = '';
+    if (kind === 'base') {
+      if (isOrig) {
+        centerArt = `<g fill="#f3f7fa"><path d="M300 282 L362 322 L346 338 L300 308 L254 338 L238 322 Z M210 342 L236 332 L222 418 L240 448 L212 456 L194 420 Z M390 342 L364 332 L378 418 L360 448 L388 456 L406 420 Z M300 442 L318 468 L300 494 L282 468 Z"/><path fill-rule="evenodd" d="M300 318 L368 468 L334 468 L319 432 L281 432 L266 468 L232 468 Z M300 356 L286 402 L314 402 Z"/></g>`;
+      } else {
+        // Crown Kingdom Weissritter Shield + Battlements + Starburst
+        centerArt = `
+          <g fill="${p.accent}">
+            <path d="M224 278 h152 l-12 24 H236 Z" opacity=".92"/>
+            <path d="M234 252 h22 v26 h-22 Z M272 246 h22 v32 h-22 Z M306 246 h22 v32 h-22 Z M344 252 h22 v26 h-22 Z"/>
+            <path fill-rule="evenodd" d="M214 312 h172 v88 c0 66-42 108-86 128 c-44-20-86-62-86-128 Z M234 332 v68 c0 52 30 85 66 103 c36-18 66-51 66-103 v-68 Z"/>
+            <path d="M300 350 l15 44 l44 15 l-44 15 l-15 44 l-15-44 l-44-15 l44-15 Z"/>
+            <path d="M188 332 L208 324 V412 L182 436 Z M412 332 L392 324 V412 L418 436 Z" opacity=".75"/>
+          </g>`;
+      }
+    } else if (kind === 'pilgrim') {
+      centerArt = `<image href="../../logo/native/manufacturer/pilgrim.avif" x="180" y="272" width="240" height="240" preserveAspectRatio="xMidYMid meet"/>`;
+    } else if (kind === 'bunny') {
+      centerArt = `<g fill="#fff2f7"><path fill-rule="evenodd" d="M278 378 L244 292 L256 270 L282 296 L296 370 Z M262 300 L276 314 L284 358 L272 358 Z"/><path d="M305 370 L318 318 L342 306 L324 378 Z M320 308 L348 274 L382 298 L368 328 L344 300 Z"/><path d="M300 414 L318 434 L300 454 L282 434 Z M276 430 L218 398 L206 434 L218 470 L276 438 Z M324 430 L382 398 L394 434 L382 470 L324 438 Z"/></g>`;
+    } else if (kind === 'iron') {
+      centerArt = `<image href="../../logo/native/element/iron.avif" x="185" y="276" width="230" height="230" preserveAspectRatio="xMidYMid meet"/>`;
+    } else {
+      centerArt = `<g fill="#eef4ff"><path d="M300 282 L344 318 L328 330 L300 306 L272 330 L256 318 Z M300 494 L344 458 L328 446 L300 470 L272 446 L256 458 Z M204 388 L242 342 L254 356 L228 388 L254 420 L242 434 Z M396 388 L358 342 L346 356 L372 388 L346 420 L358 434 Z"/><path fill-rule="evenodd" d="M300 326 L354 388 L300 450 L246 388 Z M300 352 L310 378 L336 388 L310 398 L300 424 L290 398 L264 388 L290 378 Z"/></g>`;
+    }
+
+    const topBrand = isOrig ? 'NIKKE' : 'CROWN KINGDOM';
+    const subBrand = isOrig ? 'COLLECTION' : 'ROYAL EDITION';
+    const corners = isOrig ? '' : `
+      <path d="M84 91 L60 115 M516 91 L540 115 M84 770 L60 746 M516 770 L540 746" stroke="${p.accent}" stroke-width="2.5" opacity=".82"/>
+      <circle cx="88" cy="184" r="3" fill="${p.accent}" opacity=".85"/><circle cx="512" cy="184" r="3" fill="${p.accent}" opacity=".85"/>
+    `;
+    const badge = countLabel
+      ? `<g><rect x="466" y="100" width="76" height="36" rx="8" fill="rgba(16,13,22,.86)" stroke="${p.accent}" stroke-opacity=".65" stroke-width="1.5"/><text x="504" y="124" text-anchor="middle" fill="#fff7e2" font-family="Archive,sans-serif" font-size="19" font-weight="800">${countLabel}</text></g>`
+      : '';
+
+    return `<svg viewBox="0 0 600 865" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="${uid}_bg" x2="1" y2="1"><stop stop-color="${p.bg1}"/><stop offset=".52" stop-color="${p.bg2}"/><stop offset="1" stop-color="${p.bg3}"/></linearGradient>
+        <linearGradient id="${uid}_foil" x2="1" y2="0"><stop stop-color="${p.foil1}"/><stop offset=".2" stop-color="${p.foil2}"/><stop offset=".45" stop-color="${p.foil1}"/><stop offset=".7" stop-color="${p.foil2}"/><stop offset="1" stop-color="${p.foil1}"/></linearGradient>
+        <radialGradient id="${uid}_halo"><stop stop-color="${p.accent}" stop-opacity=".28"/><stop offset="1" stop-color="${p.accent}" stop-opacity="0"/></radialGradient>
+        <pattern id="${uid}_seam" width="13" height="8" patternUnits="userSpaceOnUse"><path d="M1 0V8" stroke="#18120c" stroke-opacity=".35" stroke-width="3"/></pattern>
+        <clipPath id="${uid}_face"><path d="M32 76 L568 76 L553 784 L47 784Z"/></clipPath>
+      </defs>
+      <path d="M19 26 L581 26 L568 76 L553 784 L577 839 L23 839 L47 784 L32 76Z" fill="#0f0c14" stroke="${p.accent}" stroke-width="3"/>
+      <path d="M19 26 H581 L568 76 H32Z M47 784 H553 L577 839 H23Z" fill="url(#${uid}_foil)"/>
+      <path d="M19 26 H581 L568 76 H32Z M47 784 H553 L577 839 H23Z" fill="url(#${uid}_seam)"/>
+      <g clip-path="url(#${uid}_face)">
+        <rect x="30" y="75" width="540" height="710" fill="url(#${uid}_bg)"/>
+        <ellipse cx="300" cy="385" rx="280" ry="300" fill="url(#${uid}_halo)"/>
+        <path d="M60 91 H540 V770 H60Z" fill="none" stroke="${p.accent}" stroke-opacity=".68" stroke-width="2.2"/>
+        <path d="M72 103 H528 V758 H72Z" fill="none" stroke="${p.accent}" stroke-opacity=".26" stroke-width="1"/>
+        ${corners}
+        <path d="M76 155 H524 M76 655 H524" stroke="${p.accent}" stroke-opacity=".42" stroke-width="2"/>
+        <text x="84" y="129" fill="${textInk}" font-family="Archive,Arial,sans-serif" font-size="21" font-weight="800" letter-spacing="3.5">${topBrand}</text>
+        <text x="516" y="129" fill="${p.accent}" text-anchor="end" font-family="Archive,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2.5">${subBrand}</text>
+        <path d="M300 202 L458 296 V482 L300 576 L142 482 V296Z" fill="none" stroke="${p.accent}" stroke-opacity=".42" stroke-width="2"/>
+        <path d="M300 227 L435 307 V470 L300 550 L165 470 V307Z" fill="rgba(0,0,0,.22)" stroke="${p.accent}" stroke-opacity=".22" stroke-width="1"/>
+        ${centerArt}
+        <text x="300" y="635" text-anchor="middle" fill="${p.accent}" font-family="Archive,Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="4.5">${p.en}</text>
+        <text x="300" y="708" text-anchor="middle" fill="${textInk}" font-family="Archive,Microsoft YaHei,sans-serif" font-size="44" font-weight="800" letter-spacing="3">${p.title}</text>
+        <text x="300" y="747" text-anchor="middle" fill="${subInk}" font-family="Archive,Arial,sans-serif" font-size="13" letter-spacing="3">COLLECTIBLE CARD PACK</text>
+        ${badge}
+      </g>
+    </svg>`;
+  }
+
+  function renderDock(scheme) {
+    const isOrig = scheme === 'original';
+    const icons = isOrig
+      ? [
+          `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6.5 3.5h11l-1 3.5v11.5l1 2H6.5l1-2V7z"/><path d="M7.5 7h9M12 10.5l2.5 3-2.5 3-2.5-3z"/></svg>`,
+          `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 7.5 13 5.5l2.5 13-8 2z"/><path d="M10.5 4.5h8.5v14h-8.5z"/></svg>`,
+          `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 4.5h10v4.8c0 2.7-2.2 4.7-5 4.7s-5-2-5-4.7z"/><path d="M12 14v3.5M8.5 20.5h7"/></svg>`,
+          `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3.5 9.5 5.6 4.5h12.8l2.1 5H3.5z"/><path d="M5.5 9.5v10h13v-10"/></svg>`,
+        ]
+      : [
+          `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h12l-1 3v10.5l1 2.5H6l1-2.5V7z"/><path d="M7 7h10M12 10.5l1.1 2.4 2.4 1.1-2.4 1.1L12 17.5l-1.1-2.4L8.5 14l2.4-1.1z"/></svg>`,
+          `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 4.5h11.5a1.5 1.5 0 0 1 1.5 1.5v12.5a1.5 1.5 0 0 1-1.5 1.5H5.5z"/><path d="M8.5 4.5v15.5M10.5 12.8l1-3.3 1.8 1.8L15 8.8l1.7 2.5 1.8-1.8 1 3.3z"/></svg>`,
+          `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17h16v2.5H4zM4.5 14.5l1.5-7 3.8 3.5L12 5l2.2 6L18 7.5l1.5 7z"/></svg>`,
+          `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 9l1.8-4.5h13.4L20.5 9c0 1.4-1.1 2.5-2.5 2.5S15.5 10.4 15.5 9c0 1.4-1.1 2.5-2.5 2.5S10.5 10.4 10.5 9c0 1.4-1.1 2.5-2.5 2.5S5.5 10.4 5.5 9"/><path d="M5.5 11.5v8h13v-8M10 19.5V15h4v4.5"/></svg>`,
+        ];
+    const labels = ['主页', '图鉴', '奖杯', '商店'];
+    document.querySelectorAll('.sim-dock').forEach(dock => {
+      const activeIdx = Number(dock.dataset.dockActive || 0);
+      dock.innerHTML = labels.map((label, i) => `
+        <div class="sim-tab${i === activeIdx ? ' active' : ''}">
+          ${icons[i]}<span>${label}</span>${i === 3 ? '<b class="dot-badge">6</b>' : ''}
+        </div>
+      `).join('');
+    });
+  }
+
+  let currentScheme = 'obsidian';
+  let currentTitle = 'archive';
+  let stagePack = 'base';
+
+  function renderAll() {
+    document.documentElement.dataset.scheme = currentScheme;
+    document.documentElement.dataset.titleMode = currentTitle;
+
+    const nameSpec = currentScheme === 'original'
+      ? { zh: '方舟卡册', en: 'ARK CARD ARCHIVE', binder: '图鉴' }
+      : NAMES[currentTitle];
+
+    document.querySelectorAll('[data-bind-title]').forEach(el => { el.textContent = nameSpec.zh; });
+    document.querySelectorAll('[data-bind-kicker]').forEach(el => { el.textContent = nameSpec.en; });
+    document.querySelectorAll('[data-bind-binder-title]').forEach(el => { el.textContent = nameSpec.binder; });
+    document.querySelectorAll('[data-bind-burst]').forEach(el => {
+      el.textContent = currentScheme === 'original' ? '全爆裂' : '王权解放';
+    });
+
+    document.getElementById('simStagePack').innerHTML = makePackSvg(stagePack, currentScheme, '5张');
+
+    const trayPacks = [
+      ['base', '5张', '×1'],
+      ['pilgrim', '1张', '×2'],
+      ['iron', '3张', '×1'],
+      ['bunny', '1张', '×1'],
+      ['other', '1张', '×3'],
+    ];
+    document.getElementById('simTray').innerHTML = trayPacks.map(([k, cnt, qty]) => `
+      <div class="tray-mini">${makePackSvg(k, currentScheme, cnt)}<b>${qty}</b></div>
+    `).join('');
+
+    document.querySelectorAll('[data-mini-pack]').forEach(el => {
+      el.innerHTML = makePackSvg(el.dataset.miniPack, currentScheme, '');
+    });
+
+    document.querySelectorAll('[data-new-cover]').forEach(box => {
+      const kind = box.dataset.newCover;
+      const caption = box.querySelector('span').outerHTML;
+      box.innerHTML = makePackSvg(kind, currentScheme === 'original' ? 'obsidian' : currentScheme, '') + caption;
+    });
+
+    renderDock(currentScheme);
+  }
+
+  document.querySelectorAll('[data-scheme-btn]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      currentScheme = btn.dataset.schemeBtn;
+      document.querySelectorAll('[data-scheme-btn]').forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+      renderAll();
+    });
+  });
+
+  document.querySelectorAll('[data-title-btn]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      currentTitle = btn.dataset.titleBtn;
+      document.querySelectorAll('[data-title-btn]').forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+      document.querySelectorAll('.name-option').forEach(card => card.classList.toggle('active', card.dataset.titleBtn === currentTitle));
+      renderAll();
+    });
+  });
+
+  document.getElementById('simPackBase').addEventListener('click', () => {
+    stagePack = 'base';
+    document.getElementById('simPackBase').setAttribute('aria-pressed', 'true');
+    document.getElementById('simPackPilgrim').setAttribute('aria-pressed', 'false');
+    renderAll();
+  });
+  document.getElementById('simPackPilgrim').addEventListener('click', () => {
+    stagePack = 'pilgrim';
+    document.getElementById('simPackBase').setAttribute('aria-pressed', 'false');
+    document.getElementById('simPackPilgrim').setAttribute('aria-pressed', 'true');
+    renderAll();
+  });
+
+  document.querySelectorAll('[data-flip]').forEach(el => {
+    el.addEventListener('click', () => el.classList.toggle('is-front'));
+  });
+
+  const warmBtn = document.getElementById('studioWarmBtn');
+  const coldBtn = document.getElementById('studioColdBtn');
+  warmBtn.addEventListener('click', () => {
+    warmBtn.setAttribute('aria-pressed', 'true');
+    coldBtn.setAttribute('aria-pressed', 'false');
+    document.querySelectorAll('.flip-front-inner.portrait').forEach(el => el.classList.remove('cold-studio'));
+  });
+  coldBtn.addEventListener('click', () => {
+    warmBtn.setAttribute('aria-pressed', 'false');
+    coldBtn.setAttribute('aria-pressed', 'true');
+    document.querySelectorAll('.flip-front-inner.portrait').forEach(el => el.classList.add('cold-studio'));
+  });
+
+  renderAll();
+})();
+</script>
+</body>
+</html>

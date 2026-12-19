@@ -1,0 +1,771 @@
+资源ID,英文名,Visualiser中文语言显示名,中文译名来源,目录分组,资源类别,保存文件名,保存状态,默认皮肤,动作,帧数,Alpha最小值,Alpha最大值,模型来源ID,骨架类型,模型来源,本地文件路径,备注
+777,777,777,页面回退英文名,__Event,活动动态CG,777--777.webp,新增完成（首帧 WebP）,default,idle,1,0,255,777,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\777,U:\nikke视频\开包小游戏\卡面图3\777--777.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+absolute,Absolute,Absolute,页面回退英文名,__Event,活动动态CG,Absolute--absolute.webp,新增完成（首帧 WebP）,default,idle,1,0,255,absolute,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\absolute,U:\nikke视频\开包小游戏\卡面图3\Absolute--absolute.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+acpufreeze,ACPU FREEZE,ACPU FREEZE,页面回退英文名,__Event,活动动态CG,ACPU FREEZE--acpufreeze.webp,新增完成（首帧 WebP）,default,idle,1,0,255,acpufreeze,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\acpufreeze,U:\nikke视频\开包小游戏\卡面图3\ACPU FREEZE--acpufreeze.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+aegisthediver,Aegis the Diver,Aegis the Diver,页面回退英文名,__Event,活动动态CG,Aegis the Diver--aegisthediver.webp,新增完成（首帧 WebP）,default,idle,1,0,255,aegisthediver,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\aegisthediver,U:\nikke视频\开包小游戏\卡面图3\Aegis the Diver--aegisthediver.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+alonesurvivor,Alone Survivor,Alone Survivor,页面回退英文名,__Event,活动动态CG,Alone Survivor--alonesurvivor.webp,新增完成（首帧 WebP）,default,idle,1,0,255,alonesurvivor,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\alonesurvivor,U:\nikke视频\开包小游戏\卡面图3\Alone Survivor--alonesurvivor.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+arcanearchive,Arcane Archive,Arcane Archive,页面回退英文名,__Event,活动动态CG,Arcane Archive--arcanearchive.webp,新增完成（首帧 WebP）,default,idle,1,0,255,arcanearchive,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\arcanearchive,U:\nikke视频\开包小游戏\卡面图3\Arcane Archive--arcanearchive.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+arkguardian,Ark Guardian,Ark Guardian,页面回退英文名,__Event,活动动态CG,Ark Guardian--arkguardian.webp,新增完成（首帧 WebP）,default,idle,1,0,255,arkguardian,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\arkguardian,U:\nikke视频\开包小游戏\卡面图3\Ark Guardian--arkguardian.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+arkranger,Ark Ranger,Ark Ranger,页面回退英文名,__Event,活动动态CG,Ark Ranger--arkranger.webp,新增完成（首帧 WebP）,default,idle,1,0,255,arkranger,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\arkranger,U:\nikke视频\开包小游戏\卡面图3\Ark Ranger--arkranger.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+azxservicetime_1,AZX Service Time 1,AZX Service Time 1,页面回退英文名,_Other,其他动态资源,AZX Service Time 1--azxservicetime_1.webp,新增完成（首帧 WebP）,default,idle,1,0,255,azxservicetime_1,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\azxservicetime_1,U:\nikke视频\开包小游戏\卡面图3\AZX Service Time 1--azxservicetime_1.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+azxservicetime_2,AZX Service Time 2,AZX Service Time 2,页面回退英文名,_Other,其他动态资源,AZX Service Time 2--azxservicetime_2.webp,新增完成（首帧 WebP）,default,idle,1,0,255,azxservicetime_2,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\azxservicetime_2,U:\nikke视频\开包小游戏\卡面图3\AZX Service Time 2--azxservicetime_2.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+azxservicetime_3,AZX Service Time 3,AZX Service Time 3,页面回退英文名,__Event,活动动态CG,AZX Service Time 3--azxservicetime_3.webp,新增完成（首帧 WebP）,default,idle,1,0,255,azxservicetime_3,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\azxservicetime_3,U:\nikke视频\开包小游戏\卡面图3\AZX Service Time 3--azxservicetime_3.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+azxservicetime_4,AZX Service Time 4,AZX Service Time 4,页面回退英文名,_Other,其他动态资源,AZX Service Time 4--azxservicetime_4.webp,新增完成（首帧 WebP）,default,idle,1,0,255,azxservicetime_4,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\azxservicetime_4,U:\nikke视频\开包小游戏\卡面图3\AZX Service Time 4--azxservicetime_4.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+azxservicetime_5,AZX Service Time 5,AZX Service Time 5,页面回退英文名,_Other,其他动态资源,AZX Service Time 5--azxservicetime_5.webp,新增完成（首帧 WebP）,default,idle,1,0,255,azxservicetime_5,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\azxservicetime_5,U:\nikke视频\开包小游戏\卡面图3\AZX Service Time 5--azxservicetime_5.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+azxservicetime_6,AZX Service Time 6,AZX Service Time 6,页面回退英文名,__Event,活动动态CG,AZX Service Time 6--azxservicetime_6.webp,新增完成（首帧 WebP）,default,idle,1,0,255,azxservicetime_6,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\azxservicetime_6,U:\nikke视频\开包小游戏\卡面图3\AZX Service Time 6--azxservicetime_6.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+azxservicetime_7,AZX Service Time 7,AZX Service Time 7,页面回退英文名,_Other,其他动态资源,AZX Service Time 7--azxservicetime_7.webp,新增完成（首帧 WebP）,default,idle,1,0,255,azxservicetime_7,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\azxservicetime_7,U:\nikke视频\开包小游戏\卡面图3\AZX Service Time 7--azxservicetime_7.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+azxservicetime_8,AZX Service Time 8,AZX Service Time 8,页面回退英文名,_Other,其他动态资源,AZX Service Time 8--azxservicetime_8.webp,新增完成（首帧 WebP）,default,idle,1,0,255,azxservicetime_8,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\azxservicetime_8,U:\nikke视频\开包小游戏\卡面图3\AZX Service Time 8--azxservicetime_8.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+azxservicetime_9,AZX Service Time 9,AZX Service Time 9,页面回退英文名,__Event,活动动态CG,AZX Service Time 9--azxservicetime_9.webp,新增完成（首帧 WebP）,default,idle,1,0,255,azxservicetime_9,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\azxservicetime_9,U:\nikke视频\开包小游戏\卡面图3\AZX Service Time 9--azxservicetime_9.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+bba001,Boss: Mother Whale,Boss: Mother Whale,页面回退英文名,__z,敌方战斗单位,Boss- Mother Whale--bba001.webp,本次未收录（敌方战斗单位）,,,,,,,,,,已列入映射表，未导出
+bbg001,Boss: Harvester,Boss: Harvester,页面回退英文名,__z,敌方战斗单位,Boss- Harvester--bbg001.webp,本次未收录（敌方战斗单位）,,,,,,,,,,已列入映射表，未导出
+bbg002,Boss: Chatterbox,Boss: Chatterbox,页面回退英文名,__z,敌方战斗单位,Boss- Chatterbox--bbg002.webp,本次未收录（敌方战斗单位）,,,,,,,,,,已列入映射表，未导出
+bbg003,Boss: Blacksmith,Boss: Blacksmith,页面回退英文名,__z,敌方战斗单位,Boss- Blacksmith--bbg003.webp,本次未收录（敌方战斗单位）,,,,,,,,,,已列入映射表，未导出
+beautyfullshot,Beauty Full Shot,Beauty Full Shot,页面回退英文名,__Event,活动动态CG,Beauty Full Shot--beautyfullshot.webp,新增完成（首帧 WebP）,default,idle,1,0,255,beautyfullshot,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\beautyfullshot,U:\nikke视频\开包小游戏\卡面图3\Beauty Full Shot--beautyfullshot.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+bitterspice,Bitter Spice,Bitter Spice,页面回退英文名,__Event,活动动态CG,Bitter Spice--bitterspice.webp,新增完成（首帧 WebP）,default,idle,1,0,255,bitterspice,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\bitterspice,U:\nikke视频\开包小游戏\卡面图3\Bitter Spice--bitterspice.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+blankticket,Blank Ticket,Blank Ticket,页面回退英文名,__Event,活动动态CG,Blank Ticket--blankticket.webp,新增完成（首帧 WebP）,default,idle,1,0,255,blankticket,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\blankticket,U:\nikke视频\开包小游戏\卡面图3\Blank Ticket--blankticket.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+bluewaterisland,Blue Water Island,Blue Water Island,页面回退英文名,__Event,活动动态CG,Blue Water Island--bluewaterisland.webp,新增完成（首帧 WebP）,default,idle,1,0,255,bluewaterisland,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\bluewaterisland,U:\nikke视频\开包小游戏\卡面图3\Blue Water Island--bluewaterisland.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+boomsday,BOOM's DAY,BOOM's DAY,页面回退英文名,__Event,活动动态CG,BOOM's DAY--boomsday.webp,新增完成（首帧 WebP）,default,idle,1,0,255,boomsday,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\boomsday,U:\nikke视频\开包小游戏\卡面图3\BOOM's DAY--boomsday.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+boomtheghost,Boom the Ghost,Boom the Ghost,页面回退英文名,__Event,活动动态CG,Boom the Ghost--boomtheghost.webp,新增完成（首帧 WebP）,default,idle,1,0,255,boomtheghost,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\boomtheghost,U:\nikke视频\开包小游戏\卡面图3\Boom the Ghost--boomtheghost.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+bowwowparadise,Bow Wow Paradise,Bow Wow Paradise,页面回退英文名,__Event,活动动态CG,Bow Wow Paradise--bowwowparadise.webp,新增完成（首帧 WebP）,default,idle,1,0,255,bowwowparadise,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\bowwowparadise,U:\nikke视频\开包小游戏\卡面图3\Bow Wow Paradise--bowwowparadise.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+brandnewyear,Brand New Year,Brand New Year,页面回退英文名,__Event,活动动态CG,Brand New Year--brandnewyear.webp,新增完成（首帧 WebP）,default,idle,1,0,255,brandnewyear,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\brandnewyear,U:\nikke视频\开包小游戏\卡面图3\Brand New Year--brandnewyear.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+bsideidol,B Side Idol,B Side Idol,页面回退英文名,__Event,活动动态CG,B Side Idol--bsideidol.webp,新增完成（首帧 WebP）,default,idle,1,0,255,bsideidol,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\bsideidol,U:\nikke视频\开包小游戏\卡面图3\B Side Idol--bsideidol.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c010,Rapi,拉毗,CN字段,Counters,角色/皮肤,c010.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c010.webp,
+c010_01,Rapi_old,Rapi_old,页面回退英文名,Counters,角色/皮肤,c010_01.webp,新增完成（首帧 WebP）,00,idle,1,0,255,c010_01,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c010_01,U:\nikke视频\开包小游戏\卡面图3\c010_01.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c010_02,Rapi White Promise,拉毗 白色诺言,CN字段,Counters,角色/皮肤,c010_02.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c010_02,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c010_02,U:\nikke视频\开包小游戏\卡面图3\c010_02.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c010_03,Rapi Classic Vacation,拉毗 经典假期,CN字段,Counters,角色/皮肤,c010_03.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c010_03.webp,
+c011,Neon,尼恩,CN字段,Counters,角色/皮肤,c011.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c011.webp,
+c011_01,Neon Bling Bullet,尼恩 闪亮子弹,CN字段,Counters,角色/皮肤,c011_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c011_01.webp,
+c012,Anis,阿妮斯,CN字段,Counters,角色/皮肤,c012.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c012.webp,
+c013,Marian,玛丽安,CN字段,_Heretic,角色/皮肤,c013.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c013.webp,
+c014,Neon: Blue Ocean,尼恩：蓝色海洋,CN字段,Counters,角色/皮肤,c014.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c014.webp,
+c015,Anis: Sparkling Summer,阿妮斯：闪耀夏日,CN字段,Counters,角色/皮肤,c015.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c015.webp,
+c016,Rapi: Red Hood,拉毗：小红帽,CN字段,Counters,角色/皮肤,c016.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c016.webp,
+c016_01,Rapi: Red Hood Red Flavor,拉毗：小红帽 红色风情,CN字段,Counters,角色/皮肤,c016_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c016_01.webp,
+c016_02,Rapi: Red Hood Cherished Red,拉毗：小红帽 挚爱之红,CN字段,Counters,角色/皮肤,c016_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c016_02.webp,
+c016_03,Rapi: Red Hood Shining Light,拉毗：小红帽 耀光,CN字段,Counters,角色/皮肤,c016_03.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c016_03.webp,
+c017,Anis: Star,阿妮斯：超级巨星,CN字段,Counters,角色/皮肤,c017.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c017.webp,
+c017_01,Anis: Star Starlight,阿妮斯：超级巨星 星光,CN字段,Counters,角色/皮肤,c017_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c017_01.webp,
+c017_02,Anis: Star T.T. STAR,阿妮斯：超级巨星 T.T. STAR,CN字段,Counters,角色/皮肤,c017_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c017_02.webp,
+c018,Neon: Vision Eye,尼恩：透视之眼,CN字段,Counters,角色/皮肤,c018.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c018.webp,
+c018_01,Neon: Vision Eye Dear Grace,尼恩：透视之眼 亲爱的公主,CN字段,Counters,角色/皮肤,c018_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c018_01.webp,
+c019,Marian: Queen,玛丽安：女王,CN字段,Counters,角色/皮肤,c019.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c019.webp,
+c019_01,Marian: Queen Last Affection,玛丽安：女王 最后的爱恋,CN字段,Counters,角色/皮肤,c019_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c019_01.webp,
+c020,Delta,德尔塔,CN字段,The Scouts,角色/皮肤,c020.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c020.webp,
+c022,Signal,西格娜,CN字段,The Scouts,角色/皮肤,c022.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c022.webp,
+c022_01,Signal Dramatic Chocolate,西格娜 甜蜜宅配员,CN字段,The Scouts,角色/皮肤,c022_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c022_01.webp,
+c023,Delta: Ninja Thief,德尔塔：怪盗忍者,CN字段,The Scouts,角色/皮肤,c023.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c023.webp,
+c023_01,Delta: Ninja Thief Undercover Santa,德尔塔：怪盗忍者 圣夜潜行,CN字段,The Scouts,角色/皮肤,c023_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c023_01.webp,
+c030,Poli,波莉,CN字段,A.C.P.U.,角色/皮肤,c030.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c030.webp,
+c030_01,Poli Sweet Holic,波莉 甜美控,CN字段,A.C.P.U.,角色/皮肤,c030_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c030_01.webp,
+c030_02,Poli Cheer Up Police,波莉 警察加油,CN字段,A.C.P.U.,角色/皮肤,c030_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c030_02.webp,
+c030_03,Poli Hidden Badge,波莉 锦衣藏徽,CN字段,A.C.P.U.,角色/皮肤,c030_03.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c030_03.webp,
+c032,Miranda,米兰达,CN字段,A.C.P.U.,角色/皮肤,c032.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c032.webp,
+c032_01,Miranda Thief of Justice,米兰达 正义怪盗,CN字段,A.C.P.U.,角色/皮肤,c032_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c032_01.webp,
+c033,Quiry,基里,CN字段,A.C.P.U.,角色/皮肤,c033.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c033.webp,
+c034,Quiry: Blind Rudolph,基里：眼花驯鹿,CN字段,A.C.P.U.,角色/皮肤,c034.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c034.webp,
+c040,D,D,CN字段,Perilous Siege,角色/皮肤,c040.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c040.webp,
+c041,K,K,CN字段,Perilous Siege,角色/皮肤,c041.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c041.webp,
+c041_01,K Undercover,K 秘密行动,CN字段,Perilous Siege,角色/皮肤,c041_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c041_01.webp,
+c043,D: Killer Wife,D：杀手妻子,CN字段,Perilous Siege,角色/皮肤,c043.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c043.webp,
+c043_01,D: Killer Wife Secret Party Cleaner,D：杀手妻子 秘密派对清洁工,CN字段,Perilous Siege,角色/皮肤,c043_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c043_01.webp,
+c043_02,D: Killer Wife Secret Police,D：杀手妻子 秘密警探,CN字段,Perilous Siege,角色/皮肤,c043_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c043_02.webp,
+c060,Belorta,贝洛塔,CN字段,The Carronades,角色/皮肤,c060.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c060.webp,
+c061,Mica,米卡,CN字段,The Carronades,角色/皮肤,c061.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c061.webp,
+c062,Mica: Snow Buddy,米卡：雪地伙伴,CN字段,The Carronades,角色/皮肤,c062.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c062.webp,
+c063,Belorta: Pumpkin Witch,贝洛塔：南瓜女巫,CN字段,The Carronades,角色/皮肤,c063.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c063.webp,
+c070,Brid,布丽德,CN字段,Infinity Rail,角色/皮肤,c070.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c070.webp,
+c070_01,Brid Model Worker,布丽德 古典工作服,CN字段,Infinity Rail,角色/皮肤,c070_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c070_01.webp,
+c070_02,Brid Black Moon,布丽德 黑月,CN字段,Infinity Rail,角色/皮肤,c070_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c070_02.webp,
+c071,Soline,索林,CN字段,Infinity Rail,角色/皮肤,c071.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c071.webp,
+c072,Diesel,迪塞尔,CN字段,Infinity Rail,角色/皮肤,c072.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c072.webp,
+c072_01,Diesel Strawberry Flower,迪塞尔 草莓花朵,CN字段,Infinity Rail,角色/皮肤,c072_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c072_01.webp,
+c072_02,Diesel Black Sunday,迪塞尔 黑色假日,CN字段,Infinity Rail,角色/皮肤,c072_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c072_02.webp,
+c072_04,Diesel Midnight Strawberry,迪塞尔 午夜草莓,CN字段,Infinity Rail,角色/皮肤,c072_04.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c072_04.webp,
+c073,Brid: Silent Track,布丽德：静默轨道,CN字段,Infinity Rail,角色/皮肤,c073.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c073.webp,
+c074,Soline: Frost Ticket,索林：霜之旅票,CN字段,Infinity Rail,角色/皮肤,c074.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c074.webp,
+c075,Diesel: Winter Sweets,迪塞尔：冬日甜心,CN字段,Infinity Rail,角色/皮肤,c075.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c075.webp,
+c080,Centi,桑迪,CN字段,Mighty Tools,角色/皮肤,c080.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c080.webp,
+c080_01,Centi Supreme Holiday,桑迪 非凡假日,CN字段,Mighty Tools,角色/皮肤,c080_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c080_01.webp,
+c080_02,Centi Ocean Repair,桑迪 海洋维修,CN字段,Mighty Tools,角色/皮肤,c080_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c080_02.webp,
+c082,Liter,丽塔,CN字段,Mighty Tools,角色/皮肤,c082.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c082.webp,
+c082_01,Liter Guardfish,丽塔 菲什加德,CN字段,Mighty Tools,角色/皮肤,c082_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c082_01.webp,
+c082_02,Liter Cute Sunflower,丽塔 可爱向日葵,CN字段,Mighty Tools,角色/皮肤,c082_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c082_02.webp,
+c082_80,Liter (CN),Liter (CN),页面回退英文名,Mighty Tools,角色/皮肤,c082_80.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c082_80.webp,
+c090,Emma,艾玛,CN字段,Absolute,角色/皮肤,c090.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c090.webp,
+c090_01,Emma Color me Red,艾玛 宝贝红,CN字段,Absolute,角色/皮肤,c090_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c090_01.webp,
+c090_02,Emma Office Therapy,艾玛 办公室疗法,CN字段,Absolute,角色/皮肤,c090_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c090_02.webp,
+c091,Vesti,贝斯蒂,CN字段,Absolute,角色/皮肤,c091.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c091.webp,
+c091_01,Vesti Ark Mage,贝斯蒂 方舟魔法师,CN字段,Absolute,角色/皮肤,c091_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c091_01.webp,
+c092,Eunhwa,银华,CN字段,Absolute,角色/皮肤,c092.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c092.webp,
+c093,Emma: Tactical Upgrade,艾玛：战术升级,CN字段,Absolute,角色/皮肤,c093.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c093.webp,
+c093_01,Emma: Tactical Upgrade Secret Therapy,艾玛：战术升级 秘密疗法,CN字段,Absolute,角色/皮肤,c093_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c093_01.webp,
+c094,Vesti: Tactical Upgrade,贝斯蒂：战术升级,CN字段,Absolute,角色/皮肤,c094.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c094.webp,
+c094_01,Vesti: Tactical Upgrade Pure Beginner,贝斯蒂：战术升级 青涩新生,CN字段,Absolute,角色/皮肤,c094_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c094_01.webp,
+c095,Eunhwa: Tactical Upgrade,银华：战术升级,CN字段,Absolute,角色/皮肤,c095.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c095.webp,
+c095_01,Eunhwa: Tactical Upgrade Day Off,银华：战术升级 休假日,CN字段,Absolute,角色/皮肤,c095_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c095_01.webp,
+c100,Laplace,拉普拉斯,CN字段,Matis,角色/皮肤,c100.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c100.webp,
+c101,Drake,德雷克,CN字段,Matis,角色/皮肤,c101.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c101.webp,
+c101_01,Drake Villain Racer,德雷克 反派赛车手,CN字段,Matis,角色/皮肤,c101_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c101_01.webp,
+c101_02,Drake Maid For Villain,德雷克 反派专属女仆,CN字段,Matis,角色/皮肤,c101_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c101_02.webp,
+c102,Maxwell,麦斯威尔,CN字段,Matis,角色/皮肤,c102.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c102.webp,
+c102_01,Maxwell Mechanic White,麦斯威尔 机械白,CN字段,Matis,角色/皮肤,c102_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c102_01.webp,
+c103,Laplace: Ultimate Hero,拉普拉斯：究极英雄,CN字段,Matis,角色/皮肤,c103.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c103.webp,
+c103_01,Laplace: Ultimate Hero Prototype Hero,拉普拉斯：究极英雄 原型英雄,CN字段,Matis,角色/皮肤,c103_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c103_01.webp,
+c104,Drake: Great Villain,德雷克：终极反派,CN字段,Matis,角色/皮肤,c104.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c104.webp,
+c105,Maxwell: Ordinary Mechanic,麦斯威尔：平凡技师,CN字段,Matis,角色/皮肤,c105.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c105.webp,
+c105_01,Maxwell: Ordinary Mechanic Chief Researcher,麦斯威尔：平凡技师 首席研究员,CN字段,Matis,角色/皮肤,c105_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c105_01.webp,
+c110,Crow,克拉乌,CN字段,Exotic,角色/皮肤,c110.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c110.webp,
+c111,Jackal,豺狼,CN字段,Exotic,角色/皮肤,c111.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c111.webp,
+c111_01,Jackal Class Troublemaker,豺狼 獠牙同窗,CN字段,Exotic,角色/皮肤,c111_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c111_01.webp,
+c112,Viper,毒蛇,CN字段,Exotic,角色/皮肤,c112.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c112.webp,
+c112_01,Viper Toxic Rabbit,毒蛇 毒兔,CN字段,Exotic,角色/皮肤,c112_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c112_01.webp,
+c112_02,Viper Shine of Love,毒蛇 爱情光芒,CN字段,Exotic,角色/皮肤,c112_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c112_02.webp,
+c112_03,Viper Punky Street,毒蛇 街头朋克,CN字段,Exotic,角色/皮肤,c112_03.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c112_03.webp,
+c113,E.H.,E.H.,CN字段,Exotic,角色/皮肤,c113.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c113.webp,
+c113_01,E.H. Junkyard Vanguard,E.H. 极道先锋,CN字段,Exotic,角色/皮肤,c113_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c113_01.webp,
+c120,N102,N102,CN字段,Recall & Release,角色/皮肤,c120.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c120.webp,
+c121,Anne: Miracle Fairy,安妮：奇迹仙女,CN字段,Recall & Release,角色/皮肤,c121.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c121.webp,
+c130,Mary,梅里,CN字段,Seraphim,角色/皮肤,c130.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c130.webp,
+c130_01,Mary Medical Rabbit,梅里 医疗兔,CN字段,Seraphim,角色/皮肤,c130_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c130_01.webp,
+c131,Pepper,佩珀,CN字段,Seraphim,角色/皮肤,c131.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c131.webp,
+c131_01,Pepper Ocean Vitamin,佩珀 海洋维他命,CN字段,Seraphim,角色/皮肤,c131_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c131_01.webp,
+c132,Mary: Bay Goddess,梅里：海湾女神,CN字段,Seraphim,角色/皮肤,c132.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c132.webp,
+c140,Sugar,舒格,CN字段,Cafe Sweety,角色/皮肤,c140.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c140.webp,
+c140_01,Sugar Hard-Boiled,舒格 叫我冷硬派,CN字段,Cafe Sweety,角色/皮肤,c140_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c140_01.webp,
+c140_02,Sugar Wild Backyard,舒格 狂野后花园,CN字段,Cafe Sweety,角色/皮肤,c140_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c140_02.webp,
+c140_03,Sugar Killer Rabbit,舒格 杀手兔女郎,CN字段,Cafe Sweety,角色/皮肤,c140_03.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c140_03.webp,
+c141,Milk,米尔克,CN字段,Cafe Sweety,角色/皮肤,c141.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c141.webp,
+c141_01,Milk Extreme Fighter,米尔克 极限战士,CN字段,Cafe Sweety,角色/皮肤,c141_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c141_01.webp,
+c142,Frima,普琳玛,CN字段,Cafe Sweety,角色/皮肤,c142.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c142.webp,
+c142_01,Frima Sea of Sloth,普琳玛 慵懒海滩,CN字段,Cafe Sweety,角色/皮肤,c142_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c142_01.webp,
+c143,Milk: Blooming Bunny,米尔克：花漾兔女郎,CN字段,Cafe Sweety,角色/皮肤,c143.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c143.webp,
+c150,Julia,尤莉亚,CN字段,Master Hand,角色/皮肤,c150.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c150.webp,
+c150_01,Julia Mild Nocturne,尤莉亚 温柔夜曲,CN字段,Master Hand,角色/皮肤,c150_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c150_01.webp,
+c150_02,Julia Summer Romance,尤莉亚 夏日浪漫,CN字段,Master Hand,角色/皮肤,c150_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c150_02.webp,
+c160,Yuni,尤妮,CN字段,Wardress,角色/皮肤,c160.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c160.webp,
+c160_01,Yuni Pretty in Pink,尤妮 可爱粉色,CN字段,Wardress,角色/皮肤,c160_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c160_01.webp,
+c161,Mihara,米哈拉,CN字段,Wardress,角色/皮肤,c161.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c161.webp,
+c162,Mihara: Bonding Chain,米哈拉：羁绊锁链,CN字段,Wardress,角色/皮肤,c162.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c162.webp,
+c162_01,Mihara: Bonding Chain Pain Eater,米哈拉：羁绊锁链 痛苦吞食者,CN字段,Wardress,角色/皮肤,c162_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c162_01.webp,
+c170,Privaty,普丽瓦蒂,CN字段,Triangle,角色/皮肤,c170.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c170.webp,
+c170_01,Privaty Government Grunt,普丽瓦蒂 行政正装,CN字段,Triangle,角色/皮肤,c170_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c170_01.webp,
+c170_02,Privaty Banquet Princess,普丽瓦蒂 宴会公主,CN字段,Triangle,角色/皮肤,c170_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c170_02.webp,
+c170_03,Privaty Destined in Blue,普丽瓦蒂 青之羁绊,CN字段,Triangle,角色/皮肤,c170_03.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c170_03.webp,
+c170_04,Privaty Sharp Lesson,普丽瓦蒂 严厉教诲,CN字段,Triangle,角色/皮肤,c170_04.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c170_04.webp,
+c171,Yulha,尤尔夏,CN字段,Triangle,角色/皮肤,c171.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c171.webp,
+c172,Admi,艾德米,CN字段,Triangle,角色/皮肤,c172.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c172.webp,
+c180,Guillotine,吉萝婷,CN字段,Extrinsic,角色/皮肤,c180.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c180.webp,
+c180_01,Guillotine Dark Tracer,吉萝婷 黑暗追踪者,CN字段,Extrinsic,角色/皮肤,c180_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c180_01.webp,
+c181,Maiden,梅登,CN字段,Extrinsic,角色/皮肤,c181.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c181.webp,
+c181_01,Maiden Covert Nurse,梅登 秘密护士,CN字段,Extrinsic,角色/皮肤,c181_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c181_01.webp,
+c181_02,Maiden Under The Sun,梅登 艳阳之下,CN字段,Extrinsic,角色/皮肤,c181_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c181_02.webp,
+c182,Guillotine: Winter Slayer,吉萝婷：寒冬杀手,CN字段,Extrinsic,角色/皮肤,c182.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c182.webp,
+c183,Maiden: Ice Rose,梅登：冰玫瑰,CN字段,Extrinsic,角色/皮肤,c183.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c183.webp,
+c190,Ludmilla,鲁德米拉,CN字段,Unlimited,角色/皮肤,c190.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c190.webp,
+c191,Alice,爱丽丝,CN字段,Unlimited,角色/皮肤,c191.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c191.webp,
+c191_01,Alice Sweet Home,爱丽丝 甜蜜之家,CN字段,Unlimited,角色/皮肤,c191_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c191_01.webp,
+c191_02,Alice M?rchen Dream,爱丽丝 童话幻梦,CN字段,Unlimited,角色/皮肤,c191_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c191_02.webp,
+c192,Tove,托比,CN字段,Unlimited,角色/皮肤,c192.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c192.webp,
+c192_01,Tove Baseball Fan,托比 我爱棒球,CN字段,Unlimited,角色/皮肤,c192_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c192_01.webp,
+c192_02,Tove Sunblaze,托比 烈阳,CN字段,Unlimited,角色/皮肤,c192_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c192_02.webp,
+c193,Neve,尼夫,CN字段,Unlimited,角色/皮肤,c193.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c193.webp,
+c194,Ludmilla: Winter Owner,鲁德米拉：冬日之主,CN字段,Unlimited,角色/皮肤,c194.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c194.webp,
+c195,Alice: Wonderland Bunny,爱丽丝：仙境兔女郎,CN字段,Unlimited,角色/皮肤,c195.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c195.webp,
+c200,Rupee,露菲,CN字段,Talentum,角色/皮肤,c200.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c200.webp,
+c200_01,Rupee Rabbit Deluxe,露菲 奢侈兔,CN字段,Talentum,角色/皮肤,c200_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c200_01.webp,
+c201,Yan,杨,CN字段,Talentum,角色/皮肤,c201.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c201.webp,
+c201_01,Yan Sunrise Market,杨 黎明超市,CN字段,Talentum,角色/皮肤,c201_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c201_01.webp,
+c202,Dolla,朵拉,CN字段,Talentum,角色/皮肤,c202.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c202.webp,
+c202_01,Dolla Dark Rose,朵拉 黑玫瑰,CN字段,Talentum,角色/皮肤,c202_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c202_01.webp,
+c203,Rupee: Winter Shopper,露菲：冬日购物狂,CN字段,Talentum,角色/皮肤,c203.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c203.webp,
+c210,Exia,艾可希雅,CN字段,Protocol,角色/皮肤,c210.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c210.webp,
+c210_01,Exia Joy to the Nerds,艾可希雅 书呆子日快乐,CN字段,Protocol,角色/皮肤,c210_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c210_01.webp,
+c210_02,Exia Gamer,艾可希雅 游戏玩家,CN字段,Protocol,角色/皮肤,c210_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c210_02.webp,
+c210_03,Exia Hacker Rabbit,艾可希雅 黑客兔,CN字段,Protocol,角色/皮肤,c210_03.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c210_03.webp,
+c212,Novel,诺薇儿,CN字段,Protocol,角色/皮肤,c212.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c212.webp,
+c212_01,Novel Penguin Holmes,诺薇儿 企鹅福尔摩斯,CN字段,Protocol,角色/皮肤,c212_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c212_01.webp,
+c212_02,Novel Detective Nurse,诺薇儿 侦探护士,CN字段,Protocol,角色/皮肤,c212_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c212_02.webp,
+c220,Snow White,白雪公主,CN字段,Pioneer,角色/皮肤,c220.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c220.webp,
+c220_01,Snow White White Knight,白雪公主 白色骑士,CN字段,Pioneer,角色/皮肤,c220_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c220_01.webp,
+c221,Rapunzel,长发公主,CN字段,Pioneer,角色/皮肤,c221.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c221.webp,
+c222,Scarlet,红莲,CN字段,Pioneer,角色/皮肤,c222.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c222.webp,
+c222_01,Scarlet Racer's High,红莲 狂飙车手,CN字段,Pioneer,角色/皮肤,c222_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c222_01.webp,
+c223,Nayuta,娜由塔,CN字段,Pioneer,角色/皮肤,c223.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c223.webp,
+c223_01,Nayuta Wu Wei,娜由塔 无为,CN字段,Pioneer,角色/皮肤,c223_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c223_01.webp,
+c223_02,Nayuta Trivisa,娜由塔 三毒,CN字段,Pioneer,角色/皮肤,c223_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c223_02.webp,
+c224,Snow White: Innocent Days,白雪公主：纯真年代,CN字段,Goddess,角色/皮肤,c224.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c224.webp,
+c225,Scarlet: Black Shadow,红莲：暗影,CN字段,Goddess,角色/皮肤,c225.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c225.webp,
+c225_01,Scarlet: Black Shadow Longing Flower,红莲：暗影 莲花,CN字段,Goddess,角色/皮肤,c225_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c225_01.webp,
+c226,Rapunzel: Pure Grace,长发公主：纯洁恩典,CN字段,Goddess,角色/皮肤,c226.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c226.webp,
+c227,Pinocchio,匹诺曹,CN字段,Pioneer,角色/皮肤,c227.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c227.webp,
+c230,Harran,哈兰,CN字段,Inherit,角色/皮肤,c230.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c230.webp,
+c230_01,Harran Banquet Witch,哈兰 宴会的魔女,CN字段,Inherit,角色/皮肤,c230_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c230_01.webp,
+c231,Isabel,伊莎贝尔,CN字段,Inherit,角色/皮肤,c231.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c231.webp,
+c231_01,Isabel Honeymoon Party,伊莎贝尔 蜜月派对,CN字段,Inherit,角色/皮肤,c231_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c231_01.webp,
+c232,Noah,诺雅,CN字段,Inherit,角色/皮肤,c232.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c232.webp,
+c233,Dorothy,桃乐丝,CN字段,Goddess,角色/皮肤,c233.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c233.webp,
+c233_01,Dorothy Nostalgia,桃乐丝 怀旧,CN字段,Goddess,角色/皮肤,c233_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c233_01.webp,
+c233_02,Dorothy Luna Light,桃乐丝 月光,CN字段,Goddess,角色/皮肤,c233_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c233_02.webp,
+c233_80,Dorothy (CN),Dorothy (CN),页面回退英文名,Goddess,角色/皮肤,c233_80.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c233_80.webp,
+c234,Dorothy: Serendipity,桃乐丝：机缘巧遇,CN字段,Goddess,角色/皮肤,c234.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c234.webp,
+c235,Noah,诺雅,CN字段,Inherit,角色/皮肤,c235.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c235.webp,
+c236,Papillon,芭比珑,CN字段,Inherit,角色/皮肤,c236.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c236.webp,
+c240,Rumani,鲁玛妮,CN字段,Nepenthe,角色/皮肤,c240.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c240.webp,
+c241,Epinel,艾菲涅尔,CN字段,Nepenthe,角色/皮肤,c241.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c241.webp,
+c242,Folkwang,富克旺,CN字段,Nepenthe,角色/皮肤,c242.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c242.webp,
+c242_01,Folkwang Moist Rabbit,富克旺 湿润兔,CN字段,Nepenthe,角色/皮肤,c242_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c242_01.webp,
+c250,Mass Produced Red,Mass Produced Red,页面回退英文名,_Other,其他动态资源,c250.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c250.webp,
+c251,Mass Produced Blue,Mass Produced Blue,页面回退英文名,_Other,其他动态资源,c251.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c251.webp,
+c252,Mass Produced Orange,Mass Produced Orange,页面回退英文名,_Other,其他动态资源,c252.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c252.webp,
+c253,Mass Produced Green,Mass Produced Green,页面回退英文名,_Other,其他动态资源,c253.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c253.webp,
+c254,Mass Produced Purple,Mass Produced Purple,页面回退英文名,_Other,其他动态资源,c254.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c254.webp,
+c255,Mass Produced White,Mass Produced White,页面回退英文名,_Other,其他动态资源,c255.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c255.webp,
+c260,Modernia,神罚,CN字段,_Heretic,角色/皮肤,c260.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c260.webp,
+c260_01,Modernia First Affection,神罚 初次的爱恋,CN字段,_Heretic,角色/皮肤,c260_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c260_01.webp,
+c260_02,Modernia Second Affection,神罚 第二种情感,CN字段,_Heretic,角色/皮肤,c260_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c260_02.webp,
+c260_80,Modernia (CN),Modernia (CN),页面回退英文名,_Heretic,角色/皮肤,c260_80.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c260_80.webp,
+c261,Nihilister,尼希利斯塔,CN字段,_Heretic,角色/皮肤,c261.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c261.webp,
+c262,Liberalio,莉贝雷利奥,CN字段,_Heretic,角色/皮肤,c262.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c262.webp,
+c262_01,Liberalio Dreaming Lake,莉贝雷利奥 梦境湖,CN字段,_Heretic,角色/皮肤,c262_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c262_01.webp,
+c263,Indivilia,Indivilia,页面回退英文名,_Heretic,角色/皮肤,c263.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c263.webp,
+c270,Blanc,布兰儿,CN字段,777,角色/皮肤,c270.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c270.webp,
+c270_01,Blanc White Rabbit,布兰儿 白兔,CN字段,777,角色/皮肤,c270_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c270_01.webp,
+c270_02,Blanc No. 77 Batter,布兰儿 77号击球员,CN字段,777,角色/皮肤,c270_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c270_02.webp,
+c270_03,Blanc Fortune Express,布兰儿 幸运特快车,CN字段,777,角色/皮肤,c270_03.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c270_03.webp,
+c271,Noir,诺亚尔,CN字段,777,角色/皮肤,c271.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c271.webp,
+c271_01,Noir Black Rabbit,诺亚尔 黑兔,CN字段,777,角色/皮肤,c271_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c271_01.webp,
+c271_02,Noir Baseball Cheerleader,诺亚尔 棒球啦啦队,CN字段,777,角色/皮肤,c271_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c271_02.webp,
+c272,Rouge,露姬,CN字段,777,角色/皮肤,c272.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c272.webp,
+c272_01,Rouge Unlucky Rabbit,露姬 倒霉兔,CN字段,777,角色/皮肤,c272_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c272_01.webp,
+c280,Rosanna,罗珊娜,CN字段,Underworld Queen,角色/皮肤,c280.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c280.webp,
+c280_01,Rosanna Ms. Dangerous,罗珊娜 危险小姐,CN字段,Underworld Queen,角色/皮肤,c280_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c280_01.webp,
+c280_02,Rosanna Veiled Peony,罗珊娜 纱隐牡丹,CN字段,Underworld Queen,角色/皮肤,c280_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c280_02.webp,
+c281,Moran,牡丹,CN字段,Underworld Queen,角色/皮肤,c281.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c281.webp,
+c281_01,Moran Off-Duty Queen,牡丹 休假女王,CN字段,Underworld Queen,角色/皮肤,c281_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c281_01.webp,
+c281_02,Moran King of Flowers,牡丹 百花之王,CN字段,Underworld Queen,角色/皮肤,c281_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c281_02.webp,
+c282,Sakura,樱花,CN字段,Underworld Queen,角色/皮肤,c282.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c282.webp,
+c282_01,Sakura Midnight Stealth,樱花 黑夜潜行,CN字段,Underworld Queen,角色/皮肤,c282_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c282_01.webp,
+c283,Rosanna: Chic Ocean,罗珊娜：高雅海洋,CN字段,Underworld Queen,角色/皮肤,c283.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c283.webp,
+c284,Sakura: Bloom in Summer,樱花：夏日绽放,CN字段,Underworld Queen,角色/皮肤,c284.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c284.webp,
+c290,Mana,玛娜,CN字段,M.M.R.,角色/皮肤,c290.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c290.webp,
+c290_01,Mana Drunken Rabbit,玛娜 醉酒兔女郎,CN字段,M.M.R.,角色/皮肤,c290_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c290_01.webp,
+c291,Ether,艾瑟儿,CN字段,M.M.R.,角色/皮肤,c291.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c291.webp,
+c300,Soldier EG,士兵E.G.,CN字段,_Other,其他动态资源,c300.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c300.webp,
+c301,Soldier FA,士兵F.A.,CN字段,_Other,其他动态资源,c301.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c301.webp,
+c302,Product 08,产品08,CN字段,_Other,其他动态资源,c302.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c302.webp,
+c303,Product 12,产品12,CN字段,_Other,其他动态资源,c303.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c303.webp,
+c304,iDoll Flower,iDoll花,CN字段,_Other,其他动态资源,c304.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c304.webp,
+c305,iDoll Ocean,iDoll海,CN字段,_Other,其他动态资源,c305.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c305.webp,
+c306,Soldier OW,士兵O.W.,CN字段,_Other,其他动态资源,c306.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c306.webp,
+c307,Product 23,产品23,CN字段,_Other,其他动态资源,c307.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c307.webp,
+c308,iDoll Sun,iDoll太阳,CN字段,_Other,其他动态资源,c308.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c308.webp,
+c310,Ade,爱德,CN字段,Maid For You,角色/皮肤,c310.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c310.webp,
+c310_01,Ade Maid In Spring,爱德 春日之作,CN字段,Maid For You,角色/皮肤,c310_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c310_01.webp,
+c311,Cocoa,可可,CN字段,Maid For You,角色/皮肤,c311.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c311.webp,
+c312,Soda,索达,CN字段,Maid For You,角色/皮肤,c312.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c312.webp,
+c313,Privaty: Unkind Maid,普丽瓦蒂：不友善的女仆,CN字段,Maid For You,角色/皮肤,c313.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c313.webp,
+c314,Soda: Twinkling Bunny,索达：闪亮兔女郎,CN字段,Maid For You,角色/皮肤,c314.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c314.webp,
+c315,Ade: Agent Bunny,爱德：特工兔女郎,CN字段,Maid For You,角色/皮肤,c315.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c315.webp,
+c316,Velvet,薇尔维特,CN字段,Maid For You,角色/皮肤,c316.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c316.webp,
+c316_01,Velvet Sensual Rabbit,薇尔维特 魅惑兔,CN字段,Maid For You,角色/皮肤,c316_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c316_01.webp,
+c321,Marciana,玛律恰那,CN字段,Academia,角色/皮肤,c321.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c321.webp,
+c321_01,Marciana School Days,玛律恰那 学生时代,CN字段,Academia,角色/皮肤,c321_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c321_01.webp,
+c322,Marciana: Marine Study,玛律恰那：海洋进修,CN字段,Academia,角色/皮肤,c322.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c322.webp,
+c330,Crown,皇冠,CN字段,White Knight,角色/皮肤,c330.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c330.webp,
+c330_01,Crown Naked King,皇冠 国王的新衣,CN字段,White Knight,角色/皮肤,c330_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c330_01.webp,
+c330_02,Crown Glorious Flower,皇冠 荣耀之花,CN字段,White Knight,角色/皮肤,c330_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c330_02.webp,
+c331,Chime,钟鸣,CN字段,White Knight,角色/皮肤,c331.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c331.webp,
+c350,Mast,马斯特,CN字段,Aegis,角色/皮肤,c350.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c350.webp,
+c350_01,Mast A Pirate's Heart,马斯特 海盗之心,CN字段,Aegis,角色/皮肤,c350_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c350_01.webp,
+c350_02,Mast Mast the Diver,马斯特 潜水员马斯特,CN字段,Aegis,角色/皮肤,c350_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c350_02.webp,
+c350_old,Mast_old,Mast_old,页面回退英文名,Aegis,角色/皮肤,c350_old.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c350_old.webp,
+c351,Anchor,安克,CN字段,Aegis,角色/皮肤,c351.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c351.webp,
+c351_01,Anchor Anchor the Diver,安克 潜水员安克,CN字段,Aegis,角色/皮肤,c351_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c351_01.webp,
+c352,Helm,海伦,CN字段,Aegis,角色/皮肤,c352.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c352.webp,
+c352_01,Helm Chandelier,海伦 水晶派对,CN字段,Aegis,角色/皮肤,c352_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c352_01.webp,
+c352_02,Helm Post-Shower Moment,海伦 浴后,CN字段,Aegis,角色/皮肤,c352_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c352_02.webp,
+c353,Helm: Aquamarine,海伦：海蓝宝石,CN字段,Aegis,角色/皮肤,c353.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c353.webp,
+c354,Mast: Romantic Maid,马斯特：浪漫的女仆,CN字段,Aegis,角色/皮肤,c354.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c354.webp,
+c354_01,Mast: Romantic Maid Tea Service,马斯特：浪漫的女仆 茶饮服务,CN字段,Aegis,角色/皮肤,c354_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c354_01.webp,
+c355,Anchor: Innocent Maid,安克：天真的女仆,CN字段,Aegis,角色/皮肤,c355.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c355.webp,
+c355_01,Anchor: Innocent Maid Squishy Muffler,安克：天真的女仆 毛绒兔兔,CN字段,Aegis,角色/皮肤,c355_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c355_01.webp,
+c361,Kilo,吉洛,CN字段,Heavy Gram,角色/皮肤,c361.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c361.webp,
+c370,Eternity,伊特妮缇,CN字段,_AI,剧情/NPC,c370.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c370.webp,
+c371,Endless,恩德莉丝,CN字段,_AI,剧情/NPC,c371.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c371.webp,
+c380,Nero,尼罗,CN字段,Happy Zoo,角色/皮肤,c380.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c380.webp,
+c381,Biscuit,饼干,CN字段,Happy Zoo,角色/皮肤,c381.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c381.webp,
+c381_01,Biscuit Spring Puppy,饼干 春日幼犬,CN字段,Happy Zoo,角色/皮肤,c381_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c381_01.webp,
+c382,Leona,莱昂纳,CN字段,Happy Zoo,角色/皮肤,c382.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c382.webp,
+c382_01,Leona Zoo Keeper,莱昂纳 动物饲养员,CN字段,Happy Zoo,角色/皮肤,c382_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c382_01.webp,
+c390,Zwei,茨瓦伊,CN字段,School Circle,角色/皮肤,c390.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c390.webp,
+c390_01,Zwei First Festa,茨瓦伊 第一次庆典,CN字段,School Circle,角色/皮肤,c390_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c390_01.webp,
+c390_02,Zwei Spring Stroll,茨瓦伊 春日漫步,CN字段,School Circle,角色/皮肤,c390_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c390_02.webp,
+c391,Ein,爱因,CN字段,School Circle,角色/皮肤,c391.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c391.webp,
+c391_01,Ein Handmade Festa,爱因 手作庆典,CN字段,School Circle,角色/皮肤,c391_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c391_01.webp,
+c392,Rei,莱伊,CN字段,School Circle,角色/皮肤,c392.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c392.webp,
+c400,Guilty,吉尔提,CN字段,Real Kindness,角色/皮肤,c400.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c400.webp,
+c400_01,Guilty Wave of Disbelief,吉尔提 多疑浪潮,CN字段,Real Kindness,角色/皮肤,c400_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c400_01.webp,
+c401,Sin,森,CN字段,Real Kindness,角色/皮肤,c401.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c401.webp,
+c401_01,Sin Backstreet Dream,森 后街的梦想,CN字段,Real Kindness,角色/皮肤,c401_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c401_01.webp,
+c402,Quency,坎西,CN字段,Real Kindness,角色/皮肤,c402.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c402.webp,
+c403,Quency: Escape Queen,坎西：逃生女王,CN字段,Real Kindness,角色/皮肤,c403.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c403.webp,
+c403_01,Quency: Escape Queen Masquerade Swan,坎西：逃生女王 变装天鹅,CN字段,Real Kindness,角色/皮肤,c403_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c403_01.webp,
+c404,Guilty: Mighty Bunny,吉尔提：神力兔女郎,CN字段,Real Kindness,角色/皮肤,c404.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c404.webp,
+c405,Sin: Swift Bunny,森：疾速兔女郎,CN字段,Real Kindness,角色/皮肤,c405.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c405.webp,
+c411,Flora,芙罗拉,CN字段,Botanic Garden,角色/皮肤,c411.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c411.webp,
+c411_01,Flora Fairy Rabbit,芙罗拉 妖精兔,CN字段,Botanic Garden,角色/皮肤,c411_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c411_01.webp,
+c412,Trina,特蕾娜,CN字段,Botanic Garden,角色/皮肤,c412.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c412.webp,
+c412_01,Trina Natural White,特蕾娜 纯粹洁白,CN字段,Botanic Garden,角色/皮肤,c412_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c412_01.webp,
+c430,Noise,诺伊斯,CN字段,Prima Donna,角色/皮肤,c430.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c430.webp,
+c430_01,Noise Cherry Blossom Stage,诺伊斯 樱花舞台,CN字段,Prima Donna,角色/皮肤,c430_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c430_01.webp,
+c430_02,Noise Classic Diva,诺伊斯 经典天后,CN字段,Prima Donna,角色/皮肤,c430_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c430_02.webp,
+c431,Volume,沃纶姆,CN字段,Prima Donna,角色/皮肤,c431.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c431.webp,
+c431_01,Volume Beat the Gun,沃纶姆 抢跑,CN字段,Prima Donna,角色/皮肤,c431_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c431_01.webp,
+c432,Aria,阿莉亚,CN字段,Prima Donna,角色/皮肤,c432.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c432.webp,
+c440,Eyeri,爱莉,CN字段,Overseer,角色/皮肤,c440.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c440.webp,
+c441,Avistar,阿维斯塔,CN字段,Overseer,角色/皮肤,c441.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c441.webp,
+c450,Naga,娜嘉,CN字段,Dazzling Pearl,角色/皮肤,c450.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c450.webp,
+c450_01,Naga Elegant Date,娜嘉 优雅约会,CN字段,Dazzling Pearl,角色/皮肤,c450_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c450_01.webp,
+c450_02,Naga Last Girlhood,娜嘉 最后的少女时代,CN字段,Dazzling Pearl,角色/皮肤,c450_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c450_02.webp,
+c450_03,Naga Ring Ensemble,娜嘉 金环恋曲,CN字段,Dazzling Pearl,角色/皮肤,c450_03.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c450_03.webp,
+c451,Tia,蒂亚,CN字段,Dazzling Pearl,角色/皮肤,c451.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c451.webp,
+c451_01,Tia Lovely Date,蒂亚 美妙约会,CN字段,Dazzling Pearl,角色/皮肤,c451_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c451_01.webp,
+c451_02,Tia Sweet Chef,蒂亚 甜美主厨,CN字段,Dazzling Pearl,角色/皮肤,c451_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c451_02.webp,
+c451_03,Tia Sea Lizzie,蒂亚 海岸甜心,CN字段,Dazzling Pearl,角色/皮肤,c451_03.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c451_03.webp,
+c470,Red Hood,小红帽,CN字段,Goddess,角色/皮肤,c470.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c470.webp,
+c470_01,Red Hood Nonsense Red,小红帽 荒诞红,CN字段,Goddess,角色/皮肤,c470_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c470_01.webp,
+c470_02,Red Hood Retro Days,小红帽 怀旧时光,CN字段,Goddess,角色/皮肤,c470_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c470_02.webp,
+c471,Snow White: Heavy Arms,白雪公主：重型武装,CN字段,Goddess,角色/皮肤,c471.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c471.webp,
+c471_01,Snow White: Heavy Arms Lacrimosa,白雪公主：重型武装 垂泪之日,CN字段,Goddess,角色/皮肤,c471_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c471_01.webp,
+c472,Scarlet: Goddeath,红莲：弑神,CN字段,Goddess,角色/皮肤,c472.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c472.webp,
+c473,Rapunzel: Sanctuary,长发公主：圣域,CN字段,Goddess,角色/皮肤,c473.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c473.webp,
+c474,Dorothy,桃乐丝,CN字段,Goddess,角色/皮肤,c474.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c474.webp,
+c480,Liveryn,利弗林,CN字段,Pathfinder,角色/皮肤,c480.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c480.webp,
+c481,Fragile,芙拉吉尔,CN字段,Pathfinder,角色/皮肤,c481.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c481.webp,
+c482,#000000 - Logey,#000000 - Logey,页面回退英文名,_Npc,网站示例,c482.webp,原有文件（网站示例）,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c482.webp,
+c490,Hammering,哈梅林,CN字段,Hammer & Drill,角色/皮肤,c490.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c490.webp,
+c491,Drilley,德里尔林,CN字段,Hammer & Drill,角色/皮肤,c491.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c491.webp,
+c500,Elegg,伊莱格,CN字段,Electric Shock,角色/皮肤,c500.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c500.webp,
+c501,Trony,特罗尼,CN字段,Electric Shock,角色/皮肤,c501.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c501.webp,
+c501_01,Trony Sweet Step,特罗尼 甜蜜舞步,CN字段,Electric Shock,角色/皮肤,c501_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c501_01.webp,
+c502,Elegg: Boom and Shock,伊莱格：BOOM与惊吓,CN字段,Electric Shock,角色/皮肤,c502.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c502.webp,
+c510,Grave,格拉维,CN字段,Old Tales,角色/皮肤,c510.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c510.webp,
+c511,Cinderella,灰姑娘,CN字段,Old Tales,角色/皮肤,c511.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c511.webp,
+c511_01,Cinderella Glass Princess,灰姑娘 水晶公主,CN字段,Old Tales,角色/皮肤,c511_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c511_01.webp,
+c511_02,Cinderella Beautiful Me,灰姑娘 美丽的我,CN字段,Old Tales,角色/皮肤,c511_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c511_02.webp,
+c511_03,Cinderella Glass Curtsy,灰姑娘 水晶女仆,CN字段,Old Tales,角色/皮肤,c511_03.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c511_03.webp,
+c513,Little Mermaid,小美人鱼,CN字段,Old Tales,角色/皮肤,c513.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c513.webp,
+c513_01,Little Mermaid Abyss Flower,小美人鱼 深渊之花,CN字段,Old Tales,角色/皮肤,c513_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c513_01.webp,
+c513_02,Little Mermaid Beautiful Bubble,小美人鱼 绚丽泡泡,CN字段,Old Tales,角色/皮肤,c513_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c513_02.webp,
+c513_03,Little Mermaid Shell Princess,小美人鱼 珍珠贝公主,CN字段,Old Tales,角色/皮肤,c513_03.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c513_03.webp,
+c514,Grave,格拉维,CN字段,Old Tales,角色/皮肤,c514.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c514.webp,
+c514_01,Grave Beautiful You,格拉维 美丽的你,CN字段,Old Tales,角色/皮肤,c514_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c514_01.webp,
+c515,Cinderella: Crystal Wave,灰姑娘：琉璃波光,CN字段,Old Tales,角色/皮肤,c515.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c515.webp,
+c520,Bready,布蕾德,CN字段,Cooking Oil,角色/皮肤,c520.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c520.webp,
+c520_01,Bready Frosty Bite,布蕾德 糖霜咬咬,CN字段,Cooking Oil,角色/皮肤,c520_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c520_01.webp,
+c521,Crust,克劳斯特,CN字段,Cooking Oil,角色/皮肤,c521.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c521.webp,
+c521_01,Crust Treat Chef,克劳斯特 捣蛋主厨,CN字段,Cooking Oil,角色/皮肤,c521_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c521_01.webp,
+c522,Bready: Santa Stollen,布蕾德：圣诞蛋糕,CN字段,Cooking Oil,角色/皮肤,c522.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c522.webp,
+c530,Sky,思凯,CN字段,Over the Horizon,角色/皮肤,c530.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c530.webp,
+skyontherock,Sky on the Rock,Sky on the Rock,页面回退英文名,__Event,活动动态CG,Sky on the Rock--skyontherock.webp,新增完成（首帧 WebP）,default,idle,1,0,255,skyontherock,fb,U:\nikke视频\codex\nikke-spine-tool\models\skyontherock\fb,U:\nikke视频\开包小游戏\卡面图3\Sky on the Rock--skyontherock.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c531,Cielo,西埃洛,CN字段,Over the Horizon,角色/皮肤,c531.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c531.webp,
+c532,Sora,索拉,CN字段,Over the Horizon,角色/皮肤,c532.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c532.webp,
+c532_01,Sora Spring Flight,索拉 春日飞行,CN字段,Over the Horizon,角色/皮肤,c532_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c532_01.webp,
+c550,Bay,贝伊,CN字段,Rewind,角色/皮肤,c550.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c550.webp,
+c550_01,Bay Radiant Rabbit,贝伊 闪耀兔,CN字段,Rewind,角色/皮肤,c550_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c550_01.webp,
+c551,Clay,克雷伊,CN字段,Rewind,角色/皮肤,c551.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c551.webp,
+c551_01,Clay Cheer Up Training,克雷伊 啦啦队训练服,CN字段,Rewind,角色/皮肤,c551_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c551_01.webp,
+c560,Behemoth,贝西摩斯,CN字段,Four Beasts,角色/皮肤,c560.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c560.webp,
+c561,Ziz,席兹,CN字段,Four Beasts,角色/皮肤,c561.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c561.webp,
+c562,Leviathan,利维坦,CN字段,Four Beasts,角色/皮肤,c562.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c562.webp,
+c563,Bahamut,巴哈姆特,CN字段,Four Beasts,角色/皮肤,c563.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c563.webp,
+c570,Ark Ranger Black,方舟黑色游侠,CN字段,Ark Rangers,角色/皮肤,c570.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c570.webp,
+c570_99,Ark Ranger Black,Ark Ranger Black,页面回退英文名,Ark Rangers,角色/皮肤,c570_99.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c570_99.webp,
+c571,Ark Ranger Red,方舟红色游侠,CN字段,Ark Rangers,角色/皮肤,c571.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c571.webp,
+c572,Ark Ranger Blue,方舟蓝色游侠,CN字段,Ark Rangers,角色/皮肤,c572.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c572.webp,
+c580,Phantom,潘托姆,CN字段,Best Seller,角色/皮肤,c580.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c580.webp,
+c580_01,Phantom Saint Thief,潘托姆 圣洁怪盗,CN字段,Best Seller,角色/皮肤,c580_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c580_01.webp,
+c581,Arcana,阿尔卡娜,CN字段,Best Seller,角色/皮肤,c581.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c581.webp,
+c582,Label,蕾贝儿,CN字段,Best Seller,角色/皮肤,c582.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c582.webp,
+c582_01,Label Occultist,蕾贝儿 神秘学者,CN字段,Best Seller,角色/皮肤,c582_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c582_01.webp,
+c583,Arcana: Fortune Mate,阿尔卡娜：命运伴侣,CN字段,Best Seller,角色/皮肤,c583.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c583.webp,
+c590,Mori,莫莉,CN字段,Incubator,角色/皮肤,c590.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c590.webp,
+c600,Mint,敏特,CN字段,T.T. STAR,角色/皮肤,c600.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c600.webp,
+c600_01,Mint Fresh Mint,敏特 清新薄荷,CN字段,T.T. STAR,角色/皮肤,c600_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c600_01.webp,
+c600_02,Mint,Mint,页面回退英文名,T.T. STAR,角色/皮肤,c600_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c600_02.webp,
+c601,Prika,普莉卡,CN字段,T.T. STAR,角色/皮肤,c601.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c601.webp,
+c601_01,Prika Cool Paprika,普莉卡 酷冷辣椒,CN字段,T.T. STAR,角色/皮肤,c601_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c601_01.webp,
+c601_02,Prika,Prika,页面回退英文名,T.T. STAR,角色/皮肤,c601_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c601_02.webp,
+c610,Mekami Shifty,机甲神谢芙蒂,CN字段,_Ark,剧情/NPC,c610.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c610.webp,
+c620,Snow Crane,白鹤,CN字段,Veiled Order,角色/皮肤,c620.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c620.webp,
+c800,Makima,玛奇玛,CN字段,__Collab Devil Hunter,角色/皮肤,c800.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c800.webp,
+c800_01,Makima Coat Off,玛奇玛 脱下外套,CN字段,__Collab Devil Hunter,角色/皮肤,c800_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c800_01.webp,
+c8004,Ying Ning (婴宁) (CN),Ying Ning (婴宁) (CN),页面回退英文名,Liaozhai,角色/皮肤,c8004.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c8004,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c8004,U:\nikke视频\开包小游戏\卡面图3\c8004.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c8005,Hua Pi (画皮) (CN),Hua Pi (画皮) (CN),页面回退英文名,Liaozhai,角色/皮肤,c8005.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c8005,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c8005,U:\nikke视频\开包小游戏\卡面图3\c8005.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c8006,Ying Ning (婴宁) (CN),Ying Ning (婴宁) (CN),页面回退英文名,Liaozhai,角色/皮肤,c8006.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c8006,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c8006,U:\nikke视频\开包小游戏\卡面图3\c8006.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c801,Power,帕瓦,CN字段,__Collab Devil Hunter,角色/皮肤,c801.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c801.webp,
+c802,Himeno,姬野,CN字段,__Collab Devil Hunter,角色/皮肤,c802.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c802.webp,
+c803,Denji,Denji,页面回退英文名,__Collab Devil Hunter,角色/皮肤,c803.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c803.webp,
+c803_01,Denji Chainsaw Man,Denji Chainsaw Man,页面回退英文名,__Collab Devil Hunter,角色/皮肤,c803_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c803_01.webp,
+c804,Aki Hayakawa,Aki Hayakawa,页面回退英文名,__Collab Devil Hunter,角色/皮肤,c804.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c804.webp,
+c810,2B,2B,CN字段,__Collab YoRHa,角色/皮肤,c810.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c810.webp,
+c810_01,2B Metamorphic Damage,2B 战损状态,CN字段,__Collab YoRHa,角色/皮肤,c810_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c810_01.webp,
+c810_02,2B YoRHa Uniform 1,2B 寄叶制服1,CN字段,__Collab YoRHa,角色/皮肤,c810_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c810_02.webp,
+c810_03,2B YoRHa Unofficial Waterfront Gear I,2B 寄叶非官方水上活动服1,CN字段,__Collab YoRHa,角色/皮肤,c810_03.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c810_03.webp,
+c811,A2,A2,CN字段,__Collab YoRHa,角色/皮肤,c811.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c811.webp,
+c811_01,A2 Metamorphic Damage,A2 战损状态,CN字段,__Collab YoRHa,角色/皮肤,c811_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c811_01.webp,
+c811_02,A2 YoRHa Uniform Prototype,A2 寄叶制服原型,CN字段,__Collab YoRHa,角色/皮肤,c811_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c811_02.webp,
+c811_03,A2 YoRHa Unofficial Waterfront Gear Prototype,A2 寄叶非官方水上活动服原型,CN字段,__Collab YoRHa,角色/皮肤,c811_03.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c811_03.webp,
+c812,Pascal,帕斯卡,CN字段,__Collab YoRHa,角色/皮肤,c812.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c812.webp,
+c813,9S,9S,页面回退英文名,__Collab YoRHa,角色/皮肤,c813.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c813.webp,
+c820,Rem,雷姆,CN字段,__Collab Emilia's Faction,角色/皮肤,c820.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c820.webp,
+c820_01,Rem Handy Maid,雷姆 俐落女仆,CN字段,__Collab Emilia's Faction,角色/皮肤,c820_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c820_01.webp,
+c820_02,Rem Pure Blossom,雷姆 纯净之花,CN字段,__Collab Emilia's Faction,角色/皮肤,c820_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c820_02.webp,
+c821,Emilia,爱蜜莉雅,CN字段,__Collab Emilia's Faction,角色/皮肤,c821.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c821.webp,
+c821_01,Emilia Clumsy Maid,爱蜜莉雅 生涩女仆,CN字段,__Collab Emilia's Faction,角色/皮肤,c821_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c821_01.webp,
+c821_02,Emilia Spring Breeze,爱蜜莉雅 春日微风,CN字段,__Collab Emilia's Faction,角色/皮肤,c821_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c821_02.webp,
+c822,Ram,拉姆,CN字段,__Collab Emilia's Faction,角色/皮肤,c822.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c822.webp,
+c830,Asuka,明日香,CN字段,__Collab NERV,角色/皮肤,c830.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c830.webp,
+c830_01,Asuka Asuka's School Uniform,明日香 明日香的校服,CN字段,__Collab NERV,角色/皮肤,c830_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c830_01.webp,
+c830_02,Asuka Cynical Street,明日香 自私街,CN字段,__Collab NERV,角色/皮肤,c830_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c830_02.webp,
+c830_03,Asuka Test Plugsuit,明日香 测试用作战服,CN字段,__Collab NERV,角色/皮肤,c830_03.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c830_03.webp,
+c831,Rei Ayanami,零,CN字段,__Collab NERV,角色/皮肤,c831.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c831.webp,
+c831_01,Rei Ayanami Rei's School Uniform,零 零的校服,CN字段,__Collab NERV,角色/皮肤,c831_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c831_01.webp,
+c831_02,Rei Ayanami Peaceful Vacation,零 宁静渡假,CN字段,__Collab NERV,角色/皮肤,c831_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c831_02.webp,
+c832,Mari,真理,CN字段,__Collab NERV,角色/皮肤,c832.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c832.webp,
+c832_01,Mari Mari's School Uniform,真理 真理的校服,CN字段,__Collab NERV,角色/皮肤,c832_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c832_01.webp,
+c832_02,Mari Leisure Travel,真理 休闲之旅,CN字段,__Collab NERV,角色/皮肤,c832_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c832_02.webp,
+c832_03,Mari Final Battle: Mari,真理 最终决战：真理,CN字段,__Collab NERV,角色/皮肤,c832_03.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c832_03.webp,
+c832_04,Mari Mystery Muse,真理 神秘缪斯,CN字段,__Collab NERV,角色/皮肤,c832_04.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c832_04.webp,
+c833,Misato,美里,CN字段,__Collab NERV,角色/皮肤,c833.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c833.webp,
+c834,Rei (Tentative Name),零（暂称）,CN字段,__Collab WILLE,角色/皮肤,c834.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c834.webp,
+c834_01,Rei (Tentative Name) Miss Lookalike from Village-3,零（暂称） 第三村的长得像小姐,CN字段,__Collab WILLE,角色/皮肤,c834_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c834_01.webp,
+c834_02,Rei (Tentative Name) Soul Connect,零（暂称） 灵魂连接,CN字段,__Collab WILLE,角色/皮肤,c834_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c834_02.webp,
+c835,Asuka: WILLE,明日香：WILLE,CN字段,__Collab WILLE,角色/皮肤,c835.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c835.webp,
+c835_01,Asuka: WILLE Final Battle: Asuka,明日香：WILLE 最终决战：明日香,CN字段,__Collab WILLE,角色/皮肤,c835_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c835_01.webp,
+c835_02,Asuka: WILLE Ocean's Lament,明日香：WILLE 孤海乐章,CN字段,__Collab WILLE,角色/皮肤,c835_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c835_02.webp,
+c836,Sakura,樱,CN字段,__Collab WILLE,角色/皮肤,c836.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c836.webp,
+c840,Ada,艾达,CN字段,__Collab B.S.T.,角色/皮肤,c840.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c840.webp,
+c840_01,Ada Separate Ways,艾达 SEPARATE WAYS,CN字段,__Collab B.S.T.,角色/皮肤,c840_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c840_01.webp,
+c840_02,Ada Dress,艾达 DRESS,CN字段,__Collab B.S.T.,角色/皮肤,c840_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c840_02.webp,
+c841,Jill,吉儿,CN字段,__Collab B.S.T.,角色/皮肤,c841.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c841.webp,
+c841_01,Jill Classic,吉儿 CLASSIC,CN字段,__Collab B.S.T.,角色/皮肤,c841_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c841_01.webp,
+c841_02,Jill Battle Suit,吉儿 BATTLE SUIT,CN字段,__Collab B.S.T.,角色/皮肤,c841_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c841_02.webp,
+c842,Claire,克莱尔,CN字段,__Collab B.S.T.,角色/皮肤,c842.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c842.webp,
+c850,EVE,伊芙,CN字段,__Collab Airborne Squad,角色/皮肤,c850.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c850.webp,
+c850_01,EVE Keyhole Dress,伊芙 镂空裙装,CN字段,__Collab Airborne Squad,角色/皮肤,c850_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c850_01.webp,
+c850_02,EVE Neurolink Suit,伊芙 神经元链接套装,CN字段,__Collab Airborne Squad,角色/皮肤,c850_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c850_02.webp,
+c850_03,EVE Skin Suit,伊芙 活肤紧身服,CN字段,__Collab Airborne Squad,角色/皮肤,c850_03.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c850_03.webp,
+c851,Raven,渡鸦,CN字段,__Collab Airborne Squad,角色/皮肤,c851.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c851.webp,
+c851_01,Raven Planet Diving Suit (6th) V2,渡鸦 星球空降服（第6小队）第2版,CN字段,__Collab Airborne Squad,角色/皮肤,c851_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c851_01.webp,
+c851_02,Raven Midsummer Alice,渡鸦 盛夏爱丽丝,CN字段,__Collab Airborne Squad,角色/皮肤,c851_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c851_02.webp,
+c852,Lily,百合,CN字段,__Collab Airborne Squad,角色/皮肤,c852.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c852.webp,
+c853,Adam,Adam,页面回退英文名,__Collab Airborne Squad,角色/皮肤,c853.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c853.webp,
+c860,Chisato,千束,CN字段,__Collab Café LycoReco,角色/皮肤,c860.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c860.webp,
+c860_01,Chisato DA Training Wear (First),千束 DA训练服（第一套）,CN字段,__Collab Café LycoReco,角色/皮肤,c860_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c860_01.webp,
+c860_02,Chisato Red Spark Guitar,千束 赤红火花吉他,CN字段,__Collab Café LycoReco,角色/皮肤,c860_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c860_02.webp,
+c861,Takina,泷奈,CN字段,__Collab Café LycoReco,角色/皮肤,c861.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c861.webp,
+c861_01,Takina DA Training Wear (Second),泷奈 DA训练服（第二套）,CN字段,__Collab Café LycoReco,角色/皮肤,c861_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c861_01.webp,
+c861_02,Takina Blue Pulse Bass,泷奈 湛蓝律动贝斯,CN字段,__Collab Café LycoReco,角色/皮肤,c861_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c861_02.webp,
+c862,Kurumi,胡桃,CN字段,__Collab Café LycoReco,角色/皮肤,c862.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c862.webp,
+c870,Queen (Makoto),QUEEN（真）,CN字段,__Collab Persona,角色/皮肤,c870.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c870.webp,
+c870_01,Queen (Makoto) Shujin?Academy?Student?Council?President,QUEEN（真） 秀尽学园学生会长,CN字段,__Collab Persona,角色/皮肤,c870_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c870_01.webp,
+c870_02,Queen (Makoto) Queen's Pajamas (Ver. NIKKE Collabo),QUEEN（真） 女王睡衣（Ver. NIKKE Collabo）,CN字段,__Collab Persona,角色/皮肤,c870_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c870_02.webp,
+c871,Yukiko,雪子,CN字段,__Collab Persona,角色/皮肤,c871.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c871.webp,
+c871_01,Yukiko Amagi Inn Kimono,雪子 天城屋旅馆和服,CN字段,__Collab Persona,角色/皮肤,c871_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c871_01.webp,
+c871_02,Yukiko Winter Roomwear (Ver. NIKKE Collabo),雪子 冬日雅居（Ver. NIKKE Collabo）,CN字段,__Collab Persona,角色/皮肤,c871_02.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c871_02.webp,
+c872,Aigis,埃癸斯,CN字段,__Collab Persona,角色/皮肤,c872.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c872.webp,
+c900,Ingrid,英格丽,CN字段,_CEO,剧情/NPC,c900.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c900.webp,
+c9000,Ghost - Alfred,Ghost - Alfred,页面回退英文名,_Other,其他动态资源,c9000.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c9000,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c9000,U:\nikke视频\开包小游戏\卡面图3\c9000.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c9000_01,Ghost - Neaty,Ghost - Neaty,页面回退英文名,_Other,其他动态资源,c9000_01.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c9000_01,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c9000_01,U:\nikke视频\开包小游戏\卡面图3\c9000_01.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c9000_02,Ghost - Sizzly,Ghost - Sizzly,页面回退英文名,_Other,其他动态资源,c9000_02.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c9000_02,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c9000_02,U:\nikke视频\开包小游戏\卡面图3\c9000_02.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c9000_03,Ghost - Fixy,Ghost - Fixy,页面回退英文名,_Other,其他动态资源,c9000_03.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c9000_03,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c9000_03,U:\nikke视频\开包小游戏\卡面图3\c9000_03.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c9000_05,Ghost - Detaily,Ghost - Detaily,页面回退英文名,_Other,其他动态资源,c9000_05.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c9000_05,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c9000_05,U:\nikke视频\开包小游戏\卡面图3\c9000_05.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c9000_06,Ghost - Sellsy,Ghost - Sellsy,页面回退英文名,_Other,其他动态资源,c9000_06.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c9000_06,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c9000_06,U:\nikke视频\开包小游戏\卡面图3\c9000_06.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c9000_07,Ghost,Ghost,页面回退英文名,_Other,其他动态资源,c9000_07.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c9000_07,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c9000_07,U:\nikke视频\开包小游戏\卡面图3\c9000_07.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c9001,Ghost - Pinne,Ghost - Pinne,页面回退英文名,_Npc,剧情/NPC,c9001.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c9001,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c9001,U:\nikke视频\开包小游戏\卡面图3\c9001.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c9002,Nora,Nora,页面回退英文名,_Npc,剧情/NPC,c9002.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c9002,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c9002,U:\nikke视频\开包小游戏\卡面图3\c9002.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c9003,Mrs. Miss,Mrs. Miss,页面回退英文名,_Npc,剧情/NPC,c9003.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c9003,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c9003,U:\nikke视频\开包小游戏\卡面图3\c9003.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c9005,Rapture,Rapture,页面回退英文名,__z,敌方战斗单位,c9005.webp,原有文件（超出本次补充范围）,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c9005.webp,
+c9005_01,Rapture,Rapture,页面回退英文名,__z,敌方战斗单位,c9005_01.webp,本次未收录（敌方战斗单位）,,,,,,,,,,已列入映射表，未导出
+c9006,Deipara,Deipara,页面回退英文名,_Npc,剧情/NPC,c9006.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c9006,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c9006,U:\nikke视频\开包小游戏\卡面图3\c9006.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c9008,Nayuta,Nayuta,页面回退英文名,Pioneer,角色/皮肤,c9008.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c9008,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c9008,U:\nikke视频\开包小游戏\卡面图3\c9008.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c9009,Nihilister,尼希利斯塔,CN字段,_Heretic,角色/皮肤,c9009.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c9009,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c9009,U:\nikke视频\开包小游戏\卡面图3\c9009.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c901,Syuen,舒恩,CN字段,_CEO,剧情/NPC,c901.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c901.webp,
+c9010,Jane,Jane,页面回退英文名,__Collab Café LycoReco,角色/皮肤,c9010.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c9010,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c9010,U:\nikke视频\开包小游戏\卡面图3\c9010.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c9011,Rain,Rain,页面回退英文名,__Collab Café LycoReco,角色/皮肤,c9011.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c9011,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c9011,U:\nikke视频\开包小游戏\卡面图3\c9011.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c9014,Mass Produced Heretic,Mass Produced Heretic,页面回退英文名,_Heretic,角色/皮肤,c9014.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c9014,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c9014,U:\nikke视频\开包小游戏\卡面图3\c9014.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c9015,Central Government Platoon Leader,Central Government Platoon Leader,页面回退英文名,_Other,其他动态资源,c9015.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c9015,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c9015,U:\nikke视频\开包小游戏\卡面图3\c9015.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c9016,V.T.C. Priestess,V.T.C. Priestess,页面回退英文名,_Npc,剧情/NPC,c9016.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c9016,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c9016,U:\nikke视频\开包小游戏\卡面图3\c9016.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c9017,Altruia,Altruia,页面回退英文名,_Heretic,角色/皮肤,c9017.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c9017,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c9017,U:\nikke视频\开包小游戏\卡面图3\c9017.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c9018,Princess,Princess,页面回退英文名,_Npc,剧情/NPC,c9018.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c9018,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c9018,U:\nikke视频\开包小游戏\卡面图3\c9018.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c9019,Stall III,Stall III,页面回退英文名,Counters,角色/皮肤,c9019.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c9019,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c9019,U:\nikke视频\开包小游戏\卡面图3\c9019.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c902,Mustang,马士丁,CN字段,_CEO,剧情/NPC,c902.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c902.webp,
+c902_01,Mustang (CN),马士丁 (CN),CN字段,_CEO,剧情/NPC,c902_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c902_01.webp,
+c9020,Freesia,Freesia,页面回退英文名,_Npc,剧情/NPC,c9020.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c9020,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c9020,U:\nikke视频\开包小游戏\卡面图3\c9020.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c9020_01,Freesia,Freesia,页面回退英文名,_Npc,剧情/NPC,c9020_01.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c9020_01,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c9020_01,U:\nikke视频\开包小游戏\卡面图3\c9020_01.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c9021,Anis,阿妮斯,CN字段,T.T. STAR,角色/皮肤,c9021.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c9021,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c9021,U:\nikke视频\开包小游戏\卡面图3\c9021.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c9021_01,Anis,阿妮斯,CN字段,T.T. STAR,角色/皮肤,c9021_01.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c9021_01,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c9021_01,U:\nikke视频\开包小游戏\卡面图3\c9021_01.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c9022,Mustang,马士丁,CN字段,_CEO,剧情/NPC,c9022.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c9022,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c9022,U:\nikke视频\开包小游戏\卡面图3\c9022.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c9023,Hanson,Hanson,页面回退英文名,_CEO,剧情/NPC,c9023.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c9023,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c9023,U:\nikke视频\开包小游戏\卡面图3\c9023.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c9024,Yoyo,Yoyo,页面回退英文名,_Npc,剧情/NPC,c9024.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c9024,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c9024,U:\nikke视频\开包小游戏\卡面图3\c9024.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c9025,Egovista,Egovista,页面回退英文名,_Heretic,角色/皮肤,c9025.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c9025,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c9025,U:\nikke视频\开包小游戏\卡面图3\c9025.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c9026,Amy,Amy,页面回退英文名,_Npc,剧情/NPC,c9026.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c9026,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c9026,U:\nikke视频\开包小游戏\卡面图3\c9026.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c9027,Heretic Dorothy,HERETIC 桃乐丝,CN字段,Goddess,角色/皮肤,c9027.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c9027,fb,U:\nikke视频\codex\nikke-spine-tool\models\c9027\fb,U:\nikke视频\开包小游戏\卡面图3\c9027.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c9028,Hope,Hope,页面回退英文名,_Npc,剧情/NPC,c9028.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c9028,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c9028,U:\nikke视频\开包小游戏\卡面图3\c9028.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c9029,Laplace (Human),拉普拉斯（人类）,CN字段,Matis,角色/皮肤,c9029.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c9029,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c9029,U:\nikke视频\开包小游戏\卡面图3\c9029.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c903,Andersen,安德森,CN字段,_Commander,剧情/NPC,c903.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c903.webp,
+c903_01,Andersen Soaked,安德森,CN字段,_Commander,剧情/NPC,c903_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c903_01.webp,
+c9030,Enme,Enme,页面回退英文名,_CEO,剧情/NPC,c9030.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c9030,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c9030,U:\nikke视频\开包小游戏\卡面图3\c9030.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c9031,Syuen (Young),舒恩,CN字段,_CEO,剧情/NPC,c9031.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c9031,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c9031,U:\nikke视频\开包小游戏\卡面图3\c9031.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c9032,Jien,Jien,页面回退英文名,M.M.R.,角色/皮肤,c9032.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c9032,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c9032,U:\nikke视频\开包小游戏\卡面图3\c9032.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c9034,Penguin,Penguin,页面回退英文名,_Other,其他动态资源,c9034.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c9034,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c9034,U:\nikke视频\开包小游戏\卡面图3\c9034.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c9035,Penguin,Penguin,页面回退英文名,_Other,其他动态资源,c9035.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c9035,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c9035,U:\nikke视频\开包小游戏\卡面图3\c9035.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c9036,Penguin,Penguin,页面回退英文名,_Other,其他动态资源,c9036.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c9036,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c9036,U:\nikke视频\开包小游戏\卡面图3\c9036.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c9037,Penguin,Penguin,页面回退英文名,_Other,其他动态资源,c9037.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c9037,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c9037,U:\nikke视频\开包小游戏\卡面图3\c9037.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c9038,Teddie,Teddie,页面回退英文名,__Collab Persona,角色/皮肤,c9038.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c9038,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c9038,U:\nikke视频\开包小游戏\卡面图3\c9038.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c9039,Morgana,Morgana,页面回退英文名,__Collab Persona,角色/皮肤,c9039.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c9039,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c9039,U:\nikke视频\开包小游戏\卡面图3\c9039.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c904,Enikk,阿尼克,CN字段,_AI,剧情/NPC,c904.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c904.webp,
+c9040,Morgana,Morgana,页面回退英文名,__Collab Persona,角色/皮肤,c9040.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c9040,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c9040,U:\nikke视频\开包小游戏\卡面图3\c9040.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c9041,Doctor Maria,Doctor Maria,页面回退英文名,_Ark,剧情/NPC,c9041.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c9041,fb,U:\nikke视频\codex\nikke-spine-tool\models\c9041\fb,U:\nikke视频\开包小游戏\卡面图3\c9041.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c9042,Bernoullia,Bernoullia,页面回退英文名,_Heretic,角色/皮肤,c9042.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c9042,fb,U:\nikke视频\codex\nikke-spine-tool\models\c9042\fb,U:\nikke视频\开包小游戏\卡面图3\c9042.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c9043,HIDDEN NPC: TBA,HIDDEN NPC: TBA,页面回退英文名,_Npc,剧情/NPC,c9043.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c9043,fb,https://nikke-db-legacy.pages.dev/l2d/c9043/,U:\nikke视频\开包小游戏\卡面图3\c9043.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c9044,HIDDEN NPC: TBA,HIDDEN NPC: TBA,页面回退英文名,_Other,其他动态资源,c9044.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c9044,fb,https://nikke-db-legacy.pages.dev/l2d/c9044/,U:\nikke视频\开包小游戏\卡面图3\c9044.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c9045,Sephie,Sephie,页面回退英文名,_Npc,剧情/NPC,c9045.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c9045,fb,U:\nikke视频\codex\nikke-spine-tool\models\c9045\fb,U:\nikke视频\开包小游戏\卡面图3\c9045.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c905,Rian,莉安,CN字段,_Ark,剧情/NPC,c905.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c905.webp,
+c907,Shifty,谢芙蒂,CN字段,_Ark,剧情/NPC,c907.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c907.webp,
+c907_01,Shifty_old,谢芙蒂 old,CN字段,_Ark,剧情/NPC,c907_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c907_01.webp,
+c908,Papillon,芭比珑,CN字段,Inherit,角色/皮肤,c908.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c908.webp,
+c910,Hologram,全息影像,CN字段,_Other,其他动态资源,c910.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c910.webp,
+c910_01,Sweet Johnny,Sweet Johnny,页面回退英文名,_Other,其他动态资源,c910_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c910_01.webp,
+c911,Faceless Man,Faceless Man,页面回退英文名,_Other,其他动态资源,c911.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c911.webp,
+c912,Faceless Woman,Faceless Woman,页面回退英文名,_Other,其他动态资源,c912.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c912.webp,
+c914,Burningum,Burningum,页面回退英文名,_Commander,剧情/NPC,c914.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c914.webp,
+c915,Raptillion,Raptillion,页面回退英文名,_Other,其他动态资源,c915.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c915.webp,
+c916,Faceless NPC 1,Faceless NPC 1,页面回退英文名,_Other,其他动态资源,c916.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c916.webp,
+c917,Faceless NPC 2,Faceless NPC 2,页面回退英文名,_Other,其他动态资源,c917.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c917.webp,
+c918,Faceless NPC 3,Faceless NPC 3,页面回退英文名,_Other,其他动态资源,c918.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c918.webp,
+c919,Faceless NPC 4,Faceless NPC 4,页面回退英文名,_Other,其他动态资源,c919.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c919.webp,
+c920,Faceless NPC 5,Faceless NPC 5,页面回退英文名,_Other,其他动态资源,c920.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c920.webp,
+c921,Faceless NPC 6,Faceless NPC 6,页面回退英文名,_Other,其他动态资源,c921.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c921.webp,
+c922,Faceless NPC 7,Faceless NPC 7,页面回退英文名,_Other,其他动态资源,c922.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c922.webp,
+c923,Faceless NPC 8,Faceless NPC 8,页面回退英文名,_Other,其他动态资源,c923.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c923.webp,
+c924,Faceless NPC 9,Faceless NPC 9,页面回退英文名,_Other,其他动态资源,c924.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c924.webp,
+c925,Johan,约翰,CN字段,_Eden,剧情/NPC,c925.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c925.webp,
+c928,Einkk,英克,CN字段,_AI,剧情/NPC,c928.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c928.webp,
+c929,Cecil,塞西尔,CN字段,_Eden,剧情/NPC,c929.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c929.webp,
+c930,Beatrice,Beatrice,页面回退英文名,_Other,其他动态资源,c930.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c930.webp,
+c931,Collection Robot,Collection Robot,页面回退英文名,_Other,其他动态资源,c931.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c931.webp,
+c931_01,Com,Com,页面回退英文名,_Other,其他动态资源,c931_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c931_01.webp,
+c932,Bolt Junior,Bolt Junior,页面回退英文名,_Other,其他动态资源,c932.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c932.webp,
+c933,Bolt,Bolt,页面回退英文名,_Other,其他动态资源,c933.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c933.webp,
+c934,Angelina,Angelina,页面回退英文名,_Npc,剧情/NPC,c934.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c934.webp,
+c935,Joseph,Joseph,页面回退英文名,_Npc,剧情/NPC,c935.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c935.webp,
+c936,Max,Max,页面回退英文名,_Other,其他动态资源,c936.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c936.webp,
+c937,Booboo,Booboo,页面回退英文名,_Other,其他动态资源,c937.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c937.webp,
+c939,Doban,Doban,页面回退英文名,_Commander,剧情/NPC,c939.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c939.webp,
+c940,E.H.,E.H.,CN字段,Exotic,角色/皮肤,c940.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c940.webp,
+c941,Pinne,Pinne,页面回退英文名,_Npc,剧情/NPC,c941.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c941.webp,
+c942,Commander (GODDESS),Commander (GODDESS),页面回退英文名,_Commander,剧情/NPC,c942.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c942.webp,
+c942_01,Andersen,安德森,CN字段,_Commander,剧情/NPC,c942_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c942_01.webp,
+c943,Liliweiss,Liliweiss,页面回退英文名,Goddess,角色/皮肤,c943.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c943.webp,
+c945,Katie,Katie,页面回退英文名,_Other,其他动态资源,c945.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c945,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c945,U:\nikke视频\开包小游戏\卡面图3\c945.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c946,Ruru,Ruru,页面回退英文名,_Other,其他动态资源,c946.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c946.webp,
+c947,Faceless NPC 10,Faceless NPC 10,页面回退英文名,_Other,其他动态资源,c947.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c947.webp,
+c948,Faceless NPC 11,Faceless NPC 11,页面回退英文名,_Other,其他动态资源,c948.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c948.webp,
+c951,Faceless NPC 12,Faceless NPC 12,页面回退英文名,_Other,其他动态资源,c951.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c951.webp,
+c952,Faceless NPC 13,Faceless NPC 13,页面回退英文名,_Other,其他动态资源,c952.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c952.webp,
+c958,HIDDEN Faceless NPC 14,HIDDEN Faceless NPC 14,页面回退英文名,,剧情/NPC,c958.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c958.webp,
+c960,Freesia,Freesia,页面回退英文名,_Npc,剧情/NPC,c960.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c960.webp,
+c961,Oswald,Oswald,页面回退英文名,_Commander,剧情/NPC,c961.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c961.webp,
+c961_01,Oswald,Oswald,页面回退英文名,_Commander,剧情/NPC,c961_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c961_01.webp,
+c962,Product 12: B-0006,Product 12: B-0006,页面回退英文名,_Other,其他动态资源,c962.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c962.webp,
+c963,Product 12: C-1002,Product 12: C-1002,页面回退英文名,_Other,其他动态资源,c963.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c963.webp,
+c964,Product 12: 6000-D,Product 12: 6000-D,页面回退英文名,_Other,其他动态资源,c964.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c964.webp,
+c967,Ghost - Lumi,Ghost - Lumi,页面回退英文名,_Other,其他动态资源,c967.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c967,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c967,U:\nikke视频\开包小游戏\卡面图3\c967.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c968,Ghost - Lua,Ghost - Lua,页面回退英文名,_Other,其他动态资源,c968.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c968,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c968,U:\nikke视频\开包小游戏\卡面图3\c968.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c969,Ghost - Lena,Ghost - Lena,页面回退英文名,_Other,其他动态资源,c969.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c969,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c969,U:\nikke视频\开包小游戏\卡面图3\c969.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c970,Lumi,Lumi,页面回退英文名,_Npc,剧情/NPC,c970.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c970.webp,
+c971,Rose,蔷花,CN字段,_Melee,角色/皮肤,c971.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c971.webp,
+c971_01,Rose - Mirror,Rose - Mirror,页面回退英文名,_Melee,角色/皮肤,c971_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c971_01.webp,
+c973,Jien,Jien,页面回退英文名,M.M.R.,角色/皮肤,c973.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c973.webp,
+c974,Mass Produced Melee,Mass Produced Melee,页面回退英文名,_Melee,角色/皮肤,c974.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c974.webp,
+c974_01,Mass Produced Melee 2,Mass Produced Melee 2,页面回退英文名,_Melee,角色/皮肤,c974_01.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c974_01.webp,
+c975,Timi,Timi,页面回退英文名,_Other,其他动态资源,c975.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c975.webp,
+c976,T.Rony,T.Rony,页面回退英文名,_Other,其他动态资源,c976.webp,新增完成（首帧 WebP）,default,idle,1,0,255,c976,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\c976,U:\nikke视频\开包小游戏\卡面图3\c976.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c977,Kilo,吉洛,CN字段,Heavy Gram,角色/皮肤,c977.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c977.webp,
+c979,Abe,Abe,页面回退英文名,Old Tales,角色/皮肤,c979.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c979.webp,
+c980,Hansel,Hansel,页面回退英文名,Old Tales,角色/皮肤,c980.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c980.webp,
+c981,Gretel,Gretel,页面回退英文名,Old Tales,角色/皮肤,c981.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c981.webp,
+c982,Red Shoes,Red Shoes,页面回退英文名,Old Tales,角色/皮肤,c982.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c982.webp,
+c983,Nadia,Nadia,页面回退英文名,_Npc,剧情/NPC,c983.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c983.webp,
+c985,Yuni,尤妮,CN字段,Wardress,角色/皮肤,c985.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c985.webp,
+c988,Chloe - Village Guardian,Chloe - Village Guardian,页面回退英文名,_Other,其他动态资源,c988.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c988.webp,
+c989,Rapi,拉毗,CN字段,Counters,角色/皮肤,c989.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c989.webp,
+c990,Rapi,拉毗,CN字段,Counters,角色/皮肤,c990.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c990.webp,
+c991,D.E.E.P.,D.E.E.P.,页面回退英文名,_Npc,剧情/NPC,c991.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c991.webp,
+c992,Rapi,拉毗,CN字段,Counters,角色/皮肤,c992.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c992.webp,
+c993,Mecha Shifty,机甲谢芙蒂,CN字段,_Other,其他动态资源,c993.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c993.webp,
+c994,Rapi,拉毗,CN字段,Counters,角色/皮肤,c994.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c994.webp,
+c996,Leviathan,利维坦,CN字段,Four Beasts,角色/皮肤,c996.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c996.webp,
+c997,Only One,独一,页面回退英文名,Four Beasts,角色/皮肤,c997.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c997.webp,
+c998,Hermin,赫尔敏,页面回退英文名,__Collab Airborne Squad,角色/皮肤,c998.webp,原有文件,,,,0,255,,,卡面图3 原有文件,U:\nikke视频\开包小游戏\卡面图3\c998.webp,
+ce009_char_01,Smol Queen (Makoto),Smol Queen (Makoto),页面回退英文名,__Chibi,Q版/小人模型,Smol Queen (Makoto)--ce009_char_01.webp,新增完成（首帧 WebP）,default,down_idle,1,0,255,ce009_char_01,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\ce009_char_01,U:\nikke视频\开包小游戏\卡面图3\Smol Queen (Makoto)--ce009_char_01.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+ce009_char_02,Smol Yukiko,Smol Yukiko,页面回退英文名,__Chibi,Q版/小人模型,Smol Yukiko--ce009_char_02.webp,新增完成（首帧 WebP）,default,down_idle,1,0,255,ce009_char_02,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\ce009_char_02,U:\nikke视频\开包小游戏\卡面图3\Smol Yukiko--ce009_char_02.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+ce009_char_03,Smol Aigis,Smol Aigis,页面回退英文名,__Chibi,Q版/小人模型,Smol Aigis--ce009_char_03.webp,新增完成（首帧 WebP）,default,down_idle,1,0,255,ce009_char_03,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\ce009_char_03,U:\nikke视频\开包小游戏\卡面图3\Smol Aigis--ce009_char_03.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+ce009_enemy_ade,Smol Ade,Smol Ade,页面回退英文名,__Chibi,Q版/小人模型,Smol Ade--ce009_enemy_ade.webp,新增完成（首帧 WebP）,default,down_idle,1,0,255,ce009_enemy_ade,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\ce009_enemy_ade,U:\nikke视频\开包小游戏\卡面图3\Smol Ade--ce009_enemy_ade.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+ce009_enemy_delta,Smol Delta,Smol Delta,页面回退英文名,__Chibi,Q版/小人模型,Smol Delta--ce009_enemy_delta.webp,新增完成（首帧 WebP）,default,down_idle,1,0,255,ce009_enemy_delta,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\ce009_enemy_delta,U:\nikke视频\开包小游戏\卡面图3\Smol Delta--ce009_enemy_delta.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+ce009_enemy_miranda,Smol Miranda,Smol Miranda,页面回退英文名,__Chibi,Q版/小人模型,Smol Miranda--ce009_enemy_miranda.webp,新增完成（首帧 WebP）,default,down_idle,1,0,255,ce009_enemy_miranda,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\ce009_enemy_miranda,U:\nikke视频\开包小游戏\卡面图3\Smol Miranda--ce009_enemy_miranda.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+ce009_enemy_phantom,Smol Phantom,Smol Phantom,页面回退英文名,__Chibi,Q版/小人模型,Smol Phantom--ce009_enemy_phantom.webp,新增完成（首帧 WebP）,default,down_idle,1,0,255,ce009_enemy_phantom,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\ce009_enemy_phantom,U:\nikke视频\开包小游戏\卡面图3\Smol Phantom--ce009_enemy_phantom.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+ce009_enemy_poli,Smol Poli,Smol Poli,页面回退英文名,__Chibi,Q版/小人模型,Smol Poli--ce009_enemy_poli.webp,新增完成（首帧 WebP）,default,down_idle,1,0,255,ce009_enemy_poli,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\ce009_enemy_poli,U:\nikke视频\开包小游戏\卡面图3\Smol Poli--ce009_enemy_poli.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+ce009_enemy_quency,Smol Quency,Smol Quency,页面回退英文名,__Chibi,Q版/小人模型,Smol Quency--ce009_enemy_quency.webp,新增完成（首帧 WebP）,default,down_idle,1,0,255,ce009_enemy_quency,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\ce009_enemy_quency,U:\nikke视频\开包小游戏\卡面图3\Smol Quency--ce009_enemy_quency.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+ce009_skill_01,Smol Johanna,Smol Johanna,页面回退英文名,,Q版/小人模型,Smol Johanna--ce009_skill_01.webp,未能导出（无骨架/无可用资源）,,,,,,ce009_skill_01,,,,Visualiser 条目存在，但完整骨架不可获取；列表图标为通用缺图标
+ce009_skill_02,Smol Amaterasu,Smol Amaterasu,页面回退英文名,,Q版/小人模型,Smol Amaterasu--ce009_skill_02.webp,未能导出（无骨架/无可用资源）,,,,,,ce009_skill_02,,,,Visualiser 条目存在，但完整骨架不可获取；列表图标为通用缺图标
+ce009_skill_03,Smol Athena,Smol Athena,页面回退英文名,,Q版/小人模型,Smol Athena--ce009_skill_03.webp,未能导出（无骨架/无可用资源）,,,,,,ce009_skill_03,,,,Visualiser 条目存在，但完整骨架不可获取；列表图标为通用缺图标
+cherryblossom,Cherry Blossom,Cherry Blossom,页面回退英文名,__Event,活动动态CG,Cherry Blossom--cherryblossom.webp,新增完成（首帧 WebP）,default,idle,1,0,255,cherryblossom,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\cherryblossom,U:\nikke视频\开包小游戏\卡面图3\Cherry Blossom--cherryblossom.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+claymore,Claymore,Claymore,页面回退英文名,__Event,活动动态CG,Claymore--claymore.webp,新增完成（首帧 WebP）,default,idle,1,0,255,claymore,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\claymore,U:\nikke视频\开包小游戏\卡面图3\Claymore--claymore.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+coinrushshowdown,Coin Rush Showdown,Coin Rush Showdown,页面回退英文名,__Event,活动动态CG,Coin Rush Showdown--coinrushshowdown.webp,新增完成（首帧 WebP）,default,idle,1,0,255,coinrushshowdown,fb,U:\nikke视频\codex\nikke-spine-tool\models\coinrushshowdown\fb,U:\nikke视频\开包小游戏\卡面图3\Coin Rush Showdown--coinrushshowdown.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+coinsinrush,Coins In Rush,Coins In Rush,页面回退英文名,__Event,活动动态CG,Coins In Rush--coinsinrush.webp,新增完成（首帧 WebP）,default,idle,1,0,255,coinsinrush,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\coinsinrush,U:\nikke视频\开包小游戏\卡面图3\Coins In Rush--coinsinrush.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+colorless,Colorless,Colorless,页面回退英文名,__Event,活动动态CG,Colorless--colorless.webp,新增完成（首帧 WebP）,default,idle,1,0,255,colorless,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\colorless,U:\nikke视频\开包小游戏\卡面图3\Colorless--colorless.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+darkhero,D.ARK HERO,D.ARK HERO,页面回退英文名,__Event,活动动态CG,D.ARK HERO--darkhero.webp,新增完成（首帧 WebP）,default,idle,1,0,255,darkhero,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\darkhero,U:\nikke视频\开包小游戏\卡面图3\D.ARK HERO--darkhero.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+dazzlingcupid_naga,Dazzling Cupid: Naga,Dazzling Cupid: Naga,页面回退英文名,__Event,活动动态CG,Dazzling Cupid- Naga--dazzlingcupid_naga.webp,新增完成（首帧 WebP）,default,idle,1,0,255,dazzlingcupid_naga,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\dazzlingcupid_naga,U:\nikke视频\开包小游戏\卡面图3\Dazzling Cupid- Naga--dazzlingcupid_naga.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+dazzlingcupid_tia,Dazzling Cupid: Tia,Dazzling Cupid: Tia,页面回退英文名,__Event,活动动态CG,Dazzling Cupid- Tia--dazzlingcupid_tia.webp,新增完成（首帧 WebP）,default,idle,1,0,255,dazzlingcupid_tia,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\dazzlingcupid_tia,U:\nikke视频\开包小游戏\卡面图3\Dazzling Cupid- Tia--dazzlingcupid_tia.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+dirtybackyard,Dirty Backyard,Dirty Backyard,页面回退英文名,__Event,活动动态CG,Dirty Backyard--dirtybackyard.webp,新增完成（首帧 WebP）,default,idle,1,0,255,dirtybackyard,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\dirtybackyard,U:\nikke视频\开包小游戏\卡面图3\Dirty Backyard--dirtybackyard.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+doutsider,D Outsider,D Outsider,页面回退英文名,__Event,活动动态CG,D Outsider--doutsider.webp,新增完成（首帧 WebP）,default,idle,1,0,255,doutsider,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\doutsider,U:\nikke视频\开包小游戏\卡面图3\D Outsider--doutsider.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+eba001,Boss: Storm Bringer,Boss: Storm Bringer,页面回退英文名,__z,敌方战斗单位,Boss- Storm Bringer--eba001.webp,本次未收录（敌方战斗单位）,,,,,,,,,,已列入映射表，未导出
+eba003,Boss: Gatekeeper Blue,Boss: Gatekeeper Blue,页面回退英文名,__z,敌方战斗单位,Boss- Gatekeeper Blue--eba003.webp,本次未收录（敌方战斗单位）,,,,,,,,,,已列入映射表，未导出
+eba003_green,Boss: Gatekeeper Green,Boss: Gatekeeper Green,页面回退英文名,__z,敌方战斗单位,Boss- Gatekeeper Green--eba003_green.webp,本次未收录（敌方战斗单位）,,,,,,,,,,已列入映射表，未导出
+eba003_hsta,Boss: Gatekeeper Red,Boss: Gatekeeper Red,页面回退英文名,__z,敌方战斗单位,Boss- Gatekeeper Red--eba003_hsta.webp,本次未收录（敌方战斗单位）,,,,,,,,,,已列入映射表，未导出
+ebg001,Boss: Land Eater,Boss: Land Eater,页面回退英文名,__z,敌方战斗单位,Boss- Land Eater--ebg001.webp,本次未收录（敌方战斗单位）,,,,,,,,,,已列入映射表，未导出
+ebg002,Boss: Material H,Boss: Material H,页面回退英文名,__z,敌方战斗单位,Boss- Material H--ebg002.webp,本次未收录（敌方战斗单位）,,,,,,,,,,已列入映射表，未导出
+enterheaven,Enter Heaven,Enter Heaven,页面回退英文名,__Event,活动动态CG,Enter Heaven--enterheaven.webp,新增完成（首帧 WebP）,default,idle,1,0,255,enterheaven,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\enterheaven,U:\nikke视频\开包小游戏\卡面图3\Enter Heaven--enterheaven.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+evangelion,Evangelion,Evangelion,页面回退英文名,__Event,活动动态CG,Evangelion--evangelion.webp,新增完成（首帧 WebP）,default,idle,1,0,255,evangelion,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\evangelion,U:\nikke视频\开包小游戏\卡面图3\Evangelion--evangelion.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+fatalmaid,Fatal Maid,Fatal Maid,页面回退英文名,__Event,活动动态CG,Fatal Maid--fatalmaid.webp,新增完成（首帧 WebP）,default,idle,1,0,255,fatalmaid,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\fatalmaid,U:\nikke视频\开包小游戏\卡面图3\Fatal Maid--fatalmaid.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+favorite_c030,Favorite: Poli,Favorite: Poli,页面回退英文名,A.C.P.U.,收藏动作,Favorite- Poli--favorite_c030.webp,新增完成（首帧 WebP）,default,idle,1,0,255,favorite_c030,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\favorite_c030,U:\nikke视频\开包小游戏\卡面图3\Favorite- Poli--favorite_c030.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+favorite_c032,Favorite: Miranda,Favorite: Miranda,页面回退英文名,A.C.P.U.,收藏动作,Favorite- Miranda--favorite_c032.webp,新增完成（首帧 WebP）,default,idle,1,0,255,favorite_c032,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\favorite_c032,U:\nikke视频\开包小游戏\卡面图3\Favorite- Miranda--favorite_c032.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+favorite_c072,Favorite: Diesel,Favorite: Diesel,页面回退英文名,Infinity Rail,收藏动作,Favorite- Diesel--favorite_c072.webp,新增完成（首帧 WebP）,default,idle,1,0,255,favorite_c072,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\favorite_c072,U:\nikke视频\开包小游戏\卡面图3\Favorite- Diesel--favorite_c072.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+favorite_c100,Favorite: Laplace,Favorite: Laplace,页面回退英文名,Matis,收藏动作,Favorite- Laplace--favorite_c100.webp,新增完成（首帧 WebP）,default,idle,1,0,255,favorite_c100,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\favorite_c100,U:\nikke视频\开包小游戏\卡面图3\Favorite- Laplace--favorite_c100.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+favorite_c101,Favorite: Drake,Favorite: Drake,页面回退英文名,Matis,收藏动作,Favorite- Drake--favorite_c101.webp,新增完成（首帧 WebP）,default,idle,1,0,255,favorite_c101,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\favorite_c101,U:\nikke视频\开包小游戏\卡面图3\Favorite- Drake--favorite_c101.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+favorite_c112,Favorite: Viper,Favorite: Viper,页面回退英文名,Exotic,收藏动作,Favorite- Viper--favorite_c112.webp,新增完成（首帧 WebP）,default,idle,1,0,255,favorite_c112,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\favorite_c112,U:\nikke视频\开包小游戏\卡面图3\Favorite- Viper--favorite_c112.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+favorite_c141,Favorite: Milk,Favorite: Milk,页面回退英文名,Cafe Sweety,收藏动作,Favorite- Milk--favorite_c141.webp,新增完成（首帧 WebP）,default,idle,1,0,255,favorite_c141,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\favorite_c141,U:\nikke视频\开包小游戏\卡面图3\Favorite- Milk--favorite_c141.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+favorite_c142,Favorite: Frima,Favorite: Frima,页面回退英文名,Cafe Sweety,收藏动作,Favorite- Frima--favorite_c142.webp,新增完成（首帧 WebP）,default,idle,1,0,255,favorite_c142,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\favorite_c142,U:\nikke视频\开包小游戏\卡面图3\Favorite- Frima--favorite_c142.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+favorite_c150,Favorite: Julia,Favorite: Julia,页面回退英文名,Master Hand,收藏动作,Favorite- Julia--favorite_c150.webp,新增完成（首帧 WebP）,default,idle,1,0,255,favorite_c150,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\favorite_c150,U:\nikke视频\开包小游戏\卡面图3\Favorite- Julia--favorite_c150.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+favorite_c192,Favorite: Tove,Favorite: Tove,页面回退英文名,Unlimited,收藏动作,Favorite- Tove--favorite_c192.webp,新增完成（首帧 WebP）,default,idle,1,0,255,favorite_c192,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\favorite_c192,U:\nikke视频\开包小游戏\卡面图3\Favorite- Tove--favorite_c192.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+favorite_c210,Favorite: Exia,Favorite: Exia,页面回退英文名,Protocol,收藏动作,Favorite- Exia--favorite_c210.webp,新增完成（首帧 WebP）,default,idle,1,0,255,favorite_c210,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\favorite_c210,U:\nikke视频\开包小游戏\卡面图3\Favorite- Exia--favorite_c210.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+favorite_c352,Favorite: Helm,Favorite: Helm,页面回退英文名,Aegis,收藏动作,Favorite- Helm--favorite_c352.webp,新增完成（首帧 WebP）,default,idle,1,0,255,favorite_c352,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\favorite_c352,U:\nikke视频\开包小游戏\卡面图3\Favorite- Helm--favorite_c352.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+favorite_c550,Favorite: Bay,Favorite: Bay,页面回退英文名,Rewind,收藏动作,Favorite- Bay--favorite_c550.webp,新增完成（首帧 WebP）,default,idle,1,0,255,favorite_c550,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\favorite_c550,U:\nikke视频\开包小游戏\卡面图3\Favorite- Bay--favorite_c550.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+footstepwalkrun,Footstep Walk Run,Footstep Walk Run,页面回退英文名,__Event,活动动态CG,Footstep Walk Run--footstepwalkrun.webp,新增完成（首帧 WebP）,default,idle,1,0,255,footstepwalkrun,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\footstepwalkrun,U:\nikke视频\开包小游戏\卡面图3\Footstep Walk Run--footstepwalkrun.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+forrest,For Rest,For Rest,页面回退英文名,__Event,活动动态CG,For Rest--forrest.webp,新增完成（首帧 WebP）,default,idle,1,0,255,forrest,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\forrest,U:\nikke视频\开包小游戏\卡面图3\For Rest--forrest.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+goldencoinrush,Golden Coin Rush,Golden Coin Rush,页面回退英文名,__Event,活动动态CG,Golden Coin Rush--goldencoinrush.webp,新增完成（首帧 WebP）,default,idle,1,0,255,goldencoinrush,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\goldencoinrush,U:\nikke视频\开包小游戏\卡面图3\Golden Coin Rush--goldencoinrush.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+goldenship,Golden Ship,Golden Ship,页面回退英文名,__Event,活动动态CG,Golden Ship--goldenship.webp,新增完成（首帧 WebP）,default,idle,1,0,255,goldenship,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\goldenship,U:\nikke视频\开包小游戏\卡面图3\Golden Ship--goldenship.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+goninjathief,Go! Ninja Thief,Go! Ninja Thief,页面回退英文名,__Event,活动动态CG,Go! Ninja Thief--goninjathief.webp,新增完成（首帧 WebP）,default,idle,1,0,255,goninjathief,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\goninjathief,U:\nikke视频\开包小游戏\卡面图3\Go! Ninja Thief--goninjathief.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+goodworld,Good World,Good World,页面回退英文名,__Event,活动动态CG,Good World--goodworld.webp,新增完成（首帧 WebP）,default,idle,1,0,255,goodworld,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\goodworld,U:\nikke视频\开包小游戏\卡面图3\Good World--goodworld.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+greatvillainunion,Great Villain Union,Great Villain Union,页面回退英文名,__Event,活动动态CG,Great Villain Union--greatvillainunion.webp,新增完成（首帧 WebP）,default,idle,1,0,255,greatvillainunion,fb,U:\nikke视频\codex\nikke-spine-tool\models\greatvillainunion\fb,U:\nikke视频\开包小游戏\卡面图3\Great Villain Union--greatvillainunion.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+hightechtoy,High Tech Toy,High Tech Toy,页面回退英文名,__Event,活动动态CG,High Tech Toy--hightechtoy.webp,新增完成（首帧 WebP）,default,idle,1,0,255,hightechtoy,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\hightechtoy,U:\nikke视频\开包小游戏\卡面图3\High Tech Toy--hightechtoy.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+icedragonsaga,Ice Dragon Saga,Ice Dragon Saga,页面回退英文名,__Event,活动动态CG,Ice Dragon Saga--icedragonsaga.webp,新增完成（首帧 WebP）,default,idle,1,0,255,icedragonsaga,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\icedragonsaga,U:\nikke视频\开包小游戏\卡面图3\Ice Dragon Saga--icedragonsaga.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+jinxplayer,Jinx Player,Jinx Player,页面回退英文名,__Event,活动动态CG,Jinx Player--jinxplayer.webp,新增完成（首帧 WebP）,default,idle,1,0,255,jinxplayer,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\jinxplayer,U:\nikke视频\开包小游戏\卡面图3\Jinx Player--jinxplayer.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+juveniledays,Juvenile Days,Juvenile Days,页面回退英文名,__Event,活动动态CG,Juvenile Days--juveniledays.webp,新增完成（首帧 WebP）,default,idle,1,0,255,juveniledays,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\juveniledays,U:\nikke视频\开包小游戏\卡面图3\Juvenile Days--juveniledays.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+killthelord,Kill The Lord,Kill The Lord,页面回退英文名,__Event,活动动态CG,Kill The Lord--killthelord.webp,新增完成（首帧 WebP）,default,idle,1,0,255,killthelord,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\killthelord,U:\nikke视频\开包小游戏\卡面图3\Kill The Lord--killthelord.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+lastkingdom,Last Kingdom,Last Kingdom,页面回退英文名,__Event,活动动态CG,Last Kingdom--lastkingdom.webp,新增完成（首帧 WebP）,default,idle,1,0,255,lastkingdom,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\lastkingdom,U:\nikke视频\开包小游戏\卡面图3\Last Kingdom--lastkingdom.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+liecauserecoil,Lie Cause Recoil,Lie Cause Recoil,页面回退英文名,__Event,活动动态CG,Lie Cause Recoil--liecauserecoil.webp,新增完成（首帧 WebP）,default,idle,1,0,255,liecauserecoil,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\liecauserecoil,U:\nikke视频\开包小游戏\卡面图3\Lie Cause Recoil--liecauserecoil.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+lifeagain,Life Again,Life Again,页面回退英文名,__Event,活动动态CG,Life Again--lifeagain.webp,新增完成（首帧 WebP）,default,idle,1,0,255,lifeagain,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\lifeagain,U:\nikke视频\开包小游戏\卡面图3\Life Again--lifeagain.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+lionheart,Lion Heart,Lion Heart,页面回退英文名,__Event,活动动态CG,Lion Heart--lionheart.webp,新增完成（首帧 WebP）,default,idle,1,0,255,lionheart,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\lionheart,U:\nikke视频\开包小游戏\卡面图3\Lion Heart--lionheart.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+littlewitchtrick,Little Witch Trick,Little Witch Trick,页面回退英文名,__Event,活动动态CG,Little Witch Trick--littlewitchtrick.webp,新增完成（首帧 WebP）,default,idle,1,0,255,littlewitchtrick,fb,U:\nikke视频\codex\nikke-spine-tool\models\littlewitchtrick\fb,U:\nikke视频\开包小游戏\卡面图3\Little Witch Trick--littlewitchtrick.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+lordforjustice,Lord For Justice,Lord For Justice,页面回退英文名,__Event,活动动态CG,Lord For Justice--lordforjustice.webp,新增完成（首帧 WebP）,default,idle,1,0,255,lordforjustice,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\lordforjustice,U:\nikke视频\开包小游戏\卡面图3\Lord For Justice--lordforjustice.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+ltk,License to Kill,License to Kill,页面回退英文名,__Event,活动动态CG,License to Kill--ltk.webp,新增完成（首帧 WebP）,default,idle,1,0,255,ltk,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\ltk,U:\nikke视频\开包小游戏\卡面图3\License to Kill--ltk.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+maidinvalentine,Maid in Valentine,Maid in Valentine,页面回退英文名,__Event,活动动态CG,Maid in Valentine--maidinvalentine.webp,新增完成（首帧 WebP）,default,idle,1,0,255,maidinvalentine,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\maidinvalentine,U:\nikke视频\开包小游戏\卡面图3\Maid in Valentine--maidinvalentine.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+marian,Maria-N 1,Maria-N 1,页面回退英文名,,活动动态CG,Maria-N 1--marian.webp,新增完成（首帧 WebP）,default,idle,1,0,255,marian_01,fb,U:\nikke视频\codex\nikke-spine-tool\models\marian_01\fb,U:\nikke视频\开包小游戏\卡面图3\Maria-N 1--marian.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+marian2,Maria-N 2,Maria-N 2,页面回退英文名,,活动动态CG,Maria-N 2--marian2.webp,新增完成（首帧 WebP）,default,idle,1,0,255,marian_16_3,fb,U:\nikke视频\codex\nikke-spine-tool\models\marian_16_3\fb,U:\nikke视频\开包小游戏\卡面图3\Maria-N 2--marian2.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+mba002,Boss: Nihilister,Boss: Nihilister,页面回退英文名,__z,敌方战斗单位,Boss- Nihilister--mba002.webp,本次未收录（敌方战斗单位）,,,,,,,,,,已列入映射表，未导出
+mbg001,Boss: Alteisen,Boss: Alteisen,页面回退英文名,__z,敌方战斗单位,Boss- Alteisen--mbg001.webp,本次未收录（敌方战斗单位）,,,,,,,,,,已列入映射表，未导出
+mbg002,Boss: Grave Digger,Boss: Grave Digger,页面回退英文名,__z,敌方战斗单位,Boss- Grave Digger--mbg002.webp,本次未收录（敌方战斗单位）,,,,,,,,,,已列入映射表，未导出
+mbg004,Boss: Modernia,Boss: Modernia,页面回退英文名,__z,敌方战斗单位,Boss- Modernia--mbg004.webp,本次未收录（敌方战斗单位）,,,,,,,,,,已列入映射表，未导出
+mbg004_appearance,Boss: Modernia Intro,Boss: Modernia Intro,页面回退英文名,__z,敌方战斗单位,Boss- Modernia Intro--mbg004_appearance.webp,本次未收录（敌方战斗单位）,,,,,,,,,,已列入映射表，未导出
+memoriesteller_1,Memories Teller 1,Memories Teller 1,页面回退英文名,__Event,活动动态CG,Memories Teller 1--memoriesteller_1.webp,新增完成（首帧 WebP）,default,idle,1,0,255,memoriesteller_1,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\memoriesteller_1,U:\nikke视频\开包小游戏\卡面图3\Memories Teller 1--memoriesteller_1.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+memoriesteller_2,Memories Teller 2,Memories Teller 2,页面回退英文名,__Event,活动动态CG,Memories Teller 2--memoriesteller_2.webp,新增完成（首帧 WebP）,default,idle,1,0,255,memoriesteller_2,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\memoriesteller_2,U:\nikke视频\开包小游戏\卡面图3\Memories Teller 2--memoriesteller_2.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+miraclesnow,Miracle Snow,Miracle Snow,页面回退英文名,__Event,活动动态CG,Miracle Snow--miraclesnow.webp,新增完成（首帧 WebP）,default,idle,1,0,255,miraclesnow,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\miraclesnow,U:\nikke视频\开包小游戏\卡面图3\Miracle Snow--miraclesnow.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+neverland,Neverland,Neverland,页面回退英文名,__Event,活动动态CG,Neverland--neverland.webp,新增完成（首帧 WebP）,default,idle,1,0,255,neverland,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\neverland,U:\nikke视频\开包小游戏\卡面图3\Neverland--neverland.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+newflavor,New Flavor,New Flavor,页面回退英文名,__Event,活动动态CG,New Flavor--newflavor.webp,新增完成（首帧 WebP）,default,idle,1,0,255,newflavor,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\newflavor,U:\nikke视频\开包小游戏\卡面图3\New Flavor--newflavor.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+newyearnewsword,New Year New Sword,New Year New Sword,页面回退英文名,__Event,活动动态CG,New Year New Sword--newyearnewsword.webp,新增完成（首帧 WebP）,default,idle,1,0,255,newyearnewsword,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\newyearnewsword,U:\nikke视频\开包小游戏\卡面图3\New Year New Sword--newyearnewsword.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+nocallerid,No Caller ID,No Caller ID,页面回退英文名,__Event,活动动态CG,No Caller ID--nocallerid.webp,新增完成（首帧 WebP）,default,idle,1,0,255,nocallerid,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\nocallerid,U:\nikke视频\开包小游戏\卡面图3\No Caller ID--nocallerid.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+nyanyaparadise,Nya Nya Paradise,Nya Nya Paradise,页面回退英文名,__Event,活动动态CG,Nya Nya Paradise--nyanyaparadise.webp,新增完成（首帧 WebP）,default,idle,1,0,255,nyanyaparadise,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\nyanyaparadise,U:\nikke视频\开包小游戏\卡面图3\Nya Nya Paradise--nyanyaparadise.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+oldtales,Old Tales,Old Tales,页面回退英文名,__Event,活动动态CG,Old Tales--oldtales.webp,新增完成（首帧 WebP）,default,idle,1,0,255,oldtales,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\oldtales,U:\nikke视频\开包小游戏\卡面图3\Old Tales--oldtales.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+onemoretime,One More Time,One More Time,页面回退英文名,__Event,活动动态CG,One More Time--onemoretime.webp,新增完成（首帧 WebP）,default,idle,1,0,255,onemoretime,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\onemoretime,U:\nikke视频\开包小游戏\卡面图3\One More Time--onemoretime.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+outerautomata,Outer Automata,Outer Automata,页面回退英文名,__Event,活动动态CG,Outer Automata--outerautomata.webp,新增完成（首帧 WebP）,default,idle,1,0,255,outerautomata,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\outerautomata,U:\nikke视频\开包小游戏\卡面图3\Outer Automata--outerautomata.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+overthehorizon,Over the Horizon,Over the Horizon,页面回退英文名,__Event,活动动态CG,Over the Horizon--overthehorizon.webp,新增完成（首帧 WebP）,default,idle,1,0,255,overthehorizon,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\overthehorizon,U:\nikke视频\开包小游戏\卡面图3\Over the Horizon--overthehorizon.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+perfectmaid,Perfect Maid,Perfect Maid,页面回退英文名,__Event,活动动态CG,Perfect Maid--perfectmaid.webp,新增完成（首帧 WebP）,default,idle,1,0,255,perfectmaid,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\perfectmaid,U:\nikke视频\开包小游戏\卡面图3\Perfect Maid--perfectmaid.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+phantomthief,Phantom Thief,Phantom Thief,页面回退英文名,__Event,活动动态CG,Phantom Thief--phantomthief.webp,新增完成（首帧 WebP）,default,idle,1,0,255,phantomthief,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\phantomthief,U:\nikke视频\开包小游戏\卡面图3\Phantom Thief--phantomthief.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+piratecafe,Pirate Cafe,Pirate Cafe,页面回退英文名,__Event,活动动态CG,Pirate Cafe--piratecafe.webp,新增完成（首帧 WebP）,default,idle,1,0,255,piratecafe,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\piratecafe,U:\nikke视频\开包小游戏\卡面图3\Pirate Cafe--piratecafe.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+projectmatis,Project Matis,Project Matis,页面回退英文名,__Event,活动动态CG,Project Matis--projectmatis.webp,新增完成（首帧 WebP）,default,idle,1,0,255,projectmatis,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\projectmatis,U:\nikke视频\开包小游戏\卡面图3\Project Matis--projectmatis.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+queensorder,Queen's Order,Queen's Order,页面回退英文名,__Event,活动动态CG,Queen's Order--queensorder.webp,新增完成（首帧 WebP）,default,idle,1,0,255,queensorder,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\queensorder,U:\nikke视频\开包小游戏\卡面图3\Queen's Order--queensorder.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+rebornevil,Reborn Evil,Reborn Evil,页面回退英文名,__Event,活动动态CG,Reborn Evil--rebornevil.webp,新增完成（首帧 WebP）,default,idle,1,0,255,rebornevil,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\rebornevil,U:\nikke视频\开包小游戏\卡面图3\Reborn Evil--rebornevil.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+recipeforyou,Re: Cipe For You,Re: Cipe For You,页面回退英文名,__Event,活动动态CG,Re- Cipe For You--recipeforyou.webp,新增完成（首帧 WebP）,default,idle,1,0,255,recipeforyou,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\recipeforyou,U:\nikke视频\开包小游戏\卡面图3\Re- Cipe For You--recipeforyou.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+redash1,RED ASH 1,RED ASH 1,页面回退英文名,__Event,活动动态CG,RED ASH 1--redash1.webp,新增完成（首帧 WebP）,default,idle,1,0,255,redash1,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\redash1,U:\nikke视频\开包小游戏\卡面图3\RED ASH 1--redash1.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+redash2,RED ASH 2,RED ASH 2,页面回退英文名,__Event,活动动态CG,RED ASH 2--redash2.webp,新增完成（首帧 WebP）,default,idle,1,0,255,redash2,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\redash2,U:\nikke视频\开包小游戏\卡面图3\RED ASH 2--redash2.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+romanticvalentine,Romantic Valentine,Romantic Valentine,页面回退英文名,__Event,活动动态CG,Romantic Valentine--romanticvalentine.webp,新增完成（首帧 WebP）,default,idle,1,0,255,romanticvalentine,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\romanticvalentine,U:\nikke视频\开包小游戏\卡面图3\Romantic Valentine--romanticvalentine.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+schooloflock,School Of Lock,School Of Lock,页面回退英文名,__Event,活动动态CG,School Of Lock--schooloflock.webp,新增完成（首帧 WebP）,default,idle,1,0,255,schooloflock,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\schooloflock,U:\nikke视频\开包小游戏\卡面图3\School Of Lock--schooloflock.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+seayouagain,Sea You Again,Sea You Again,页面回退英文名,__Event,活动动态CG,Sea You Again--seayouagain.webp,新增完成（首帧 WebP）,default,idle,1,0,255,seayouagain,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\seayouagain,U:\nikke视频\开包小游戏\卡面图3\Sea You Again--seayouagain.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+secondquest1,Second Quest,Second Quest,页面回退英文名,__Event,活动动态CG,Second Quest--secondquest1.webp,新增完成（首帧 WebP）,default,idle,1,0,255,secondquest1,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\secondquest1,U:\nikke视频\开包小游戏\卡面图3\Second Quest--secondquest1.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+secondquest2,Second Quest,Second Quest,页面回退英文名,__Event,活动动态CG,Second Quest--secondquest2.webp,新增完成（首帧 WebP）,default,idle,1,0,255,secondquest2,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\secondquest2,U:\nikke视频\开包小游戏\卡面图3\Second Quest--secondquest2.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+secretgarden,Secret Garden,Secret Garden,页面回退英文名,__Event,活动动态CG,Secret Garden--secretgarden.webp,新增完成（首帧 WebP）,default,idle,1,0,255,secretgarden,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\secretgarden,U:\nikke视频\开包小游戏\卡面图3\Secret Garden--secretgarden.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+sineditor,Sin Editor,Sin Editor,页面回退英文名,__Event,活动动态CG,Sin Editor--sineditor.webp,新增完成（首帧 WebP）,default,idle,1,0,255,sineditor,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\sineditor,U:\nikke视频\开包小游戏\卡面图3\Sin Editor--sineditor.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+smol_ade,Smol Ade,Smol Ade,页面回退英文名,__Chibi,Q版/小人模型,Smol Ade--smol_ade.webp,新增完成（首帧 WebP）,default,idle,1,0,255,smol_ade,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\smol_ade,U:\nikke视频\开包小游戏\卡面图3\Smol Ade--smol_ade.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+smol_anchor,Smol Anchor,Smol Anchor,页面回退英文名,__Chibi,Q版/小人模型,Smol Anchor--smol_anchor.webp,新增完成（首帧 WebP）,default,idle,1,0,255,smol_anchor,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\smol_anchor,U:\nikke视频\开包小游戏\卡面图3\Smol Anchor--smol_anchor.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+smol_anchor_pirate,Smol Anchor Pirate,Smol Anchor Pirate,页面回退英文名,__Chibi,Q版/小人模型,Smol Anchor Pirate--smol_anchor_pirate.webp,新增完成（首帧 WebP）,default,clean,1,0,255,smol_anchor_pirate,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\smol_anchor_pirate,U:\nikke视频\开包小游戏\卡面图3\Smol Anchor Pirate--smol_anchor_pirate.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+smol_anis,Smol Anis TTS,Smol Anis TTS,页面回退英文名,,Q版/小人模型,Smol Anis TTS--smol_anis.webp,新增完成（首帧 WebP）,default,pose_fail_01,1,0,255,tts_c017_02,fb,U:\nikke视频\codex\nikke-spine-tool\models\tts_c017_02\fb,U:\nikke视频\开包小游戏\卡面图3\Smol Anis TTS--smol_anis.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+smol_bolt,Smol Bolt,Smol Bolt,页面回退英文名,__Chibi,Q版/小人模型,Smol Bolt--smol_bolt.webp,新增完成（首帧 WebP）,default,idle,1,0,255,smol_bolt,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\smol_bolt,U:\nikke视频\开包小游戏\卡面图3\Smol Bolt--smol_bolt.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+smol_emilia,Smol Emilia,Smol Emilia,页面回退英文名,__Chibi,Q版/小人模型,Smol Emilia--smol_emilia.webp,新增完成（首帧 WebP）,default,clean,1,0,255,smol_emilia,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\smol_emilia,U:\nikke视频\开包小游戏\卡面图3\Smol Emilia--smol_emilia.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+smol_frima,Smol Frima,Smol Frima,页面回退英文名,__Chibi,Q版/小人模型,Smol Frima--smol_frima.webp,新增完成（首帧 WebP）,default,idle,1,0,255,smol_frima,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\smol_frima,U:\nikke视频\开包小游戏\卡面图3\Smol Frima--smol_frima.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+smol_helm,Smol Helm,Smol Helm,页面回退英文名,__Chibi,Q版/小人模型,Smol Helm--smol_helm.webp,新增完成（首帧 WebP）,default,idle,1,0,255,smol_helm,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\smol_helm,U:\nikke视频\开包小游戏\卡面图3\Smol Helm--smol_helm.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+smol_liter,Smol Liter,Smol Liter,页面回退英文名,__Chibi,Q版/小人模型,Smol Liter--smol_liter.webp,新增完成（首帧 WebP）,default,idle,1,0,255,smol_liter,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\smol_liter,U:\nikke视频\开包小游戏\卡面图3\Smol Liter--smol_liter.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+smol_marciana,Smol Marciana TTS,Smol Marciana TTS,页面回退英文名,,Q版/小人模型,Smol Marciana TTS--smol_marciana.webp,新增完成（首帧 WebP）,default,pose_fail_01,1,0,255,tts_c322,fb,U:\nikke视频\codex\nikke-spine-tool\models\tts_c322\fb,U:\nikke视频\开包小游戏\卡面图3\Smol Marciana TTS--smol_marciana.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+smol_mary,Smol Mary,Smol Mary,页面回退英文名,__Chibi,Q版/小人模型,Smol Mary--smol_mary.webp,新增完成（首帧 WebP）,default,idle,1,0,255,smol_mary,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\smol_mary,U:\nikke视频\开包小游戏\卡面图3\Smol Mary--smol_mary.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+smol_mast,Smol Mast,Smol Mast,页面回退英文名,__Chibi,Q版/小人模型,Smol Mast--smol_mast.webp,新增完成（首帧 WebP）,default,idle,1,0,255,smol_mast,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\smol_mast,U:\nikke视频\开包小游戏\卡面图3\Smol Mast--smol_mast.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+smol_mast_pirate,Smol Mast Pirate,Smol Mast Pirate,页面回退英文名,__Chibi,Q版/小人模型,Smol Mast Pirate--smol_mast_pirate.webp,新增完成（首帧 WebP）,default,clean,1,0,255,smol_mast_pirate,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\smol_mast_pirate,U:\nikke视频\开包小游戏\卡面图3\Smol Mast Pirate--smol_mast_pirate.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+smol_mint,Smol Mint TTS,Smol Mint TTS,页面回退英文名,,Q版/小人模型,Smol Mint TTS--smol_mint.webp,新增完成（首帧 WebP）,default,pose_fail_01,1,0,255,tts_c600,fb,U:\nikke视频\codex\nikke-spine-tool\models\tts_c600\fb,U:\nikke视频\开包小游戏\卡面图3\Smol Mint TTS--smol_mint.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+smol_mpriv,Smol Maid Privaty,Smol Maid Privaty,页面回退英文名,__Chibi,Q版/小人模型,Smol Maid Privaty--smol_mpriv.webp,新增完成（首帧 WebP）,default,idle,1,0,255,smol_mpriv,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\smol_mpriv,U:\nikke视频\开包小游戏\卡面图3\Smol Maid Privaty--smol_mpriv.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+smol_naga,Smol Naga TTS,Smol Naga TTS,页面回退英文名,,Q版/小人模型,Smol Naga TTS--smol_naga.webp,新增完成（首帧 WebP）,default,pose_fail_01,1,0,255,tts_c450_03,fb,U:\nikke视频\codex\nikke-spine-tool\models\tts_c450_03\fb,U:\nikke视频\开包小游戏\卡面图3\Smol Naga TTS--smol_naga.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+smol_pepper,Smol Pepper,Smol Pepper,页面回退英文名,__Chibi,Q版/小人模型,Smol Pepper--smol_pepper.webp,新增完成（首帧 WebP）,default,idle,1,0,255,smol_pepper,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\smol_pepper,U:\nikke视频\开包小游戏\卡面图3\Smol Pepper--smol_pepper.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+smol_prika,Smol Prika TTS,Smol Prika TTS,页面回退英文名,,Q版/小人模型,Smol Prika TTS--smol_prika.webp,新增完成（首帧 WebP）,default,pose_fail_01,1,0,255,tts_c601,fb,U:\nikke视频\codex\nikke-spine-tool\models\tts_c601\fb,U:\nikke视频\开包小游戏\卡面图3\Smol Prika TTS--smol_prika.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+smol_ram,Smol Ram,Smol Ram,页面回退英文名,__Chibi,Q版/小人模型,Smol Ram--smol_ram.webp,新增完成（首帧 WebP）,default,clean,1,0,255,smol_ram,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\smol_ram,U:\nikke视频\开包小游戏\卡面图3\Smol Ram--smol_ram.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+smol_rapi,Smol Rapi,Smol Rapi,页面回退英文名,__Chibi,Q版/小人模型,Smol Rapi--smol_rapi.webp,新增完成（首帧 WebP）,default,idle,1,0,255,smol_rapi,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\smol_rapi,U:\nikke视频\开包小游戏\卡面图3\Smol Rapi--smol_rapi.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+smol_rem,Smol Rem,Smol Rem,页面回退英文名,__Chibi,Q版/小人模型,Smol Rem--smol_rem.webp,新增完成（首帧 WebP）,default,clean,1,0,255,smol_rem,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\smol_rem,U:\nikke视频\开包小游戏\卡面图3\Smol Rem--smol_rem.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+smol_sin_pirate,Smol Sin Pirate,Smol Sin Pirate,页面回退英文名,__Chibi,Q版/小人模型,Smol Sin Pirate--smol_sin_pirate.webp,新增完成（首帧 WebP）,default,clean,1,0,255,smol_sin_pirate,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\smol_sin_pirate,U:\nikke视频\开包小游戏\卡面图3\Smol Sin Pirate--smol_sin_pirate.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+smol_tia,Smol Tia TTS,Smol Tia TTS,页面回退英文名,,Q版/小人模型,Smol Tia TTS--smol_tia.webp,新增完成（首帧 WebP）,default,pose_fail_01,1,0,255,tts_c451_03,fb,U:\nikke视频\codex\nikke-spine-tool\models\tts_c451_03\fb,U:\nikke视频\开包小游戏\卡面图3\Smol Tia TTS--smol_tia.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+smol_yan,Smol Yan,Smol Yan,页面回退英文名,__Chibi,Q版/小人模型,Smol Yan--smol_yan.webp,新增完成（首帧 WebP）,default,idle,1,0,255,smol_yan,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\smol_yan,U:\nikke视频\开包小游戏\卡面图3\Smol Yan--smol_yan.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+staranis,Star Anis,Star Anis,页面回退英文名,__Event,活动动态CG,Star Anis--staranis.webp,新增完成（首帧 WebP）,default,idle,1,0,255,staranis,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\staranis,U:\nikke视频\开包小游戏\卡面图3\Star Anis--staranis.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+story0001,Story 00-01,Story 00-01,页面回退英文名,__Story,剧情场景/壁纸,Story 00-01--story0001.webp,本次未收录（纯剧情场景/壁纸）,,,,,,,,,,已列入映射表，未导出
+story0001_2,Story 00-01 no filter,Story 00-01 no filter,页面回退英文名,__Story,剧情场景/壁纸,Story 00-01 no filter--story0001_2.webp,本次未收录（纯剧情场景/壁纸）,,,,,,,,,,已列入映射表，未导出
+story0002,Story 00-02,Story 00-02,页面回退英文名,__Story,剧情场景/壁纸,Story 00-02--story0002.webp,本次未收录（纯剧情场景/壁纸）,,,,,,,,,,已列入映射表，未导出
+story0002_2,Story 00-02 no filter,Story 00-02 no filter,页面回退英文名,__Story,剧情场景/壁纸,Story 00-02 no filter--story0002_2.webp,本次未收录（纯剧情场景/壁纸）,,,,,,,,,,已列入映射表，未导出
+story0003,Story 00-03,Story 00-03,页面回退英文名,__Story,剧情场景/壁纸,Story 00-03--story0003.webp,本次未收录（纯剧情场景/壁纸）,,,,,,,,,,已列入映射表，未导出
+story0201,Story 02-01,Story 02-01,页面回退英文名,__Story,剧情场景/壁纸,Story 02-01--story0201.webp,本次未收录（纯剧情场景/壁纸）,,,,,,,,,,已列入映射表，未导出
+story0401,Story 04-01,Story 04-01,页面回退英文名,__Story,剧情场景/壁纸,Story 04-01--story0401.webp,本次未收录（纯剧情场景/壁纸）,,,,,,,,,,已列入映射表，未导出
+story0401_2,Story 04-02,Story 04-02,页面回退英文名,__Story,剧情场景/壁纸,Story 04-02--story0401_2.webp,本次未收录（纯剧情场景/壁纸）,,,,,,,,,,已列入映射表，未导出
+story0401_3,Story 04-02 (CN),Story 04-02 (CN),页面回退英文名,__Story,剧情场景/壁纸,Story 04-02 (CN)--story0401_3.webp,本次未收录（纯剧情场景/壁纸）,,,,,,,,,,已列入映射表，未导出
+story0405,Story 04-05,Story 04-05,页面回退英文名,__Story,剧情场景/壁纸,Story 04-05--story0405.webp,本次未收录（纯剧情场景/壁纸）,,,,,,,,,,已列入映射表，未导出
+story0702,Story 07-02,Story 07-02,页面回退英文名,__Story,剧情场景/壁纸,Story 07-02--story0702.webp,本次未收录（纯剧情场景/壁纸）,,,,,,,,,,已列入映射表，未导出
+story1201,Story 12-01,Story 12-01,页面回退英文名,__Story,剧情场景/壁纸,Story 12-01--story1201.webp,本次未收录（纯剧情场景/壁纸）,,,,,,,,,,已列入映射表，未导出
+story1302,Story 13-02,Story 13-02,页面回退英文名,__Story,剧情场景/壁纸,Story 13-02--story1302.webp,本次未收录（纯剧情场景/壁纸）,,,,,,,,,,已列入映射表，未导出
+story1303,Story 13-03,Story 13-03,页面回退英文名,__Story,剧情场景/壁纸,Story 13-03--story1303.webp,本次未收录（纯剧情场景/壁纸）,,,,,,,,,,已列入映射表，未导出
+story1401,Story 14-01,Story 14-01,页面回退英文名,__Story,剧情场景/壁纸,Story 14-01--story1401.webp,本次未收录（纯剧情场景/壁纸）,,,,,,,,,,已列入映射表，未导出
+story1403,Story 14-03,Story 14-03,页面回退英文名,__Story,剧情场景/壁纸,Story 14-03--story1403.webp,本次未收录（纯剧情场景/壁纸）,,,,,,,,,,已列入映射表，未导出
+story1405,Story 14-05,Story 14-05,页面回退英文名,__Story,剧情场景/壁纸,Story 14-05--story1405.webp,本次未收录（纯剧情场景/壁纸）,,,,,,,,,,已列入映射表，未导出
+story1501,Story 15-01,Story 15-01,页面回退英文名,__Story,剧情场景/壁纸,Story 15-01--story1501.webp,本次未收录（纯剧情场景/壁纸）,,,,,,,,,,已列入映射表，未导出
+story1902,Story 19-01,Story 19-01,页面回退英文名,__Story,剧情场景/壁纸,Story 19-01--story1902.webp,本次未收录（纯剧情场景/壁纸）,,,,,,,,,,已列入映射表，未导出
+story2002,Story 20-01,Story 20-01,页面回退英文名,__Story,剧情场景/壁纸,Story 20-01--story2002.webp,本次未收录（纯剧情场景/壁纸）,,,,,,,,,,已列入映射表，未导出
+story2101,Story 21-01,Story 21-01,页面回退英文名,__Story,剧情场景/壁纸,Story 21-01--story2101.webp,本次未收录（纯剧情场景/壁纸）,,,,,,,,,,已列入映射表，未导出
+story2201,Story 22-01,Story 22-01,页面回退英文名,__Story,剧情场景/壁纸,Story 22-01--story2201.webp,本次未收录（纯剧情场景/壁纸）,,,,,,,,,,已列入映射表，未导出
+story2202,Story 22-02,Story 22-02,页面回退英文名,__Story,剧情场景/壁纸,Story 22-02--story2202.webp,本次未收录（纯剧情场景/壁纸）,,,,,,,,,,已列入映射表，未导出
+story2206,Story 22-06,Story 22-06,页面回退英文名,__Story,剧情场景/壁纸,Story 22-06--story2206.webp,本次未收录（纯剧情场景/壁纸）,,,,,,,,,,已列入映射表，未导出
+story2501,Story 25-01,Story 25-01,页面回退英文名,__Story,剧情场景/壁纸,Story 25-01--story2501.webp,本次未收录（纯剧情场景/壁纸）,,,,,,,,,,已列入映射表，未导出
+story2602,Story 26-02,Story 26-02,页面回退英文名,__Story,剧情场景/壁纸,Story 26-02--story2602.webp,本次未收录（纯剧情场景/壁纸）,,,,,,,,,,已列入映射表，未导出
+terminusticket,Terminus Ticket,Terminus Ticket,页面回退英文名,__Event,活动动态CG,Terminus Ticket--terminusticket.webp,新增完成（首帧 WebP）,default,idle,1,0,255,terminusticket,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\terminusticket,U:\nikke视频\开包小游戏\卡面图3\Terminus Ticket--terminusticket.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+trueflavor,True Flavor,True Flavor,页面回退英文名,__Event,活动动态CG,True Flavor--trueflavor.webp,新增完成（首帧 WebP）,default,idle,1,0,255,trueflavor,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\trueflavor,U:\nikke视频\开包小游戏\卡面图3\True Flavor--trueflavor.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+twoxtwo1,2x2 LOVE 1,2x2 LOVE 1,页面回退英文名,__Event,活动动态CG,2x2 LOVE 1--twoxtwo1.webp,新增完成（首帧 WebP）,default,idle,1,0,255,twoxtwo1,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\twoxtwo1,U:\nikke视频\开包小游戏\卡面图3\2x2 LOVE 1--twoxtwo1.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+twoxtwo2,2x2 LOVE 2,2x2 LOVE 2,页面回退英文名,__Event,活动动态CG,2x2 LOVE 2--twoxtwo2.webp,新增完成（首帧 WebP）,default,idle,1,0,255,twoxtwo2,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\twoxtwo2,U:\nikke视频\开包小游戏\卡面图3\2x2 LOVE 2--twoxtwo2.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+unbreakablesphere,Unbreakable Sphere,Unbreakable Sphere,页面回退英文名,__Event,活动动态CG,Unbreakable Sphere--unbreakablesphere.webp,新增完成（首帧 WebP）,default,idle,1,0,255,unbreakablesphere,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\unbreakablesphere,U:\nikke视频\开包小游戏\卡面图3\Unbreakable Sphere--unbreakablesphere.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+whitememory1,White Memory 1,White Memory 1,页面回退英文名,__Event,活动动态CG,White Memory 1--whitememory1.webp,新增完成（首帧 WebP）,default,idle,1,0,255,whitememory1,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\whitememory1,U:\nikke视频\开包小游戏\卡面图3\White Memory 1--whitememory1.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+whitememory2,White Memory 2,White Memory 2,页面回退英文名,__Event,活动动态CG,White Memory 2--whitememory2.webp,新增完成（首帧 WebP）,default,idle,1,0,255,whitememory2,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\whitememory2,U:\nikke视频\开包小游戏\卡面图3\White Memory 2--whitememory2.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+wisdomspring,Wisdom Spring,Wisdom Spring,页面回退英文名,__Event,活动动态CG,Wisdom Spring--wisdomspring.webp,新增完成（首帧 WebP）,default,idle,1,0,255,wisdomspring,fb,D:\DSH\Zming\_repos\Nikke-db\public\assets\l2d\wisdomspring,U:\nikke视频\开包小游戏\卡面图3\Wisdom Spring--wisdomspring.webp,默认皮肤优先；idle 动作，不存在时取首个动作；只存首帧
+c9004,Velvet,Velvet,当前JSON无此项，沿用旧目录英文名,Shade（旧版目录）,当前目录遗留角色,c9004.webp,原有文件（不在当前 Visualiser JSON）,,,,0,255,c9004,,旧版 Nikke-DB 目录,U:\nikke视频\开包小游戏\卡面图3\c9004.webp,当前 769 项 JSON 未含此 ID；不删除原文件

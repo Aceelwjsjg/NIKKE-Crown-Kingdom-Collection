@@ -1,0 +1,12 @@
+/release/
+/archive/
+/新增语音/
+/outputs/
+/验证/
+/卡牌工作台/
+/prototype/_tourC.json
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+.DS_Store
+Thumbs.db

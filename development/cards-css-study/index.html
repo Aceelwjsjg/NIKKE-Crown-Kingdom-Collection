@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#10121a" />
+    <title>NIKKE 闪箔效果预览器</title>
+    <link rel="stylesheet" href="../vendor/cards-css/browser.css" />
+    <link rel="stylesheet" href="./advanced-foils.css" />
+    <link rel="stylesheet" href="./references/pokemon-css-preview.css" />
+    <style>
+      :root {
+        color-scheme: dark;
+        font-family: "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif;
+        background: #10121a;
+        color: #f4f2f8;
+      }
+      * { box-sizing: border-box; }
+      body {
+        min-width: 320px;
+        min-height: 100vh;
+        margin: 0;
+        background:
+          radial-gradient(ellipse at 14% 0%, #272b49 0, transparent 36rem),
+          radial-gradient(ellipse at 100% 20%, #34223e 0, transparent 32rem),
+          #10121a;
+      }
+      button, input { font: inherit; }
+      main { width: min(1440px, 100%); margin: 0 auto; padding: 30px 30px 54px; }
+      .eyebrow { color: #a997d8; font: 700 11px/1.4 ui-monospace, Consolas, monospace; letter-spacing: .18em; }
+      header { margin: 0 0 22px; }
+      h1 { margin: 7px 0 8px; font-size: clamp(26px, 4vw, 40px); letter-spacing: -.035em; }
+      header p { max-width: 820px; margin: 0; color: #b9b7c5; line-height: 1.7; }
+      .layout { display: grid; grid-template-columns: minmax(280px, .78fr) minmax(420px, 1.22fr); gap: 18px; align-items: start; }
+      .panel { min-width: 0; border: 1px solid #ffffff15; border-radius: 18px; background: #191b26e8; box-shadow: 0 18px 54px #0003; }
+      .focus-panel { padding: 20px; }
+      .panel-heading { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 14px; }
+      .panel-heading h2 { margin: 0; font-size: 16px; }
+      .effect-picker { min-width: 0; max-width: 60%; padding: 6px 8px; border: 1px solid #ffffff28; border-radius: 8px; color: #eee9fa; background: #191824; }
+      .effect-picker:focus-visible { outline: 2px solid #c5adff; outline-offset: 2px; }
+      .effect-code { color: #a8a5b6; font: 12px ui-monospace, Consolas, monospace; }
+      .focus-stage { width: min(330px, 100%); margin: 0 auto; }
+      .focus-stage .holo-card { width: 100%; --card-radius: 3.6% / 2.8%; }
+      .focus-copy { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 16px 1px 0; }
+      .focus-copy h3 { margin: 0; font-size: 18px; }
+      .focus-copy p { margin: 5px 0 0; color: #b3b0be; font-size: 12px; line-height: 1.55; }
+      .tag { flex: none; padding: 5px 8px; border: 1px solid #b99bff45; border-radius: 999px; color: #d2c5f6; font-size: 11px; }
+      .hint { margin: 14px 1px 0; color: #8e8c99; font-size: 12px; line-height: 1.6; }
+      .controls { padding: 18px 20px 20px; }
+      .controls-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 12px; }
+      .controls-head h2 { margin: 0; font-size: 16px; }
+      .actions { display: flex; flex-wrap: wrap; justify-content: end; gap: 8px; }
+      .action {
+        min-height: 34px; padding: 7px 11px; border: 1px solid #ffffff20; border-radius: 9px;
+        color: #e7e3f0; background: #ffffff08; cursor: pointer;
+      }
+      .action:hover { border-color: #b69dfc88; background: #a78bfa18; }
+      .action:focus-visible, .effect-option:focus-visible, .edition-select:focus-visible { outline: 2px solid #c5adff; outline-offset: 2px; }
+      .control-groups { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+      fieldset { min-width: 0; margin: 0; padding: 12px 13px 10px; border: 1px solid #ffffff12; border-radius: 12px; }
+      legend { padding: 0 5px; color: #c8c3d3; font-size: 12px; font-weight: 700; }
+      .control { display: grid; grid-template-columns: minmax(100px, 1fr) minmax(100px, 1.2fr) 52px; align-items: center; gap: 9px; min-height: 32px; }
+      .control label { color: #b7b4c1; font-size: 11px; white-space: nowrap; }
+      .control output { color: #e3dafa; font: 11px ui-monospace, Consolas, monospace; text-align: right; }
+      input[type="range"] { width: 100%; height: 18px; accent-color: #ad91ff; cursor: pointer; }
+      .toggle-row { display: flex; align-items: center; gap: 9px; margin: 12px 0 0; color: #c2bfcb; font-size: 12px; }
+      .toggle-row input { accent-color: #ad91ff; }
+      .implementation-box { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 9px 14px; margin-top: 14px; padding: 12px; border: 1px solid #b49aff36; border-radius: 12px; background: #a78bfa0b; }
+      .implementation-box label { display: flex; align-items: center; gap: 8px; color: #ded7ed; font-size: 12px; }
+      .implementation-box input[type="checkbox"] { accent-color: #ad91ff; }
+      .implementation-box select, .edition-select { min-height: 30px; padding: 4px 8px; border: 1px solid #ffffff20; border-radius: 8px; color: #eee9fa; background: #191824; }
+      .implementation-note { grid-column: 1 / -1; margin: 0; color: #93909e; font-size: 10px; line-height: 1.55; }
+      .control-note, #status { min-height: 18px; margin: 9px 0 0; color: #8e8b99; font-size: 11px; line-height: 1.55; }
+      #status { color: #c1aaff; }
+      .gallery-panel { margin-top: 18px; padding: 18px 20px 20px; }
+      .gallery-head { display: flex; justify-content: space-between; align-items: end; gap: 16px; margin-bottom: 13px; }
+      .gallery-head h2 { margin: 0; font-size: 17px; }
+      .gallery-head p { margin: 0; color: #9e9ba9; font-size: 12px; }
+      .rarity-policy-summary { max-width: 840px; margin-top: 6px !important; color: #858290 !important; line-height: 1.5; }
+      #effects { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 12px; }
+      .effect-grid-heading { grid-column: 1 / -1; margin: 10px 0 0; padding: 7px 2px 3px; border-bottom: 1px solid #ffffff16; color: #c7b8f8; font-size: 12px; font-weight: 700; letter-spacing: .04em; }
+      .effect-item { min-width: 0; padding: 8px; border: 1px solid #ffffff13; border-radius: 12px; background: #11131b; transition: border-color .16s, background .16s, transform .16s; }
+      .effect-item:hover { transform: translateY(-2px); border-color: #a98aff80; }
+      .effect-item[data-selected="true"] { border-color: #c5adff; background: #a78bfa14; box-shadow: 0 0 0 1px #c5adff25 inset; }
+      .effect-option { display: block; width: 100%; min-width: 0; padding: 0; border: 0; color: inherit; text-align: left; background: transparent; cursor: pointer; }
+      .mini-stage { width: 100%; pointer-events: auto; }
+      .mini-stage .holo-card { width: 100%; --card-radius: 4% / 3%; }
+      .option-caption { display: flex; align-items: center; justify-content: space-between; gap: 4px; min-height: 28px; padding: 8px 1px 0; }
+      .option-name { overflow: hidden; font-size: 11px; font-weight: 700; text-overflow: ellipsis; white-space: nowrap; }
+      .game-tag { flex: none; color: #bca9ff; font-size: 9px; }
+      .option-use { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 5px; min-height: 26px; padding: 7px 1px 0; color: #aaa6b4; font-size: 10px; }
+      .option-use label { display: flex; align-items: center; gap: 5px; cursor: pointer; }
+      .option-use input { accent-color: #ad91ff; }
+      .recycle-toggle, .recycle-restore { border: 1px solid #ffffff1c; border-radius: 7px; color: #c8bfdc; background: #ffffff08; cursor: pointer; }
+      .recycle-toggle { flex: none; padding: 3px 5px; font-size: 9px; }
+      .recycle-toggle:hover, .recycle-restore:hover { border-color: #b69dfc88; color: #eee8ff; background: #a78bfa18; }
+      .recycle-area { margin-top: 18px; padding: 13px 14px; border: 1px dashed #ffffff24; border-radius: 12px; background: #0f111908; }
+      .recycle-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 10px; }
+      .recycle-head h3 { margin: 0; color: #d7ccef; font-size: 13px; }
+      .recycle-head p, .recycle-empty { margin: 4px 0 0; color: #8e8b99; font-size: 11px; line-height: 1.5; }
+      .recycle-count { flex: none; color: #a8a1b8; font: 11px ui-monospace, Consolas, monospace; }
+      .recycle-list { display: grid; gap: 7px; }
+      .recycle-list[hidden], .recycle-empty[hidden] { display: none; }
+      .recycle-item { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 8px 10px; border: 1px solid #ffffff12; border-radius: 9px; background: #ffffff05; }
+      .recycle-item-name { min-width: 0; overflow: hidden; color: #d0cbd8; font-size: 11px; text-overflow: ellipsis; white-space: nowrap; }
+      .recycle-restore { flex: none; padding: 5px 8px; font: inherit; font-size: 10px; }
+      .recycle-empty { margin: 0; }
+      .edition-select { min-height: 24px; padding: 2px 5px; font-size: 10px; }
+      .fine-print { margin: 13px 1px 0; color: #807e8b; font-size: 11px; line-height: 1.6; }
+      .compare-panel { margin-top: 18px; padding: 18px 20px 20px; border-color: #b49aff32; }
+      .compare-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: start; gap: 12px 16px; margin-bottom: 14px; }
+      .compare-title-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; }
+      .compare-head h2 { margin: 0; font-size: 17px; }
+      .compare-head p { max-width: 780px; margin: 5px 0 0; color: #a8a4b5; font-size: 12px; line-height: 1.55; }
+      .compare-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+      .action[aria-pressed="true"] { border-color: #c5adff; background: #a78bfa2b; color: #f6f1ff; }
+      .compare-groups { display: grid; gap: 14px; }
+      .compare-groups[hidden] { display: none; }
+      .compare-group { padding: 14px; border: 1px solid #ffffff16; border-radius: 14px; background: #12141e; }
+      .compare-group-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px; margin-bottom: 12px; }
+      .compare-group-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+      .compare-group-title { margin: 0; font-size: 14px; color: #efeaf8; }
+      .compare-group-desc { width: 100%; margin: 2px 0 0; color: #a4a0b2; font-size: 12px; line-height: 1.55; }
+      .compare-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(195px, 235px)); gap: 14px; align-items: start; }
+      .compare-card { padding: 10px; border: 1px solid #ffffff16; border-radius: 12px; background: #191b27; transition: border-color .16s, background .16s; }
+      .compare-card[data-selected="true"] { border-color: #c5adff; background: #a78bfa16; }
+      .compare-card[data-in-game="false"] { opacity: .68; }
+      .compare-stage { width: 100%; }
+      .compare-stage .holo-card { width: 100%; --card-radius: 3.8% / 2.9%; }
+      .compare-card-foot { margin-top: 9px; display: grid; gap: 6px; }
+      .compare-card-title { font-size: 12px; font-weight: 700; color: #f1edf9; line-height: 1.35; }
+      .compare-card-code { color: #908d9e; font: 10px ui-monospace, Consolas, monospace; word-break: break-all; }
+      .compare-card-tags { display: flex; flex-wrap: wrap; gap: 5px; }
+      .compare-badge { display: inline-flex; align-items: center; padding: 2px 7px; border: 1px solid #ffffff20; border-radius: 999px; font-size: 10px; color: #d0cbe0; background: #ffffff08; }
+      .compare-badge--approved { border-color: #5eead455; color: #99f6e4; background: #14b8a618; }
+      .compare-badge--high { border-color: #fda4af55; color: #fecdd3; background: #f43f5e18; }
+      .compare-badge--medium { border-color: #fcd34d55; color: #fde68a; background: #f59e0b18; }
+      .compare-badge--edition { border-color: #b99bff45; color: #d8ccfa; background: #a78bfa18; }
+      .compare-card-controls { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 2px; font-size: 11px; color: #ccc8da; }
+      .compare-card-controls label { display: flex; align-items: center; gap: 5px; cursor: pointer; }
+      .compare-card-controls input { accent-color: #ad91ff; }
+      .compare-mini-btn { padding: 3px 8px; border: 1px solid #ffffff22; border-radius: 7px; color: #e4def5; background: #ffffff0a; font-size: 10px; cursor: pointer; }
+      .compare-mini-btn:hover { border-color: #c5adff99; background: #a78bfa22; }
+      .compare-note { margin: 12px 1px 0; color: #8c8899; font-size: 11px; line-height: 1.55; }
+      @media (max-width: 1120px) { #effects { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+      @media (max-width: 900px) {
+        main { padding: 22px 18px 40px; }
+        .layout { grid-template-columns: minmax(260px, .9fr) minmax(350px, 1.1fr); }
+        #effects { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+        .compare-cards { grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); }
+      }
+      @media (max-width: 700px) {
+        .layout { grid-template-columns: 1fr; }
+        .focus-stage { width: min(290px, 80%); }
+        .control-groups { grid-template-columns: 1fr; }
+        #effects { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 9px; }
+        .gallery-head, .compare-head { display: block; }
+        .gallery-head p, .compare-actions { margin-top: 8px; }
+      }
+      @media (max-width: 420px) {
+        main { padding-inline: 12px; }
+        .focus-panel, .controls, .compare-panel, .gallery-panel { padding: 15px; }
+        .control { grid-template-columns: 93px minmax(75px, 1fr) 45px; gap: 6px; }
+        #effects { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        .actions { justify-content: end; }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="eyebrow">NIKKE CARD FINISH LAB</div>
+        <h1>闪箔效果预览器</h1>
+        <p>用同一张卡对比各类箔膜。选择一种效果，左右摆动卡面观察反光。</p>
+      </header>
+
+      <section class="layout" aria-label="效果预览与参数设置">
+        <article class="panel focus-panel">
+          <div class="panel-heading">
+            <h2>当前效果</h2>
+            <select class="effect-picker" id="effectPicker" aria-label="切换预览效果"></select>
+          </div>
+          <div class="focus-stage" id="focusStage"></div>
+          <div class="focus-copy">
+            <div>
+              <h3 id="focusName">平卡</h3>
+              <p id="focusDescription"></p>
+            </div>
+            <span class="tag" id="gameTag">实装候选</span>
+          </div>
+          <p class="hint"><span class="effect-code" id="focusCode">foil_flat</span></p>
+        </article>
+
+        <section class="panel controls" aria-label="当前效果参数">
+          <div class="controls-head">
+            <h2>可调参数</h2>
+            <div class="actions">
+              <button class="action" id="resetButton" type="button">重置当前效果</button>
+              <button class="action" id="saveButton" type="button">保存设置</button>
+              <button class="action" id="copyButton" type="button">复制当前参数</button>
+              <button class="action" id="exportButton" type="button">下载 JSON</button>
+              <label class="action import-action" for="importFile">导入 JSON</label>
+              <input id="importFile" type="file" accept="application/json,.json" hidden />
+            </div>
+          </div>
+          <div class="control-groups" id="controlGroups"></div>
+          <div class="implementation-box">
+            <label><input id="includeInGame" type="checkbox" /> 标记为游戏实装候选</label>
+            <label for="foilEdition">闪箔等级
+              <select id="foilEdition">
+                <option value="I">I 类</option><option value="II">II 类</option><option value="III">III 类</option>
+                <option value="IV">IV 类</option><option value="V">V 类</option>
+              </select>
+            </label>
+            <p class="implementation-note">JSON 仅保存本页的效果参数与候选标记，试玩版卡池不会因此改变。</p>
+          </div>
+          <label class="toggle-row"><input id="autoDemo" type="checkbox" /> 自动演示扫光</label>
+          <p class="control-note">参数会按效果分别调整；有花纹的材质会显示对应的密度、大小和角度等选项。点击“保存设置”可保存所有效果和当前选中项。</p>
+          <p id="status" role="status" aria-live="polite"></p>
+        </section>
+      </section>
+
+      <section class="panel compare-panel" id="comparePanel" aria-labelledby="compareTitle">
+        <div class="compare-head">
+          <div>
+            <div class="compare-title-row">
+              <h2 id="compareTitle">实装相似效果对照挑选</h2>
+              <span class="tag" id="inGameCountBadge">当前实装：0 款</span>
+            </div>
+            <p>已按代码实现整理出 7 组近义/相似款式（当前已按最新方案保留 26 款实装）。在同一组内移动鼠标会<strong>同步倾斜对照</strong>；也可点“开启同步扫光”对比反射角度，直接勾选或取消“保留实装”。</p>
+          </div>
+          <div class="compare-actions">
+            <button class="action" id="compareSweepButton" type="button" aria-pressed="false">开启同步扫光</button>
+            <button class="action" id="compareExportButton" type="button">导出当前保留方案</button>
+            <button class="action" id="compareToggleButton" type="button" aria-expanded="true">收起对照</button>
+          </div>
+        </div>
+        <div class="compare-groups" id="compareGroups"></div>
+        <p class="compare-note">代码核对备忘：柔辉全幅以柔光高光与眩光为主；绚彩满幅沿用当前已认可的效果，后续如需微调可单独指定。</p>
+      </section>
+
+      <section class="panel gallery-panel" aria-labelledby="galleryTitle">
+        <div class="gallery-head">
+          <h2 id="galleryTitle">效果样式</h2>
+          <div>
+            <p>点“移入回收区”可暂缓比较；回收区里的样式可随时恢复。</p>
+            <p class="rarity-policy-summary" id="rarityPolicySummary"></p>
+          </div>
+        </div>
+        <div id="effects"></div>
+        <section class="recycle-area" aria-labelledby="recycleTitle">
+          <div class="recycle-head">
+            <div>
+              <h3 id="recycleTitle">回收区</h3>
+              <p>暂时不参与当前比较，需要时可以恢复；主列表会保留至少一种样式。</p>
+            </div>
+            <span class="recycle-count" id="recycleCount" aria-live="polite">0 款</span>
+          </div>
+          <div class="recycle-list" id="recycledEffects" aria-live="polite" hidden></div>
+          <p class="recycle-empty" id="recycleEmpty">回收区为空。</p>
+        </section>
+        <p class="fine-print">效果用于本页视觉对照；候选标记和 JSON 设置仅供留档，不会直接改变游戏卡池。</p>
+      </section>
+    </main>
+
+    <script src="../vendor/cards-css/browser.js"></script>
+    <script src="./custom-foil-metal.js"></script>
+    <script src="./custom-foil-sweep.js"></script>
+    <script src="./custom-foil-geometric.js"></script>
+    <script src="./custom-foil-curves.js"></script>
+    <script src="./yugioh-ai-foil-reference.js"></script>
+    <script src="./foil-materials.js"></script>
+    <script src="./foil-names.js"></script>
+    <script src="../data/foil-rarity-config.js"></script>
+    <script src="./references/pokemon-css-preview.js"></script>
+    <script src="./study.js"></script>
+  </body>
+</html>

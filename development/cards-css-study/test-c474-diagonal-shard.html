@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>c474-2.webp · 斜碎·七彩 夹层闪膜测试</title>
+<link rel="stylesheet" href="../../prototype/style.css">
+<link rel="stylesheet" href="./advanced-foils.css">
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 28px 24px 48px;
+    background: #0d1118;
+    color: #e6ecf5;
+    font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+  }
+  .wrap { max-width: 1280px; margin: 0 auto; }
+  header { margin-bottom: 24px; border-bottom: 1px solid rgba(255,255,255,.1); padding-bottom: 14px; }
+  h1 { margin: 0 0 6px; font-size: 20px; }
+  p { margin: 0; font-size: 13px; color: #9aa7bc; line-height: 1.6; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(220px, 285px));
+    gap: 20px;
+    justify-content: center;
+  }
+  @media (max-width: 1080px) {
+    .grid { grid-template-columns: repeat(auto-fit, minmax(240px, 290px)); }
+  }
+  .slot { display: flex; flex-direction: column; gap: 10px; }
+  .cap { display: flex; justify-content: space-between; font-size: 12px; color: #b7c4d8; padding: 0 4px; }
+  .cap code { color: #8cd3ff; font-family: Consolas, monospace; }
+
+  /* 3-layer stack: 1. 底层斜条 (.portrait) -> 2. 中层闪膜 (.foil-material__surface) -> 3. 顶层立绘本体 (.cutout-layer) */
+  .test-card .portrait { z-index: 1; }
+  .test-card .portrait-ribbon-art { opacity: .24; }
+  .test-card .foil-material__surface {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 2 !important;
+    pointer-events: none;
+    transform: translateZ(1px);
+  }
+  /* Variant A: 标准斜碎·七彩 (foil_diagonal_shard_c) */
+  .test-card.mode-c-screen .foil-material__surface {
+    mix-blend-mode: screen;
+    opacity: .96;
+  }
+  /* 深色斜条底色阶梯测试（提高选择器优先级覆盖 .portrait-card 米白底） */
+  #grid .preview-card.portrait-card.bg-obsidian .portrait {
+    background: linear-gradient(160deg, #1b1f29 0%, #12151c 56%, #0b0d12 100%);
+  }
+  #grid .preview-card.portrait-card.bg-obsidian .portrait::before {
+    background: repeating-linear-gradient(132deg, rgba(255,255,255,.045) 0 1px, transparent 1px 22px);
+  }
+  #grid .preview-card.portrait-card.bg-obsidian .portrait-ribbon {
+    background: linear-gradient(175deg, #252b38 0%, #161a24 100%);
+  }
+  #grid .preview-card.portrait-card.bg-obsidian .portrait-ribbon-art {
+    opacity: .18; filter: saturate(.5) brightness(.75); mix-blend-mode: luminosity;
+  }
+  #grid .preview-card.portrait-card.bg-obsidian .portrait::after {
+    background: rgba(140, 178, 232, .22); opacity: .75;
+  }
+
+  #grid .preview-card.portrait-card.bg-slate .portrait {
+    background: linear-gradient(160deg, #2c3547 0%, #1e2432 56%, #141923 100%);
+  }
+  #grid .preview-card.portrait-card.bg-slate .portrait::before {
+    background: repeating-linear-gradient(132deg, rgba(255,255,255,.055) 0 1px, transparent 1px 22px);
+  }
+  #grid .preview-card.portrait-card.bg-slate .portrait-ribbon {
+    background: linear-gradient(175deg, #3a465c 0%, #242c3c 100%);
+  }
+  #grid .preview-card.portrait-card.bg-slate .portrait-ribbon-art {
+    opacity: .20; filter: saturate(.45) brightness(.85); mix-blend-mode: luminosity;
+  }
+  #grid .preview-card.portrait-card.bg-slate .portrait::after {
+    background: rgba(154, 198, 250, .26); opacity: .78;
+  }
+
+  #grid .preview-card.portrait-card.bg-midgrey .portrait {
+    background: linear-gradient(160deg, #747d8c 0%, #58606e 56%, #414854 100%);
+  }
+  #grid .preview-card.portrait-card.bg-midgrey .portrait::before {
+    background: repeating-linear-gradient(132deg, rgba(255,255,255,.06) 0 1px, transparent 1px 22px);
+  }
+  #grid .preview-card.portrait-card.bg-midgrey .portrait-ribbon {
+    background: linear-gradient(175deg, #8690a0 0%, #616a78 100%);
+  }
+  #grid .preview-card.portrait-card.bg-midgrey .portrait-ribbon-art {
+    opacity: .20; filter: saturate(.35); mix-blend-mode: multiply;
+  }
+  #grid .preview-card.portrait-card.bg-midgrey .portrait::after {
+    background: rgba(218, 230, 248, .32); opacity: .7;
+  }
+
+  /* Variant B: 原亮米白底对照 (foil_diagonal_shard_c_white) */
+  .test-card.mode-c-white .holo-card__front {
+    background: transparent !important;
+  }
+  .test-card.mode-c-white .foil-material__surface {
+    mix-blend-mode: multiply;
+    opacity: .86;
+    filter: contrast(1.16) saturate(1.32);
+  }
+  /* 顶层立绘本体：永远在闪膜之上，不透明度 100% */
+  .test-card .cutout-layer {
+    position: absolute;
+    inset: 0;
+    z-index: 4;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center bottom;
+    transform: scale(.94) translateZ(2px);
+    transform-origin: center bottom;
+    filter: drop-shadow(0 6px 12px rgba(15,24,38,.26));
+    pointer-events: none;
+  }
+  .test-card .nikke-vignette { z-index: 5; }
+  .test-card .nikke-card-overlay { z-index: 6; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>c474-2.webp ·「斜碎·七彩」夹层闪膜单独测试</h1>
+    <p>图层顺序：<b>底层</b>（米白斜纹纸底 + <code>portrait-ribbon</code> 斜条） → <b>中层</b>（<code>foil_diagonal_shard_c</code> 斜碎·七彩闪膜） → <b>顶层</b>（<code>c474-2.webp</code> 立绘本体）。鼠标移到卡面上可预览 3D 倾斜与七彩斜碎扫光。</p>
+  </header>
+
+  <div class="grid" id="grid"></div>
+</div>
+
+<script src="../../prototype/vendor/cards-css-runtime/browser.js"></script>
+<script src="./custom-foil-metal.js"></script>
+<script src="./custom-foil-geometric.js"></script>
+<script src="./custom-foil-curves.js"></script>
+<script src="./custom-foil-sweep.js"></script>
+<script src="./yugioh-ai-foil-reference.js"></script>
+<script src="./foil-materials.js"></script>
+<script>
+(() => {
+  const ART_URL = '../../archive/02-旧素材/最新版本卡面图 双版本/卡面图3/webp/c474-2.webp';
+  const variants = [
+    {
+      title: '① 深炭黑斜条底 (对比度最强)',
+      code: 'bg-obsidian + screen',
+      effect: 'foil_diagonal_shard_c',
+      modeClass: 'mode-c-screen bg-obsidian',
+      grade: 'SSR',
+      accent: '#78a8d8',
+    },
+    {
+      title: '② 暗钢蓝灰斜条底 (推荐平衡)',
+      code: 'bg-slate + screen',
+      effect: 'foil_diagonal_shard_c',
+      modeClass: 'mode-c-screen bg-slate',
+      grade: 'UR',
+      accent: '#78a8d8',
+    },
+    {
+      title: '③ 中性灰银斜条底 (折中)',
+      code: 'bg-midgrey + screen',
+      effect: 'foil_diagonal_shard_c',
+      modeClass: 'mode-c-screen bg-midgrey',
+      grade: 'SR',
+      accent: '#78a8d8',
+    },
+    {
+      title: '④ 原米白斜条底 (对照组)',
+      code: 'cream + multiply',
+      effect: 'foil_diagonal_shard_c_white',
+      modeClass: 'mode-c-white',
+      grade: 'R',
+      accent: '#78a8d8',
+    },
+  ];
+
+  const grid = document.getElementById('grid');
+  for (const v of variants) {
+    const slot = document.createElement('div');
+    slot.className = 'slot';
+    slot.innerHTML = `
+      <article class="card preview-card holo-card rarity-frame ${v.grade} portrait-card test-card ${v.modeClass}" style="--nikke-accent:${v.accent};--card-opacity:0.85;--pointer-x:50%;--pointer-y:50%;--background-x:50%;--background-y:50%;--pointer-dx:0;--pointer-dy:0;">
+        <div class="card-body">
+          <div class="card-inner">
+            <div class="nikke-face">
+              <div class="holo-card__rotator">
+                <div class="holo-card__front">
+                  <div class="portrait">
+                    <div class="portrait-ribbon" aria-hidden="true">
+                      <img class="portrait-ribbon-art" src="${ART_URL}" alt="">
+                    </div>
+                  </div>
+                  <img class="cutout-layer" src="${ART_URL}" alt="c474-2">
+                  <div class="nikke-vignette" aria-hidden="true"></div>
+                  <div class="nikke-card-overlay">
+                    <div class="nikke-hud-frame is-minimal" aria-hidden="true"><i class="corner-bl"></i><i class="corner-br"></i></div>
+                    <div class="nikke-archive is-plain"><span class="nikke-uid">UID.000474</span></div>
+                    <div class="nikke-nameplate is-plain">
+                      <div class="nikke-identity-row">
+                        <div class="nikke-name">
+                          <div class="nikke-name-en">C474-2</div>
+                          <div class="nikke-name-cn-row"><span class="nikke-name-sub">斜碎·七彩夹层测试</span></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+      <div class="cap"><span>${v.title}</span><code>${v.code}</code></div>
+    `;
+
+    const card = slot.querySelector('.test-card');
+    const attach = window.NikkeFoilMaterials?.attach;
+    if (attach) {
+      attach({ element: card, setVisual() {}, destroy() {} }, {
+        effect: v.effect,
+        seed: 47402,
+        addLabels: false,
+        visual: {
+          brightness: 1.02,
+          contrast: 1.05,
+          saturate: 1.18,
+          shineOpacity: 0.92,
+          glareOpacity: 0.28,
+          glitterSize: 20,
+          lineSpace: 3.1,
+          lineAngle: 135,
+          patternDensity: 1,
+          patternSize: 1,
+        },
+        restingLight: 0.78,
+      });
+      // Remove extra cutout element injected by foil_diagonal_shard_c_white if present, since we use our own .cutout-layer
+      const autoCutout = card.querySelector('.foil-material__cutout');
+      if (autoCutout) autoCutout.remove();
+    }
+
+    card.addEventListener('pointermove', (e) => {
+      const r = card.getBoundingClientRect();
+      const px = ((e.clientX - r.left) / r.width) * 100;
+      const py = ((e.clientY - r.top) / r.height) * 100;
+      const nx = (px / 50) - 1;
+      const ny = (py / 50) - 1;
+      card.style.setProperty('--pointer-x', `${px.toFixed(1)}%`);
+      card.style.setProperty('--pointer-y', `${py.toFixed(1)}%`);
+      card.style.setProperty('--background-x', `${px.toFixed(1)}%`);
+      card.style.setProperty('--background-y', `${py.toFixed(1)}%`);
+      card.style.setProperty('--pointer-dx', nx.toFixed(3));
+      card.style.setProperty('--pointer-dy', ny.toFixed(3));
+      card.style.setProperty('--card-mouse-x', `${(-ny * 7).toFixed(2)}deg`);
+      card.style.setProperty('--card-mouse-y', `${(nx * 9).toFixed(2)}deg`);
+      card.style.setProperty('--card-opacity', '1');
+    });
+    card.addEventListener('pointerleave', () => {
+      card.style.setProperty('--pointer-x', '50%');
+      card.style.setProperty('--pointer-y', '50%');
+      card.style.setProperty('--background-x', '50%');
+      card.style.setProperty('--background-y', '50%');
+      card.style.setProperty('--pointer-dx', '0');
+      card.style.setProperty('--pointer-dy', '0');
+      card.style.removeProperty('--card-mouse-x');
+      card.style.removeProperty('--card-mouse-y');
+      card.style.setProperty('--card-opacity', '0.85');
+    });
+
+    grid.appendChild(slot);
+  }
+})();
+</script>
+</body>
+</html>

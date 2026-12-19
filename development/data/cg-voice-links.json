@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "links": {
+    "illustration_008": {
+      "file": "voice/Party_Deploy/c222_Party_Deploy_1.ogg",
+      "sourceArtworkId": "C222_00"
+    },
+    "illustration_119": {
+      "file": "voice/Party_Deploy/c100_Party_Deploy_1.ogg",
+      "sourceArtworkId": "C100_00"
+    },
+    "c902": {
+      "file": "voice/Npc_Comm/c902_Npc_Comm_1.ogg",
+      "sourceArtworkId": "C902"
+    }
+  }
+}

@@ -1,0 +1,721 @@
+皇冠王国典藏卡 · 四块核心逻辑代码摘录
+源文件：prototype\main.js（9806 行，717 KB）＋ prototype\皇冠王国典藏卡.html（330 行）
+说明：以下逐字复制，未做改写；只省略卡面渲染、WebGL 飞行动画等无关部分，并标注原始行号。
+注意：这一版不是「权重表」驱动的历史人物池，而是 NIKKE 卡池（联想/立绘/CG 三族、五种工艺 foil），
+包型按「阵营/爆裂/属性/职业/主题」过滤，稀有度只有一条 LEVEL_100_WEIGHTS 曲线 + 若干保底条款。
+
+
+================================================================
+一、包型与基础权重
+================================================================
+
+[main.js:1062–1105] 基础权重、包尺寸、包型表
+
+const LEVEL_100_WEIGHTS=[1000,500,100,10,1];
+const NIKKE_PACK_SIZES=[1,3,5];
+const PACK_SIZE_WEIGHTS=[[76,1],[18,3],[6,5]];
+const UR_PITY_UNLOCK_LV=30;
+const UR_PITY_SOFT=150;
+const UR_PITY_CAP=220;
+const rollNikkePackSize=(rng=Math.random)=>weighted(PACK_SIZE_WEIGHTS,rng);
+const NIKKE_PACK_KEYS=['base'];
+const PACK_KINDS={base:{name:'普通包',shelf:'normal',nikkeFilter:null,themeEnding:false,isTheme:false,finalCardGuarantee:false}};
+function defineNikkePack(key,name,nikkeFilter=null,options=false){
+  const opts=typeof options==='boolean'?{themeEnding:options,isTheme:options,finalCardGuarantee:options}:(options||{});
+  const themeEnding=opts.themeEnding===true;
+  const isTheme=opts.isTheme??themeEnding;
+  const finalCardGuarantee=opts.finalCardGuarantee??(themeEnding||isTheme);
+  PACK_KINDS[key]={name,shelf:'normal',nikkeFilter,themeEnding,isTheme,finalCardGuarantee,...opts};
+  NIKKE_PACK_KEYS.push(key);
+}
+defineNikkePack('missilis','米西利斯包',{field:'corporation',code:'MISSILIS'});
+defineNikkePack('elysion','极乐净土包',{field:'corporation',code:'ELYSION'});
+defineNikkePack('tetra','泰特拉包',{field:'corporation',code:'TETRA'});
+defineNikkePack('pilgrim','朝圣者包',{field:'corporation',code:'PILGRIM'},{themeEnding:true,isTheme:true,finalCardGuarantee:true});
+defineNikkePack('b1','B1角色包',{field:'burst',code:'I'});
+defineNikkePack('b2','B2角色包',{field:'burst',code:'II'});
+defineNikkePack('b3','B3角色包',{field:'burst',code:'III'});
+for(const [code,label] of [['Fire','火'],['Water','水'],['Wind','风'],['Electronic','电'],['Iron','铁']])
+  defineNikkePack('element'+code,`${label}属性包`,{field:'element',code});
+defineNikkePack('attacker','攻击型包',{field:'role',code:'Attacker'});
+defineNikkePack('defender','防御型包',{field:'role',code:'Defender'});
+defineNikkePack('supporter','辅助型包',{field:'role',code:'Supporter'});
+defineNikkePack('other','其他包');
+defineNikkePack('bunny','兔女郎包',{field:'themeArtwork',code:'bunny'},{themeEnding:false,isTheme:true,finalCardGuarantee:true});
+defineNikkePack('swimsuit','泳装包',{field:'themeArtwork',code:'swimsuit'},{themeEnding:false,isTheme:true,finalCardGuarantee:true});
+defineNikkePack('ssr_plus','SSR+典藏包',null,{themeEnding:false,isTheme:false,finalCardGuarantee:true,ssrPlus:true,specialShopOnly:true});
+const packType=key=>String(key).split(':')[0];
+const packKind=key=>PACK_KINDS[packType(key)]??PACK_KINDS.base;
+const packCards=key=>Number(String(key).split(':')[1])||1;
+function rollCardTier(weights,rng=Math.random){
+  let remaining=rng()*weights.reduce((sum,weight)=>sum+weight,0);
+  for(let tier=0;tier<weights.length;tier++){
+    remaining-=weights[tier];
+    if(remaining<0)return tier;
+  }
+  return weights.findLastIndex(weight=>weight>0);
+}
+
+[main.js:1246–1256] 每包最后一格的保底：SSR+ 固定，5 张包按等级从 SR 保底推到 SSR
+
+function packGuaranteeInfo(packKey,startLv){
+  if(packType(packKey)==='other')return null;
+  const kind=packKind(packKey),size=packCards(packKey);
+  if(kind.ssrPlus){
+    return {slot:size-1,minimumTier:3,ssrChance:1,themed:false,ssrPlus:true};
+  }
+  const guaranteed=kind.finalCardGuarantee;
+  if(size!==5&&!guaranteed)return null;
+  const ssrChance=size===5?clamp((startLv-40)/40,0,1):0;
+  return {slot:size-1,minimumTier:ssrChance===1?3:2,ssrChance,themed:kind.themeEnding||kind.isTheme};
+}
+
+[main.js:1258–1280] 卡池权重：某档在本包里没卡时把权重折到相邻档
+
+function variantPoolWeights({poolKey},tier){
+  return packArtworkPools.get(poolKey)[tier];
+}
+
+function fitPoolWeights(weights,poolKey,minimumTier=0){
+  const options=packArtworkPools.get(poolKey);
+  for(const [tier,weight] of weights.entries()){
+    if(!weight||options[tier].length)continue;
+    // Preserve the remaining tier budgets, and keep a guaranteed draw within its floor.
+    const lower=options.findLastIndex((group,index)=>index>=minimumTier&&index<tier&&group.length);
+    const fallback=lower>=0?lower:options.findIndex((group,index)=>index>=minimumTier&&index>tier&&group.length);
+    if(fallback<0)throw new Error(`卡池没有符合保底条件的候选：${poolKey}，最低稀有度 ${minimumTier}`);
+    weights[tier]=0;
+    weights[fallback]+=weight;
+  }
+  return weights;
+}
+
+function rollVariant(options,rng){
+  const {group:{entries,total}}=weighted(options,rng);
+  const value=rng()*total;
+  return (entries.find(entry=>value<entry.limit)??entries.at(-1)).card;
+}
+
+[main.js:1543–1548] 包键合法性（尺寸只允许 1/3/5）
+
+function validPackKey(key){
+  if(typeof key!=='string')return false;
+  const [kind,cards,extra]=key.split(':');
+  return extra===undefined&&Object.hasOwn(PACK_KINDS,kind)&&String(Number(cards))===cards&&
+    NIKKE_PACK_SIZES.includes(Number(cards));
+}
+
+
+================================================================
+二、等级曲线与经验充能
+================================================================
+
+[main.js:1554–1577] 等级权重曲线（起点 30000:12500:1600:120:10，100 级为 1000:500:100:10:1）
+
+const LEVEL_START=[30000,12500,1600,120,10],LEVEL_FULL=LEVEL_100_WEIGHTS,LEVEL_REFERENCE=100,LEVEL_CELLS=10,LEVEL_CHARGE=[1,2,5,10,50];
+function originalLevelWeights(lv){
+  const k=.045,t=(1-Math.exp(-k*(lv-1)))/(1-Math.exp(-k*(LEVEL_REFERENCE-1)));
+  return LEVEL_START.map((a,i)=>a**(1-t)*LEVEL_FULL[i]**t);
+}
+function weightShares(weights){
+  const total=weights.reduce((sum,w)=>sum+w,0);
+  return weights.map(w=>w/total);
+}
+const LEVEL_REFERENCE_SHARES=weightShares(LEVEL_FULL);
+const LEVEL_NEXT_SHARES=weightShares(originalLevelWeights(LEVEL_REFERENCE+1));
+// Keep the original first step past 100, then taper toward each target.
+const HIGH_LEVEL_CURVES=[.10,.01,.001].map((target,i)=>{
+  const tier=i+2,start=LEVEL_REFERENCE_SHARES[tier],gap=target-start;
+  const rate=Math.log1p(-(LEVEL_NEXT_SHARES[tier]-start)/gap);
+  return {start,gap,rate};
+});
+function levelWeights(lv){
+  const weights=originalLevelWeights(lv),extra=lv-LEVEL_REFERENCE;
+  if(extra<=0)return weights;
+  const rare=weightShares(weights)[1];
+  const high=HIGH_LEVEL_CURVES.map(({start,gap,rate})=>start-gap*Math.expm1(rate*extra));
+  return [1-rare-high.reduce((sum,p)=>sum+p,0),rare,...high];
+}
+
+[main.js:1580–1621] 每级所需经验、初始库存、升级奖励表
+
+function levelXpRequired(lv){
+  if(lv<10)return 10;
+  if(lv<30)return 10;
+  if(lv<50)return 13;
+  if(lv<70)return 16;
+  if(lv<100)return 24;
+  if(lv<160)return 34;
+  if(lv<220)return 45;
+  return 56;
+}
+function economyStarterPacks(){
+  const packs={'base:1':10};
+  const guaranteed=Number(window.NIKKE_CARD_DATA?.initialGuaranteedPacks);
+  const threeCard=Number(window.NIKKE_CARD_DATA?.initialThreeCardPacks);
+  if(Number.isInteger(guaranteed)&&guaranteed>0)packs['base:5']=Math.min(guaranteed,20);
+  if(Number.isInteger(threeCard)&&threeCard>0)packs['base:3']=Math.min(threeCard,20);
+  return packs;
+}
+const WISHLIST_CORPS=['','ELYSION','MISSILIS','TETRA','PILGRIM'];
+function freshGameState(){
+  const packs=economyStarterPacks();
+  return {
+    foilMigrationRevision:1,starterSupply:true,starterUrSeen:false,batchStageMode:true,corpWishlist:'',
+    keys:[],favorites:[],reveal:null,draws:0,sound:true,guideSeen:false,packs,
+    chests:0,wallet:0,pity:{off:false,boost:0},pitySR:{off:false,boost:0},urPity:0,
+    currentPack:packs['base:5']?'base:5':'base:1',
+    market:null,freeMarket:null,trophy:null,level:{lv:1,charge:0,tints:[]},
+    playSeconds:0,showcase:{bgKey:'',bgStyle:'soft',cards:[],medals:[],stickers:['','','','']},commsSeen:[],dryNewArts:0,
+  };
+}
+const LEVEL_VOUCHER_REWARDS={2:18,10:20,20:25,40:30,60:35,80:40};
+const LEVEL_PACK_REWARDS={
+  5:'ssr_plus:5',
+  12:'base:5',
+  20:'elysion:5',
+  28:'missilis:5',
+  36:'tetra:5',
+  44:'bunny:5',
+  52:'swimsuit:5',
+  60:'pilgrim:5',
+  68:'ssr_plus:3',
+};
+
+[main.js:1623–1649] 升级推进与奖励发放（兑换券 + 指定包 + 宝箱）
+
+const xpFill=level=>Math.floor(level.charge*LEVEL_CELLS/levelXpRequired(level.lv));
+function stepExperience(level,tier){
+  const before=xpFill(level);
+  level.charge++;
+  if(level.charge===levelXpRequired(level.lv)){
+    level.lv++;
+    level.charge=0;
+    level.tints=[];
+    return true;
+  }
+  const after=xpFill(level);
+  for(let slot=before;slot<after;slot++)level.tints[slot]=tier;
+  return false;
+}
+// Earned experience settles immediately. The view catches up as its particles arrive.
+function gainExp(tier){
+  const level=save.level;
+  level.tints??=[];
+  for(let n=LEVEL_CHARGE[tier]??0;n>0;n--){
+    if(!stepExperience(level,tier))continue;
+    const vouchers=LEVEL_VOUCHER_REWARDS[level.lv];
+    if(vouchers)creditCurrency(vouchers);
+    const bonusPack=LEVEL_PACK_REWARDS[level.lv];
+    if(bonusPack)save.packs[bonusPack]=Math.min(Number.MAX_SAFE_INTEGER,(save.packs[bonusPack]??0)+1);
+    save.chests++;
+  }
+}
+
+
+================================================================
+三、保底与抽卡推进
+================================================================
+
+[main.js:1282–1293] 新手保底：N 的权重挪给 R / SR
+
+function pityWeights(weights){
+  if(!weights[0])return weights;
+  const total=weights.reduce((sum,weight)=>sum+weight,0),adjusted=weights.slice();
+  // Beginner boosts move weight from N to R or SR for the whole pack.
+  for(const [pity,tier] of [[save.pity,1],[save.pitySR,2]]){
+    if(!pity||pity.off||!pity.boost)continue;
+    const move=Math.min(adjusted[0],total*pity.boost);
+    adjusted[0]-=move;
+    adjusted[tier]+=move;
+  }
+  return adjusted;
+}
+
+[main.js:1295–1304] UR 软保底：30 级解锁、150 抽起算、220 抽拉满、出 UR 归零
+
+// Repeatable UR soft-pity after UR_PITY_UNLOCK_LV; resets to 0 when a UR drops.
+function urPityWeights(weights,lv,misses){
+  if(lv<UR_PITY_UNLOCK_LV||misses<UR_PITY_SOFT)return weights;
+  const total=weights.reduce((sum,weight)=>sum+weight,0),ur=weights[4],other=total-ur;
+  if(other<=0)return weights;
+  const span=UR_PITY_CAP-UR_PITY_SOFT+1;
+  const progress=Math.min(1,(misses-UR_PITY_SOFT+1)/span);
+  const move=Math.min(other,total*progress*progress),scale=(other-move)/other;
+  return weights.map((weight,tier)=>tier===4?ur+move:weight*scale);
+}
+
+[main.js:1306–1327] 抽卡时的等级/UR 计数快照与推进
+
+function packPityProgress(){
+  return {
+    lv:save.level.lv,startLv:save.level.lv,charge:save.level.charge,
+    urPity:Math.max(0,save.urPity||0),
+    hiddenBonus:typeof hiddenTrophyHighRarityMultiplier==='function'?hiddenTrophyHighRarityMultiplier():1,
+  };
+}
+
+function advancePackPity(progress,tier,canAdvanceUr=true,resetUr=true){
+  if(tier===4){
+    if(resetUr)progress.urPity=0;
+  }else if(canAdvanceUr&&progress.lv>=UR_PITY_UNLOCK_LV){
+    progress.urPity=Math.min(UR_PITY_CAP,Math.max(0,progress.urPity)+1);
+  }
+  progress.charge+=LEVEL_CHARGE[tier];
+  let required=levelXpRequired(progress.lv);
+  while(progress.charge>=required){
+    progress.charge-=required;
+    progress.lv++;
+    required=levelXpRequired(progress.lv);
+  }
+}
+
+[main.js:1329–1337] 一包结束后的新手保底开关
+
+function pityAfterPack(people){
+  const best=Math.max(...people.map(person=>person.tier));
+  for(const [field,tier,step,cap] of [['pity',1,.2,.8],['pitySR',2,.02,.5]]){
+    const pity=save[field];
+    if(!pity||pity.off)continue;
+    if(best>=tier)save[field]={off:true,boost:0};
+    else if(save.draws>=2)pity.boost=Math.min(cap,(pity.boost??0)+step);
+  }
+}
+
+[main.js:1339–1363] 每一格的权重：新手首卡 / 主题包中途换池 / 末格保底
+
+const isStarterSlot=(packKey,slot)=>packKind(packKey)===PACK_KINDS.base&&!save.draws&&!save.keys.length&&slot===0;
+
+function packSlotWeights(packKey,{lv,urPity,startLv=lv,hiddenBonus=1},slot){
+  const kind=packKind(packKey);
+  const last=slot===packCards(packKey)-1;
+  const poolKey=kind.themeEnding&&!last?'baseWithoutOther':packType(packKey);
+  const starter=isStarterSlot(packKey,slot);
+  const guarantee=last?packGuaranteeInfo(packKey,startLv):null;
+  // Foils allocate the tier budget among fixed combinations in that tier.
+  const baseWeights=starter?[1,0,0,0,0]:pityWeights(levelWeights(lv));
+  const weights=!starter&&hiddenBonus>1
+    ?[baseWeights[0],baseWeights[1],baseWeights[2]*hiddenBonus,baseWeights[3]*hiddenBonus,baseWeights[4]*hiddenBonus]
+    :baseWeights;
+  const canDropUr=variantPoolWeights({poolKey},4).length>0;
+  const adjusted=canDropUr?urPityWeights(weights,lv,urPity):weights;
+  if(guarantee){
+    const {ssrChance}=guarantee;
+    const atLeastSR=adjusted[0]+adjusted[1]+adjusted[2];
+    adjusted[0]=adjusted[1]=0;
+    adjusted[2]=atLeastSR*(1-ssrChance);
+    const upgradedTier=packArtworkPools.get(poolKey)[3].length?3:4;
+    adjusted[upgradedTier]+=atLeastSR*ssrChance;
+  }
+  return {poolKey,weights:fitPoolWeights(adjusted,poolKey,guarantee?.minimumTier)};
+}
+
+[main.js:1399–1439] drawPackCard：单格抽卡（其他包补新画、阵营心愿单、高稀有度偏向未收集画）
+
+function drawPackCard(packKey,progress,slot,rng=Math.random){
+  const state=packSlotWeights(packKey,progress,slot);
+  const tier=rollCardTier(state.weights,rng);
+  const options=variantPoolWeights(state,tier);
+  if(packType(packKey)==='other'&&rng()<.65){
+    const ownedArts=ownedArtworkIds();
+    const {group:{entries}}=weighted(options,rng);
+    const missing=entries.filter(entry=>!ownedArts.has(entry.card.artworkId));
+    if(missing.length){
+      const total=missing.reduce((sum,entry)=>sum+entry.weight,0);
+      return pickCardEntry(missing,total,false,tier,rng);
+    }
+  }
+  const wishCorp=tier>=3&&typeof save!=='undefined'&&save?.corpWishlist?save.corpWishlist:'';
+  if(wishCorp){
+    const wishOptions=[],otherOptions=[];
+    for(const [optWeight,opt] of options){
+      if(opt.isCg){otherOptions.push([optWeight,opt]);continue;}
+      const wEntries=[],oEntries=[];
+      let wTotal=0,oTotal=0;
+      for(const entry of opt.group.entries){
+        const corp=NIKKE_BY_CODE.get(entry.card.nikkeCode)?.corporation?.code||'';
+        if(corp===wishCorp){wEntries.push(entry);wTotal+=entry.weight;}
+        else{oEntries.push(entry);oTotal+=entry.weight;}
+      }
+      if(wTotal>0)wishOptions.push([optWeight*(wTotal/opt.group.total),{group:{entries:wEntries,total:wTotal}}]);
+      if(oTotal>0)otherOptions.push([optWeight*(oTotal/opt.group.total),{group:{entries:oEntries,total:oTotal}}]);
+    }
+    if(wishOptions.length){
+      const pool=rng()<.60||!otherOptions.length?wishOptions:otherOptions;
+      const {group:{entries,total}}=weighted(pool,rng);
+      return pickCardEntry(entries,total,true,tier,rng);
+    }
+  }
+  const highBias=tier===4?.75:tier===3?.50:0;
+  if(highBias>0&&typeof save!=='undefined'&&save?.keys?.length){
+    const {group:{entries,total}}=weighted(options,rng);
+    return pickCardEntry(entries,total,true,tier,rng);
+  }
+  return rollVariant(options,rng);
+}
+
+[main.js:1465–1491] packSlotOdds：把整包每一格的概率摊开（界面的概率说明用它）
+
+function packSlotOdds(packKey){
+  const odds=[],last=packCards(packKey)-1;
+  let states=[{progress:packPityProgress(),chance:1}];
+  for(let slot=0;slot<=last;slot++){
+    const totals=RARITIES.map(()=>0),next=new Map();
+    for(const {progress,chance} of states){
+      const shares=weightShares(packSlotWeights(packKey,progress,slot).weights);
+      for(const [tier,share] of shares.entries()){
+        if(!share)continue;
+        const probability=chance*share;
+        totals[tier]+=probability;
+        if(slot===last)continue;
+        const advanced={...progress};
+        const canAdvanceUr=packType(packKey)!=='other'||variantPoolWeights({poolKey:'other'},4).length>0;
+        advancePackPity(advanced,tier,canAdvanceUr);
+        const key=`${advanced.lv}:${advanced.charge}:${advanced.urPity}`;
+        // Paths with the same progress use the same weights on the next card.
+        const existing=next.get(key);
+        if(existing)existing.chance+=probability;
+        else next.set(key,{progress:advanced,chance:probability});
+      }
+    }
+    odds.push(totals);
+    states=next.values();
+  }
+  return odds;
+}
+
+[main.js:2204–2256] settlePack / settlePackBatch：真正的开包结算（抽卡、重复兑换券、经验、保底）
+
+function settlePack(now=Date.now()){
+  const pack=save.currentPack,size=packCards(pack),kind=packKind(pack),pityProgress=packPityProgress();
+  const seal=(size===5||kind.ssrPlus)?(packGuaranteeInfo(pack,pityProgress.lv)?.minimumTier??0):0;
+  const date=new Date(now);
+  const knownArts=ownedArtworkIds();
+  let gotNewArt=false;
+  const people=[];
+  const results=[];
+  for(let slot=0;slot<size;slot++){
+    const forceStarterChime=kind.ssrPlus&&slot===size-1&&!save.starterUrSeen;
+    const starterCard=forceStarterChime?starterChimeUrCard():null;
+    const card=starterCard||drawPackCard(pack,pityProgress,slot);
+    if(starterCard)save.starterUrSeen=true;
+    people.push(card);
+    if(!knownArts.has(card.artworkId)){gotNewArt=true;knownArts.add(card.artworkId);}
+    const credit=collectCard(card)?0:DUPLICATE_VOUCHERS[card.tier];
+    if(credit)creditCurrency(credit);
+    results.push([card.key,credit]);
+    const slotPoolKey=kind.themeEnding&&slot<size-1?'baseWithoutOther':packType(pack)==='ssr_plus'?'baseWithoutOther':packType(pack);
+    const canAdvanceUr=!starterCard&&variantPoolWeights({poolKey:slotPoolKey},4).length>0;
+    advancePackPity(pityProgress,card.tier,canAdvanceUr,!starterCard);
+  }
+  save.dryNewArts=gotNewArt?0:Math.min(999,(save.dryNewArts||0)+1);
+  save.urPity=pityProgress.urPity;
+  save.draws++;
+  trophyDay(date);
+  trophyOnPack(pack,people,date);
+  pityAfterPack(people);
+  for(const card of people)gainExp(card.tier);
+  save.reveal={cards:results,index:0,seal,unsealed:false};
+  if(--save.packs[pack]===0){
+    delete save.packs[pack];
+    save.currentPack=ownedPacks()[0]??'base:1';
+    limitFirstSupplyWait(now);
+  }
+  return people;
+}
+
+function settlePackBatch(count=1,now=Date.now()){
+  const pack=save.currentPack;
+  const available=save.packs[pack]??0;
+  if(packCards(pack)!==1||available<1)return null;
+  const total=Math.max(1,Math.min(5,Math.floor(count),available));
+  const allPeople=[],allResults=[];
+  for(let i=0;i<total;i++){
+    if(i>0)save.currentPack=pack;
+    const people=settlePack(now);
+    allPeople.push(...people);
+    allResults.push(...save.reveal.cards);
+  }
+  save.reveal={cards:allResults,index:0,seal:0,unsealed:false};
+  return allPeople;
+}
+
+const DUPLICATE_VOUCHERS=[1,3,8,20,50]; // 1496 行：重复卡的兑换券额度，按 N/R/SR/SSR/UR 五档
+
+
+================================================================
+四、结算、宝箱与节奏计时
+================================================================
+
+[main.js:5686–5739] finishPack：批量连开、服务器结算、封蜡/皇家舞台
+
+async function finishPack(batchCount=1){
+  if(opening||progress<1||save.reveal||!hasPack())return;
+  fastOpenMode=false;fastOpenBusy=false;fastOpenShownSsr.clear();summaryActive=false;
+  const openedPack=save.currentPack;
+  const count=batchCount>1&&packCards(openedPack)===1?Math.min(5,batchCount,save.packs[openedPack]??0):1;
+  opening=true;
+  pouch.setAttribute('aria-busy','true');
+  let people;
+  try{
+    let opened;
+    if(rankedApi){
+      const payload=count>1
+        ?{type:'open',pack:openedPack,draws:save.draws,count}
+        :{type:'open',pack:openedPack,draws:save.draws};
+      const result=await rankedPlay.action(payload);
+      opened=result?.changed;
+      if(opened&&save.reveal)people=save.reveal.cards.map(([uid])=>cardByUid.get(uid));
+    }else opened=commitSave(()=>{people=count>1?settlePackBatch(count):settlePack();});
+    if(!opened||!people){
+      recoverPackInput();
+      counters();
+      return;
+    }
+  }catch(error){
+    console.error('Pack settlement interrupted',error);
+    recoverPackInput();
+    return;
+  }
+  const settledPack=openedPack;
+  const useRoyalStage=isRoyalStageEligible(settledPack,count)&&people.length>=2;
+  if(useRoyalStage)lastStagePack={key:settledPack,batch:count};
+  for(const card of people)chargeQueue.push(chargeItem(card.tier,'pack'));
+  counters();
+  const rect=pouch.getBoundingClientRect();
+  stage.classList.add('opening');
+  pack3d.flyStart=performance.now();wakePack();
+  window.setTimeout(()=>{
+    stage.classList.remove('opening');
+    pack3d.flyStart=0;
+    opening=false;
+    pouch.removeAttribute('aria-busy');
+    try{
+      setTear(0);
+      if(useRoyalStage)startRoyalStage(false);
+      else displayPackReveal(true);
+    }
+    catch(error){
+      console.error('Card presentation interrupted',error);
+      recoverPackInput();
+    }
+  },motion.matches?45:470);
+  const bestTier=Math.min(4,Math.max(0,...people.map(card=>nikkeCardTier(card))));
+  try{burstFx(rect,bestTier);sfx('burst',bestTier);}catch(error){console.warn('Pack burst interrupted',error);}
+}
+
+[main.js:2027–2033] 宝箱掉什么包：60% 普通，36% 分类包，4% 主题包，尺寸按 76/18/6
+
+const chestCategoryPacks=NIKKE_PACK_KEYS.filter(key=>!PACK_KINDS[key].specialShopOnly&&key!=='other'&&marketGroup(key)==='category');
+const chestThemePacks=NIKKE_PACK_KEYS.filter(key=>!PACK_KINDS[key].specialShopOnly&&marketGroup(key)==='theme');
+function rewardChestPack(rng=Math.random){
+  const kind=rng();
+  const key=kind<.6?'base':pick(kind<.96?chestCategoryPacks:chestThemePacks,rng);
+  return `${key}:${rollNikkePackSize(rng)}`;
+}
+
+[main.js:2258–2265] 开箱结算：一次最多 24 个，先记账再动画
+
+function settleChest(){
+  const packs=[];
+  const rewards=Math.min(24,save.chests);
+  for(let i=0;i<rewards;i++)packs.push(rewardChestPack());
+  save.chests-=rewards;
+  for(const key of packs)save.packs[key]=Math.min(Number.MAX_SAFE_INTEGER,(save.packs[key]??0)+1);
+  return packs;
+}
+
+[main.js:7896–7916] 宝箱状态与飞行动画参数
+
+var levelChest=byId('levelChest'),chestBadge=byId('chestBadge'),chestSeen=null,chestBusy=false,chestUnlaunched=0;
+const supplyStatus=document.createElement('p');
+supplyStatus.className='supply-status';
+supplyStatus.id='supplyStatus';
+levelRow.after(supplyStatus);
+levelChest.setAttribute('aria-describedby','supplyStatus');
+function renderChest(){
+  const n=save.chests+chestUnlaunched,ready=save.chests>0;
+  const status=ready?`${tr('升级奖励')} ×${number(save.chests)}`:tr('每升一级可领取一个宝箱');
+  if(supplyStatus.textContent!==status)supplyStatus.textContent=status;
+  supplyStatus.classList.toggle('ready',ready);
+  levelChest.title=status;
+  if(n===chestSeen)return;
+  levelChest.classList.toggle('has',n>0);chestBadge.hidden=!n;chestBadge.textContent=n;
+  if(chestSeen!==null&&n>chestSeen){levelChest.classList.remove('got');void levelChest.offsetWidth;levelChest.classList.add('got');setTimeout(()=>levelChest.classList.remove('got'),620);}
+  chestSeen=n;
+}
+// the pack rises out of the chest, spins, and flies down to where it will wait; several can be in the air at once
+const chestFx={layer:null,flights:[],raf:0,queue:[],timer:0,nextAt:0};
+const CHEST_T=1250,CHEST_GAP=180;
+const chestTier=key=>packKind(key).isTheme?3:packType(key)==='base'?0:1;
+
+[main.js:8032–8052] openChest
+
+async function openChest(){
+  if(chestBusy||screen!=='home'||opening||grip||swapping||dialog.open||!levelDialog.hidden)return;
+  if(!save.chests)return;
+  const requestedAt=performance.now();
+  let packs;
+  // Grant the complete batch in one transaction. Only a few packs need to animate.
+  if(rankedApi){
+    const response=await rankedPlay.action({type:'chest',count:save.chests});
+    if(response?.changed)packs=response.result;
+  }else if(!commitSave(()=>{packs=settleChest();}))packs=null;
+  if(!packs){counters();return;}
+  const previews=packs.slice(0,3);
+  setChestLock(true);chestUnlaunched=previews.length;
+  for(const key of previews){
+    chestIncoming[key]=(chestIncoming[key]??0)+1;
+    chestFx.queue.push({key,earliest:requestedAt});
+  }
+  try{renderChest();syncCurrentPack();chestSchedule();}
+  catch(e){console.warn('Chest batch interrupted',e);cancelChestFlights();}
+}
+levelChest.addEventListener('click',openChest);
+
+[main.js:1651–1668] 节奏计时常量：货架 60 分钟、免费货架 12 分钟、免费基础包 4 分钟 / 首次 3 分钟
+
+const dayKey=(d=new Date())=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const SHELF_INTERVAL=60*60*1000;
+const shelfOf=key=>packKind(key).shelf??'normal';
+const MARKET_PACK_PRICES={basic:[7,18,42],category:[9,22,47],theme:[18,30,52]};
+const MARKET_SSR_PLUS_PACK_PRICES=[140,190,240];
+const MARKET_OTHER_PACK_PRICES=[5,14,30];
+const MARKET_CARD_PRICES=[5,10,28,60,140];
+const MARKET_REFRESH_COST=5;
+const COAT_FOIL_PRICES=[10,18,36,75,160];
+const MARKET_COLUMNS=['basic','category','category','category','theme','mixed'];
+const FREE_SHELF_INTERVAL=12*60*1000;
+const FREE_BASE_INTERVAL=4*60*1000;
+const FREE_BASE_COUNT=6;
+const FREE_BASE_FIRST_INTERVAL=3*60*1000;
+const FREE_BASE_FIRST_COUNT=6;
+const FREE_BASE_FIRST_EMPTY_WAIT=120*1000;
+const LEGACY_FREE_BASE_INTERVAL=5*60*1000;
+const FREE_GOLD_PACKS=['pilgrim:1','bunny:1','swimsuit:1'];
+const shelfSlot=now=>Math.floor(now/SHELF_INTERVAL);
+const marketUnlocked=()=>save.level.lv>=2;
+const marketOfferId=(market,index)=>`${market.hour}:${index}:${market.offers[index].seq}`;
+const marketGroup=key=>packKind(key)===PACK_KINDS.base?'basic':packKind(key).isTheme?'theme':'category';
+
+[main.js:1751–1802] 免费货架刷新、免费基础包冷却与「首次补给」
+
+function rollFreeMarketShelf(rng=Math.random){
+  const kindsByGroup={
+    basic:['base'],
+    category:NIKKE_PACK_KEYS.filter(kind=>!PACK_KINDS[kind].specialShopOnly&&kind!=='other'&&marketGroup(kind)==='category'),
+    theme:FREE_GOLD_PACKS.map(packType),
+  };
+  const offers=[];
+  const used=new Set();
+  for(let i=0;i<6;i++){
+    const group=weighted([[60,'basic'],[36,'category'],[4,'theme']],rng);
+    const kinds=kindsByGroup[group],unused=kinds.filter(kind=>!used.has(kind));
+    const kind=pick(unused.length?unused:kinds,rng);
+    offers.push(kind+':'+rollNikkePackSize(rng));
+    used.add(kind);
+  }
+  return offers;
+}
+
+function settleFreeMarketState(now=Date.now()){
+  if(!marketUnlocked())return null;
+  const slot=Math.floor(now/FREE_SHELF_INTERVAL),previous=save.freeMarket;
+  if(previous&&freeMarketShelfEndsAt(previous)>now)return previous;
+  const next={slot,offers:rollFreeMarketShelf(),claimed:[],
+    baseAt:previous?.baseAt??0,baseReadyAt:previous?.baseReadyAt??0,baseFirstCycle:previous?.baseFirstCycle===true,
+    shelfUntil:save.starterSupply===true&&!previous?now+FREE_SHELF_INTERVAL:0,
+    goldClaimLevel:previous?.goldClaimLevel??0};
+  return commitSave(()=>{save.freeMarket=next;})?next:null;
+}
+
+function freeMarketShelfEndsAt(state){
+  return state.shelfUntil||(state.slot+1)*FREE_SHELF_INTERVAL;
+}
+
+const isFirstBaseSupply=state=>save.starterSupply===true&&!state.baseAt;
+const freeMarketBaseCount=state=>isFirstBaseSupply(state)?FREE_BASE_FIRST_COUNT:FREE_BASE_COUNT;
+
+function freeMarketBaseLeft(state,now){
+  if(!state.baseAt)return 0;
+  return Math.max(0,(state.baseReadyAt||state.baseAt+LEGACY_FREE_BASE_INTERVAL)-now);
+}
+
+function freeMarketGoldNeed(state){
+  return state.goldClaimLevel+10;
+}
+
+function limitFirstSupplyWait(now){
+  const state=save.freeMarket;
+  if(!state?.baseFirstCycle||save.chests||ownedPacks().length||
+      freeMarketShelfEndsAt(state)<=now||state.claimed.length<state.offers.length||
+      save.level.lv>=freeMarketGoldNeed(state))return;
+  state.baseReadyAt=Math.min(state.baseReadyAt,now+FREE_BASE_FIRST_EMPTY_WAIT);
+}
+
+[main.js:1814–1845] 领取免费补给（基础包 / 每十级黄金包 / 货架格）
+
+function claimFreeMarketOffer(kind,expectedId,index,now=Date.now()){
+  const state=settleFreeMarketState(now);
+  if(!state)return marketUnlocked()?'storage':'stale';
+  if(freeMarketOfferId(state,kind,index)!==expectedId)return 'stale';
+  let key,count=1,firstBase=false;
+  const goldLevel=freeMarketGoldNeed(state);
+  if(kind==='base'){
+    if(freeMarketBaseLeft(state,now))return 'stale';
+    key='base:1';
+    count=freeMarketBaseCount(state);
+    firstBase=isFirstBaseSupply(state);
+  }else if(kind==='gold'){
+    if(save.level.lv<goldLevel)return 'stale';
+    key=freeMarketGoldPack(goldLevel);
+  }else if(kind==='shelf'){
+    if(!Number.isInteger(index)||!state.offers[index]||state.claimed.includes(index))return 'stale';
+    key=state.offers[index];
+  }else return 'stale';
+  const previousCount=save.packs[key]??0;
+  if(previousCount>Number.MAX_SAFE_INTEGER-count)return 'full';
+  return commitSave(()=>{
+    save.packs[key]=previousCount+count;
+    if(!save.packs[save.currentPack])save.currentPack=key;
+    if(kind==='base'){
+      state.baseAt=Math.max(1,now);
+      state.baseFirstCycle=firstBase;
+      state.baseReadyAt=state.baseAt+(firstBase?FREE_BASE_FIRST_INTERVAL:FREE_BASE_INTERVAL);
+    }
+    else if(kind==='gold')state.goldClaimLevel=goldLevel;
+    else state.claimed.push(index);
+  })?'claimed':'storage';
+}
+
+[main.js:2004–2006] 库存上限：每个包键最多 MAX_SAFE_INTEGER，超出返回 full
+
+  const offer=state.offers[index],price=marketPrice(offer);
+  if(save.wallet<price)return 'funds';
+  if(offer.type==='pack'&&(save.packs[offer.key]??0)>=Number.MAX_SAFE_INTEGER)return 'full';
+
+
+================================================================
+附：三版关键数值对照
+================================================================
+
+| 项目 | 旧原型 main.js | 动漫版 ani.linxy.dev | 王国典藏卡 prototype |
+|---|---|---|---|
+| 稀有度权重 | 1000:500:100:10:1，等级曲线 1 级 40000… | 百分比 51/30/14/4/1 → 39/30/20/8/3 | 1000:500:100:10:1，起始 30000:12500:1600:120:10 |
+| 包尺寸 | 1/3/5/10，由包键写死 | 1/3/5/10 | 1/3/5，尺寸按 76%/18%/6% 抽 |
+| 包型依据 | 国家/时代/主题/名人 | 作品/名人/时代/主题 | 阵营/爆裂/属性/职业/主题，NIKKE 卡池 |
+| 每级所需经验 | 10 格 | 恒 10 | 10→13→16→24→34→45→56（按等级段跳档） |
+| 单卡经验 | 1/2/5/10/50 | 同左 | 同左 |
+| 升级奖励 | 宝箱 +1 | 宝箱 +1 | 宝箱 +1，另加兑换券（2/10/20/40/60/80 级）与指定包（5/12/20/28/36/44/52/60/68 级） |
+| 新手保底 | R +20%/包、SR +2%/包，封顶 0.8/0.5 | 无（改硬保底） | 同旧原型（pity / pitySR 概率递增） |
+| UR 保底 | 0→500 软补偿 | 首只前 50 抽、之后 80 抽硬保底 | 30 级解锁，150 抽起软保底，220 抽必出，出 UR 归零 |
+| 末格保底 | 无 | 十连第 10 张必 SSR | 5 张包最后一格：40 级前 SR，40→80 级线性升到 SSR；SSR+ 包必 SSR |
+| 重复卡 | 只记录 | 换星辰 1/2/5/20/100 | 换兑换券 1/3/8/20/50 |
+| 货架刷新 | 15 分钟 | 5 分钟 | 60 分钟；免费货架 12 分钟 |
+| 免费基础包 | 5 分钟一次 ×5 | 2 分钟一次 ×5 | 4 分钟一次 ×6（首次 3 分钟 ×6，无包且货架领空可压到 2 分钟） |
+| 开箱 | 每级 1 箱 | 同左 | 每级 1 箱，一次最多领 24 个；掉落 60% 普通 / 36% 分类 / 4% 主题 |
+| 库存上限 | 无显式上限 | 连开 10/20/30/50，全开 500 | 每包键上限 MAX_SAFE_INTEGER（实际等于无上限） |
+| 其它 | — | 星辰商店 | 兑换券钱包、市场 6 格（末格为单卡）、刷新费 5、心愿阵营、连开 ×5 |
+
+补充：这一版的抽卡结算与「服务器排行」共用同一套 `settlePack`（rankedApi 存在时改为服务端 action），
+所以四块逻辑里所有随机点都经过 `commitSave()` 一次性提交，改数值时别只改本地分支。

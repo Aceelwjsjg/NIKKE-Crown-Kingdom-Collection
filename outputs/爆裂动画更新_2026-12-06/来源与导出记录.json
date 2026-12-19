@@ -1,0 +1,60 @@
+{
+  "c280_02": {
+    "name": "罗珊娜：纱隐牡丹",
+    "timeline_seconds": 7.3893,
+    "idle_seconds": [
+      6.283333333333333,
+      8.916666666666666
+    ],
+    "current_core_bundles_sha256": {
+      "livewallpaperprefabs_assets_livewallpaper/eventscene_c280_02_cutscene_9ab2540d300381955316591621426f46.bundle": "edc7130b2e55d7610dbe5071927f974e84d59232577344ea3d14af5338f14d65",
+      "spotskillcutscene_assets_c280_02_cut_scene_42e94a9415e7d9b39ba2d24e582c0944.bundle": "6f3801d2a7ddffda6785f904b2c1faa19aa075c06d5a0ecdda1015dcb58a0314"
+    },
+    "png_sha256": "bc2c9044372868610c8ed8eb745fa07f5c859a6e62440dc5c2362e3408926579",
+    "lossless_webp_sha256": "75460de85d2f16ef7703143628594d7d2f7f990f33cda35021eb6c26724e94c8",
+    "project_card": "U:\\nikke视频\\开包小游戏\\卡面图\\Workshop__lobby_burst_c280_02.webp",
+    "project_status": "已补入既有映射使用的文件名",
+    "notes": [
+      "missing material FX",
+      "missing material light"
+    ]
+  },
+  "c034_00": {
+    "name": "基里：眼花驯鹿",
+    "timeline_seconds": 7.9163,
+    "idle_seconds": [
+      5.683333333333334,
+      11.0
+    ],
+    "current_core_bundles_sha256": {
+      "livewallpaperprefabs_assets_livewallpaper/eventscene_c034_cutscene_aab8fb83979eedee271bbc257a4331c3.bundle": "9c7c09935d3e5dd2ef6beab48595c8aadbf145b7741474cb7492eb499117b656",
+      "spotskillcutscene_assets_c034_00_cut_scene_3db608f9ab5cc7b5219bbc5b04875f12.bundle": "ed2cd9216a387597d5212fbdec61fa15f8eccbccb510253d0074411369f7e040"
+    },
+    "png_sha256": "fc8cf2e428767a62a34adc1f33661d5088bc2adce3fe99e12b1ef9946f1e54fc",
+    "lossless_webp_sha256": "a9af16b468590cabf4a294406aa30a65bbf583c287fe40700c09f9216e5a08ed",
+    "project_card": "U:\\nikke视频\\开包小游戏\\卡面图\\Workshop__lobby_burst_c034_00.webp",
+    "project_status": "已补入既有映射使用的文件名",
+    "notes": [
+      "missing material bg"
+    ]
+  },
+  "c522_00": {
+    "name": "布蕾德：圣诞蛋糕",
+    "timeline_seconds": 7.5967,
+    "idle_seconds": [
+      6.85,
+      12.183333333333334
+    ],
+    "current_core_bundles_sha256": {
+      "livewallpaperprefabs_assets_livewallpaper/eventscene_c522_cutscene_bd907414c5d3a9dbe33ce1e706b81d40.bundle": "2c8a4e37f6dd938463534638b275f3efe1382f762301444d6aaed9352f6ac5b6",
+      "spotskillcutscene_assets_c522_00_cut_scene_5554b59449091920745e93f4e44319ba.bundle": "46470f78f62bf554229e86d7948969cda2a0f393cd6a59a1f43e71e1131f8111"
+    },
+    "png_sha256": "ed8121433204ffa8445f40e6e483c5052032ebea93c5662bcefc3d7ee694c7ae",
+    "lossless_webp_sha256": "642d314ff8e90caac4003032a512431324afb8e3dba5b5b8c59103ca5e179328",
+    "project_card": "U:\\nikke视频\\开包小游戏\\卡面图\\Workshop__lobby_burst_c522_00.webp",
+    "project_status": "已有卡面，更新版留在输出目录",
+    "notes": [
+      "missing material FX"
+    ]
+  }
+}

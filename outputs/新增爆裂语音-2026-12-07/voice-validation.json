@@ -1,0 +1,128 @@
+[
+  {
+    "key": "c013",
+    "group": "Gacha_Get",
+    "bytes": 10507,
+    "duration": 5.942208,
+    "codec": "opus",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "key": "c013",
+    "group": "Party_Deploy",
+    "bytes": 2463,
+    "duration": 1.299292,
+    "codec": "opus",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "key": "c850",
+    "group": "Gacha_Get",
+    "bytes": 9495,
+    "duration": 5.072854,
+    "codec": "opus",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "key": "c850",
+    "group": "Party_Deploy",
+    "bytes": 4631,
+    "duration": 2.133875,
+    "codec": "opus",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "key": "c850_03",
+    "group": "Gacha_Get",
+    "bytes": 8757,
+    "duration": 4.370542,
+    "codec": "opus",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "key": "c850_03",
+    "group": "Party_Deploy",
+    "bytes": 6644,
+    "duration": 3.893521,
+    "codec": "opus",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "key": "c851",
+    "group": "Gacha_Get",
+    "bytes": 6583,
+    "duration": 3.307917,
+    "codec": "opus",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "key": "c851",
+    "group": "Party_Deploy",
+    "bytes": 7895,
+    "duration": 3.75825,
+    "codec": "opus",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "key": "c852",
+    "group": "Gacha_Get",
+    "bytes": 7239,
+    "duration": 3.603313,
+    "codec": "opus",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "key": "c852",
+    "group": "Party_Deploy",
+    "bytes": 7641,
+    "duration": 4.152854,
+    "codec": "opus",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "key": "c140_03",
+    "group": "Gacha_Get",
+    "bytes": 5410,
+    "duration": 2.9065,
+    "codec": "opus",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "key": "c140_03",
+    "group": "Party_Deploy",
+    "bytes": 3524,
+    "duration": 1.774042,
+    "codec": "opus",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "key": "c511_03",
+    "group": "Gacha_Get",
+    "bytes": 20520,
+    "duration": 11.759021,
+    "codec": "opus",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "key": "c511_03",
+    "group": "Party_Deploy",
+    "bytes": 3284,
+    "duration": 1.593104,
+    "codec": "opus",
+    "sample_rate": 48000,
+    "channels": 1
+  }
+]

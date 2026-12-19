@@ -1,0 +1,708 @@
+{
+  "sourceRoot": "U:\\nikke视频\\开包小游戏1\\其他杂物（没有用户明确指示时跳过）\\语音",
+  "profile": {
+    "codec": "libopus",
+    "sampleRate": 48000,
+    "channels": 1,
+    "bitrate": "16k",
+    "application": "voip"
+  },
+  "results": [
+    {
+      "burstArtworkId": "C019_00",
+      "sourceId": "C019",
+      "group": "Gacha_Get",
+      "target": "voice/Gacha_Get/c019_Gacha_Get_1.ogg",
+      "sources": [
+        "U:\\nikke视频\\开包小游戏1\\其他杂物（没有用户明确指示时跳过）\\语音\\C019 玛丽安女王\\c019_Gacha_Get_1.wav"
+      ],
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "opus",
+            "sample_rate": "48000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "5.422521"
+        }
+      },
+      "bytes": 9813,
+      "status": "converted"
+    },
+    {
+      "burstArtworkId": "C019_00",
+      "sourceId": "C019",
+      "group": "Party_Deploy",
+      "target": "voice/Party_Deploy/c019_Party_Deploy_1.ogg",
+      "sources": [
+        "U:\\nikke视频\\开包小游戏1\\其他杂物（没有用户明确指示时跳过）\\语音\\C019 玛丽安女王\\c019_Party_Deploy_1.wav"
+      ],
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "opus",
+            "sample_rate": "48000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "1.878771"
+        }
+      },
+      "bytes": 4138,
+      "status": "converted"
+    },
+    {
+      "burstArtworkId": "C019_01",
+      "sourceId": "C019_01",
+      "group": "Gacha_Get",
+      "target": "voice/Gacha_Get/c019_01_Gacha_Get_1.ogg",
+      "sources": [
+        "U:\\nikke视频\\开包小游戏1\\其他杂物（没有用户明确指示时跳过）\\语音\\C019_01 玛丽安女王 最后的爱恋\\c019_01_Gacha_Get_1.wav"
+      ],
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "opus",
+            "sample_rate": "48000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "7.611396"
+        }
+      },
+      "bytes": 14131,
+      "status": "converted"
+    },
+    {
+      "burstArtworkId": "C019_01",
+      "sourceId": "C019_01",
+      "group": "Party_Deploy",
+      "target": "voice/Party_Deploy/c019_01_Party_Deploy_1.ogg",
+      "sources": [
+        "U:\\nikke视频\\开包小游戏1\\其他杂物（没有用户明确指示时跳过）\\语音\\C019_01 玛丽安女王 最后的爱恋\\c019_01_Party_Deploy_1.wav"
+      ],
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "opus",
+            "sample_rate": "48000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "2.196979"
+        }
+      },
+      "bytes": 4788,
+      "status": "converted"
+    },
+    {
+      "burstArtworkId": "C063_00",
+      "sourceId": "C063",
+      "group": "Gacha_Get",
+      "target": "voice/Gacha_Get/c063_Gacha_Get_1.ogg",
+      "sources": [
+        "U:\\nikke视频\\开包小游戏1\\其他杂物（没有用户明确指示时跳过）\\语音\\C063 贝洛塔：南瓜女巫\\c063_Gacha_Get_1.wav"
+      ],
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "opus",
+            "sample_rate": "48000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "6.187979"
+        }
+      },
+      "bytes": 13067,
+      "status": "converted"
+    },
+    {
+      "burstArtworkId": "C063_00",
+      "sourceId": "C063",
+      "group": "Party_Deploy",
+      "target": "voice/Party_Deploy/c063_Party_Deploy_1.ogg",
+      "sources": [
+        "U:\\nikke视频\\开包小游戏1\\其他杂物（没有用户明确指示时跳过）\\语音\\C063 贝洛塔：南瓜女巫\\c063_Party_Deploy_1.wav"
+      ],
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "opus",
+            "sample_rate": "48000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "2.384333"
+        }
+      },
+      "bytes": 5269,
+      "status": "converted"
+    },
+    {
+      "burstArtworkId": "C140_03",
+      "sourceId": "C140_03",
+      "group": "Gacha_Get",
+      "target": "voice/Gacha_Get/c140_03_Gacha_Get_1.ogg",
+      "sources": [],
+      "status": "source_missing"
+    },
+    {
+      "burstArtworkId": "C140_03",
+      "sourceId": "C140_03",
+      "group": "Party_Deploy",
+      "target": "voice/Party_Deploy/c140_03_Party_Deploy_1.ogg",
+      "sources": [],
+      "status": "source_missing"
+    },
+    {
+      "burstArtworkId": "C404_00",
+      "sourceId": "C404",
+      "group": "Gacha_Get",
+      "target": "voice/Gacha_Get/c404_Gacha_Get_1.ogg",
+      "sources": [
+        "U:\\nikke视频\\开包小游戏1\\其他杂物（没有用户明确指示时跳过）\\语音\\C404 吉尔提：神力兔女郎\\c404_Gacha_Get_1.wav"
+      ],
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "opus",
+            "sample_rate": "48000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "11.811250"
+        }
+      },
+      "bytes": 20251,
+      "status": "converted"
+    },
+    {
+      "burstArtworkId": "C404_00",
+      "sourceId": "C404",
+      "group": "Party_Deploy",
+      "target": "voice/Party_Deploy/c404_Party_Deploy_1.ogg",
+      "sources": [
+        "U:\\nikke视频\\开包小游戏1\\其他杂物（没有用户明确指示时跳过）\\语音\\C404 吉尔提：神力兔女郎\\c404_Party_Deploy_1.wav"
+      ],
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "opus",
+            "sample_rate": "48000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "2.959104"
+        }
+      },
+      "bytes": 6462,
+      "status": "converted"
+    },
+    {
+      "burstArtworkId": "C405_00",
+      "sourceId": "C405",
+      "group": "Gacha_Get",
+      "target": "voice/Gacha_Get/c405_Gacha_Get_1.ogg",
+      "sources": [
+        "U:\\nikke视频\\开包小游戏1\\其他杂物（没有用户明确指示时跳过）\\语音\\C405 森：疾速兔女郎\\c405_Gacha_Get_1.wav"
+      ],
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "opus",
+            "sample_rate": "48000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "9.679146"
+        }
+      },
+      "bytes": 18888,
+      "status": "converted"
+    },
+    {
+      "burstArtworkId": "C405_00",
+      "sourceId": "C405",
+      "group": "Party_Deploy",
+      "target": "voice/Party_Deploy/c405_Party_Deploy_1.ogg",
+      "sources": [
+        "U:\\nikke视频\\开包小游戏1\\其他杂物（没有用户明确指示时跳过）\\语音\\C405 森：疾速兔女郎\\c405_Party_Deploy_1.wav"
+      ],
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "opus",
+            "sample_rate": "48000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "3.828521"
+        }
+      },
+      "bytes": 8423,
+      "status": "converted"
+    },
+    {
+      "burstArtworkId": "C471_01",
+      "sourceId": "C471_01",
+      "group": "Gacha_Get",
+      "target": "voice/Gacha_Get/c471_01_Gacha_Get_1.ogg",
+      "sources": [
+        "U:\\nikke视频\\开包小游戏1\\其他杂物（没有用户明确指示时跳过）\\语音\\C471_01 白雪公主：重型武装\\c471_01_Gacha_Get_1.wav"
+      ],
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "opus",
+            "sample_rate": "48000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "5.914104"
+        }
+      },
+      "bytes": 9942,
+      "status": "converted"
+    },
+    {
+      "burstArtworkId": "C471_01",
+      "sourceId": "C471_01",
+      "group": "Party_Deploy",
+      "target": "voice/Party_Deploy/c471_01_Party_Deploy_1.ogg",
+      "sources": [
+        "U:\\nikke视频\\开包小游戏1\\其他杂物（没有用户明确指示时跳过）\\语音\\C471_01 白雪公主：重型武装\\c471_01_Party_Deploy_1.wav"
+      ],
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "opus",
+            "sample_rate": "48000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "1.121396"
+        }
+      },
+      "bytes": 2526,
+      "status": "converted"
+    },
+    {
+      "burstArtworkId": "C472_00",
+      "sourceId": "C472",
+      "group": "Gacha_Get",
+      "target": "voice/Gacha_Get/c472_Gacha_Get_1.ogg",
+      "sources": [
+        "U:\\nikke视频\\开包小游戏1\\其他杂物（没有用户明确指示时跳过）\\语音\\C472 红莲：神杀\\c472_Gacha_Get_1.wav"
+      ],
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "opus",
+            "sample_rate": "48000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "7.297125"
+        }
+      },
+      "bytes": 13175,
+      "status": "converted"
+    },
+    {
+      "burstArtworkId": "C472_00",
+      "sourceId": "C472",
+      "group": "Party_Deploy",
+      "target": "voice/Party_Deploy/c472_Party_Deploy_1.ogg",
+      "sources": [
+        "U:\\nikke视频\\开包小游戏1\\其他杂物（没有用户明确指示时跳过）\\语音\\C472 红莲：神杀\\c472_Party_Deploy_1.wav"
+      ],
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "opus",
+            "sample_rate": "48000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "1.852042"
+        }
+      },
+      "bytes": 4018,
+      "status": "converted"
+    },
+    {
+      "burstArtworkId": "C473_00",
+      "sourceId": "C473",
+      "group": "Gacha_Get",
+      "target": "voice/Gacha_Get/c473_Gacha_Get_1.ogg",
+      "sources": [
+        "U:\\nikke视频\\开包小游戏1\\其他杂物（没有用户明确指示时跳过）\\语音\\C473 长发公主：圣域\\c473_Gacha_Get_1.wav"
+      ],
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "opus",
+            "sample_rate": "48000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "6.928375"
+        }
+      },
+      "bytes": 13115,
+      "status": "converted"
+    },
+    {
+      "burstArtworkId": "C473_00",
+      "sourceId": "C473",
+      "group": "Party_Deploy",
+      "target": "voice/Party_Deploy/c473_Party_Deploy_1.ogg",
+      "sources": [
+        "U:\\nikke视频\\开包小游戏1\\其他杂物（没有用户明确指示时跳过）\\语音\\C473 长发公主：圣域\\c473_Party_Deploy_1.wav"
+      ],
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "opus",
+            "sample_rate": "48000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "2.267729"
+        }
+      },
+      "bytes": 4602,
+      "status": "converted"
+    },
+    {
+      "burstArtworkId": "C511_03",
+      "sourceId": "C511_03",
+      "group": "Gacha_Get",
+      "target": "voice/Gacha_Get/c511_03_Gacha_Get_1.ogg",
+      "sources": [],
+      "status": "source_missing"
+    },
+    {
+      "burstArtworkId": "C511_03",
+      "sourceId": "C511_03",
+      "group": "Party_Deploy",
+      "target": "voice/Party_Deploy/c511_03_Party_Deploy_1.ogg",
+      "sources": [],
+      "status": "source_missing"
+    },
+    {
+      "burstArtworkId": "C610_00",
+      "sourceId": "C610",
+      "group": "Gacha_Get",
+      "target": "voice/Gacha_Get/c610_Gacha_Get_1.ogg",
+      "sources": [
+        "U:\\nikke视频\\开包小游戏1\\其他杂物（没有用户明确指示时跳过）\\语音\\C610 机甲神谢芙蒂\\c610_Gacha_Get_1.wav"
+      ],
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "opus",
+            "sample_rate": "48000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "7.201021"
+        }
+      },
+      "bytes": 14654,
+      "status": "converted"
+    },
+    {
+      "burstArtworkId": "C610_00",
+      "sourceId": "C610",
+      "group": "Party_Deploy",
+      "target": "voice/Party_Deploy/c610_Party_Deploy_1.ogg",
+      "sources": [
+        "U:\\nikke视频\\开包小游戏1\\其他杂物（没有用户明确指示时跳过）\\语音\\C610 机甲神谢芙蒂\\c610_Party_Deploy_1.wav"
+      ],
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "opus",
+            "sample_rate": "48000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "5.390063"
+        }
+      },
+      "bytes": 11382,
+      "status": "converted"
+    },
+    {
+      "burstArtworkId": "C850_00",
+      "sourceId": "C850",
+      "group": "Gacha_Get",
+      "target": "voice/Gacha_Get/c850_Gacha_Get_1.ogg",
+      "sources": [],
+      "status": "source_missing"
+    },
+    {
+      "burstArtworkId": "C850_00",
+      "sourceId": "C850",
+      "group": "Party_Deploy",
+      "target": "voice/Party_Deploy/c850_Party_Deploy_1.ogg",
+      "sources": [],
+      "status": "source_missing"
+    },
+    {
+      "burstArtworkId": "C850_03",
+      "sourceId": "C850_03",
+      "group": "Gacha_Get",
+      "target": "voice/Gacha_Get/c850_03_Gacha_Get_1.ogg",
+      "sources": [],
+      "status": "source_missing"
+    },
+    {
+      "burstArtworkId": "C850_03",
+      "sourceId": "C850_03",
+      "group": "Party_Deploy",
+      "target": "voice/Party_Deploy/c850_03_Party_Deploy_1.ogg",
+      "sources": [],
+      "status": "source_missing"
+    },
+    {
+      "burstArtworkId": "C851_00",
+      "sourceId": "C851",
+      "group": "Gacha_Get",
+      "target": "voice/Gacha_Get/c851_Gacha_Get_1.ogg",
+      "sources": [],
+      "status": "source_missing"
+    },
+    {
+      "burstArtworkId": "C851_00",
+      "sourceId": "C851",
+      "group": "Party_Deploy",
+      "target": "voice/Party_Deploy/c851_Party_Deploy_1.ogg",
+      "sources": [],
+      "status": "source_missing"
+    },
+    {
+      "burstArtworkId": "C852_00",
+      "sourceId": "C852",
+      "group": "Gacha_Get",
+      "target": "voice/Gacha_Get/c852_Gacha_Get_1.ogg",
+      "sources": [],
+      "status": "source_missing"
+    },
+    {
+      "burstArtworkId": "C852_00",
+      "sourceId": "C852",
+      "group": "Party_Deploy",
+      "target": "voice/Party_Deploy/c852_Party_Deploy_1.ogg",
+      "sources": [],
+      "status": "source_missing"
+    },
+    {
+      "burstArtworkId": "C901_00",
+      "sourceId": "C901",
+      "group": "Gacha_Get",
+      "target": "voice/Gacha_Get/c901_Gacha_Get_1.ogg",
+      "sources": [
+        "U:\\nikke视频\\开包小游戏1\\其他杂物（没有用户明确指示时跳过）\\语音\\C901 舒恩\\voice\\c901_Gacha_Get_1.wav"
+      ],
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "opus",
+            "sample_rate": "48000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "11.948104"
+        }
+      },
+      "bytes": 23361,
+      "status": "converted"
+    },
+    {
+      "burstArtworkId": "C901_00",
+      "sourceId": "C901",
+      "group": "Party_Deploy",
+      "target": "voice/Party_Deploy/c901_Party_Deploy_1.ogg",
+      "sources": [
+        "U:\\nikke视频\\开包小游戏1\\其他杂物（没有用户明确指示时跳过）\\语音\\C901 舒恩\\voice\\c901_Party_Deploy_1.wav"
+      ],
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "opus",
+            "sample_rate": "48000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "4.616271"
+        }
+      },
+      "bytes": 9307,
+      "status": "converted"
+    },
+    {
+      "burstArtworkId": "C907_00",
+      "sourceId": "C907",
+      "group": "Gacha_Get",
+      "target": "voice/Gacha_Get/c907_Gacha_Get_1.ogg",
+      "sources": [
+        "U:\\nikke视频\\开包小游戏1\\其他杂物（没有用户明确指示时跳过）\\语音\\C907 谢芙蒂\\voice\\c907_Gacha_Get_1.wav"
+      ],
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "opus",
+            "sample_rate": "48000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "5.336021"
+        }
+      },
+      "bytes": 10692,
+      "status": "converted"
+    },
+    {
+      "burstArtworkId": "C907_00",
+      "sourceId": "C907",
+      "group": "Party_Deploy",
+      "target": "voice/Party_Deploy/c907_Party_Deploy_1.ogg",
+      "sources": [
+        "U:\\nikke视频\\开包小游戏1\\其他杂物（没有用户明确指示时跳过）\\语音\\C907 谢芙蒂\\voice\\c907_Party_Deploy_1.wav"
+      ],
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "opus",
+            "sample_rate": "48000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "3.616958"
+        }
+      },
+      "bytes": 7496,
+      "status": "converted"
+    },
+    {
+      "burstArtworkId": "C993_00",
+      "sourceId": "C993",
+      "group": "Gacha_Get",
+      "target": "voice/Gacha_Get/c993_Gacha_Get_1.ogg",
+      "sources": [
+        "U:\\nikke视频\\开包小游戏1\\其他杂物（没有用户明确指示时跳过）\\语音\\C993 机甲谢芙蒂\\c993_Gacha_Get_1.wav"
+      ],
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "opus",
+            "sample_rate": "48000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "2.427188"
+        }
+      },
+      "bytes": 4618,
+      "status": "converted"
+    },
+    {
+      "burstArtworkId": "C993_00",
+      "sourceId": "C993",
+      "group": "Party_Deploy",
+      "target": "voice/Party_Deploy/c993_Party_Deploy_1.ogg",
+      "sources": [
+        "U:\\nikke视频\\开包小游戏1\\其他杂物（没有用户明确指示时跳过）\\语音\\C993 机甲谢芙蒂\\c993_Party_Deploy_1.wav"
+      ],
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "opus",
+            "sample_rate": "48000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "5.708271"
+        }
+      },
+      "bytes": 10314,
+      "status": "converted"
+    }
+  ]
+}

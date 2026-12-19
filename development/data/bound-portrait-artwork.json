@@ -1,0 +1,1561 @@
+{
+  "profile": {
+    "maxDimension": 860,
+    "webpQuality": 82,
+    "paddingFraction": 0.04
+  },
+  "bindings": [
+    {
+      "burstArtworkId": "C010_00",
+      "portraitArtworkId": "PORTRAIT_C010",
+      "file": "立绘卡面处理/高清/portrait_c010.webp",
+      "width": 428,
+      "height": 860,
+      "bytes": 71884
+    },
+    {
+      "burstArtworkId": "C011_00",
+      "portraitArtworkId": "PORTRAIT_C011",
+      "file": "立绘卡面处理/高清/portrait_c011.webp",
+      "width": 439,
+      "height": 860,
+      "bytes": 57298
+    },
+    {
+      "burstArtworkId": "C012_00",
+      "portraitArtworkId": "PORTRAIT_C012",
+      "file": "立绘卡面处理/高清/portrait_c012.webp",
+      "width": 454,
+      "height": 860,
+      "bytes": 60644
+    },
+    {
+      "burstArtworkId": "C014_00",
+      "portraitArtworkId": "PORTRAIT_C014",
+      "file": "立绘卡面处理/高清/portrait_c014.webp",
+      "width": 764,
+      "height": 860,
+      "bytes": 106184
+    },
+    {
+      "burstArtworkId": "C015_00",
+      "portraitArtworkId": "PORTRAIT_C015",
+      "file": "立绘卡面处理/高清/portrait_c015.webp",
+      "width": 538,
+      "height": 860,
+      "bytes": 76480
+    },
+    {
+      "burstArtworkId": "C016_00",
+      "portraitArtworkId": "PORTRAIT_C016",
+      "file": "立绘卡面处理/高清/portrait_c016.webp",
+      "width": 538,
+      "height": 860,
+      "bytes": 79458
+    },
+    {
+      "burstArtworkId": "C016_01",
+      "portraitArtworkId": "PORTRAIT_C016_01",
+      "file": "立绘卡面处理/高清/portrait_c016_01.webp",
+      "width": 332,
+      "height": 860,
+      "bytes": 55266
+    },
+    {
+      "burstArtworkId": "C016_02",
+      "portraitArtworkId": "PORTRAIT_C016_02",
+      "file": "立绘卡面处理/高清/portrait_c016_02.webp",
+      "width": 461,
+      "height": 860,
+      "bytes": 55618
+    },
+    {
+      "burstArtworkId": "C017_00",
+      "portraitArtworkId": "PORTRAIT_C017",
+      "file": "立绘卡面处理/高清/portrait_c017.webp",
+      "width": 353,
+      "height": 860,
+      "bytes": 65940
+    },
+    {
+      "burstArtworkId": "C017_01",
+      "portraitArtworkId": "PORTRAIT_C017_01",
+      "file": "立绘卡面处理/高清/portrait_c017_01.webp",
+      "width": 578,
+      "height": 860,
+      "bytes": 148640
+    },
+    {
+      "burstArtworkId": "C018_00",
+      "portraitArtworkId": "PORTRAIT_C018",
+      "file": "立绘卡面处理/高清/portrait_c018.webp",
+      "width": 639,
+      "height": 860,
+      "bytes": 79004
+    },
+    {
+      "burstArtworkId": "C022_00",
+      "portraitArtworkId": "PORTRAIT_C022",
+      "file": "立绘卡面处理/高清/portrait_c022.webp",
+      "width": 336,
+      "height": 860,
+      "bytes": 52446
+    },
+    {
+      "burstArtworkId": "C023_00",
+      "portraitArtworkId": "PORTRAIT_C023",
+      "file": "立绘卡面处理/高清/portrait_c023.webp",
+      "width": 756,
+      "height": 860,
+      "bytes": 105308
+    },
+    {
+      "burstArtworkId": "C030_00",
+      "portraitArtworkId": "PORTRAIT_C030",
+      "file": "立绘卡面处理/高清/portrait_c030.webp",
+      "width": 675,
+      "height": 860,
+      "bytes": 74456
+    },
+    {
+      "burstArtworkId": "C032_00",
+      "portraitArtworkId": "PORTRAIT_C032",
+      "file": "立绘卡面处理/高清/portrait_c032.webp",
+      "width": 460,
+      "height": 860,
+      "bytes": 83128
+    },
+    {
+      "burstArtworkId": "C033_00",
+      "portraitArtworkId": "PORTRAIT_C033",
+      "file": "立绘卡面处理/高清/portrait_c033.webp",
+      "width": 574,
+      "height": 860,
+      "bytes": 84926
+    },
+    {
+      "burstArtworkId": "C034_00",
+      "portraitArtworkId": "PORTRAIT_C034",
+      "file": "立绘卡面处理/高清/portrait_c034.webp",
+      "width": 544,
+      "height": 860,
+      "bytes": 72922
+    },
+    {
+      "burstArtworkId": "C040_00",
+      "portraitArtworkId": "PORTRAIT_C040",
+      "file": "立绘卡面处理/高清/portrait_c040.webp",
+      "width": 645,
+      "height": 860,
+      "bytes": 66958
+    },
+    {
+      "burstArtworkId": "C041_00",
+      "portraitArtworkId": "PORTRAIT_C041",
+      "file": "立绘卡面处理/高清/portrait_c041.webp",
+      "width": 497,
+      "height": 860,
+      "bytes": 79944
+    },
+    {
+      "burstArtworkId": "C043_00",
+      "portraitArtworkId": "PORTRAIT_C043",
+      "file": "立绘卡面处理/高清/portrait_c043.webp",
+      "width": 431,
+      "height": 860,
+      "bytes": 56512
+    },
+    {
+      "burstArtworkId": "C043_02",
+      "portraitArtworkId": "PORTRAIT_C043_02",
+      "file": "立绘卡面处理/高清/portrait_c043_02.webp",
+      "width": 414,
+      "height": 860,
+      "bytes": 58568
+    },
+    {
+      "burstArtworkId": "C062_00",
+      "portraitArtworkId": "PORTRAIT_C062",
+      "file": "立绘卡面处理/高清/portrait_c062.webp",
+      "width": 448,
+      "height": 860,
+      "bytes": 66948
+    },
+    {
+      "burstArtworkId": "C070_00",
+      "portraitArtworkId": "PORTRAIT_C070",
+      "file": "立绘卡面处理/高清/portrait_c070.webp",
+      "width": 784,
+      "height": 860,
+      "bytes": 87648
+    },
+    {
+      "burstArtworkId": "C071_00",
+      "portraitArtworkId": "PORTRAIT_C071",
+      "file": "立绘卡面处理/高清/portrait_c071.webp",
+      "width": 591,
+      "height": 860,
+      "bytes": 73472
+    },
+    {
+      "burstArtworkId": "C072_00",
+      "portraitArtworkId": "PORTRAIT_C072",
+      "file": "立绘卡面处理/高清/portrait_c072.webp",
+      "width": 583,
+      "height": 860,
+      "bytes": 67994
+    },
+    {
+      "burstArtworkId": "C073_00",
+      "portraitArtworkId": "PORTRAIT_C073",
+      "file": "立绘卡面处理/高清/portrait_c073.webp",
+      "width": 501,
+      "height": 860,
+      "bytes": 79946
+    },
+    {
+      "burstArtworkId": "C074_00",
+      "portraitArtworkId": "PORTRAIT_C074",
+      "file": "立绘卡面处理/高清/portrait_c074.webp",
+      "width": 579,
+      "height": 860,
+      "bytes": 82486
+    },
+    {
+      "burstArtworkId": "C075_00",
+      "portraitArtworkId": "PORTRAIT_C075",
+      "file": "立绘卡面处理/高清/portrait_c075.webp",
+      "width": 397,
+      "height": 860,
+      "bytes": 58372
+    },
+    {
+      "burstArtworkId": "C080_00",
+      "portraitArtworkId": "PORTRAIT_C080",
+      "file": "立绘卡面处理/高清/portrait_c080.webp",
+      "width": 433,
+      "height": 860,
+      "bytes": 67378
+    },
+    {
+      "burstArtworkId": "C082_00",
+      "portraitArtworkId": "PORTRAIT_C082",
+      "file": "立绘卡面处理/高清/portrait_c082.webp",
+      "width": 489,
+      "height": 860,
+      "bytes": 101396
+    },
+    {
+      "burstArtworkId": "C090_00",
+      "portraitArtworkId": "PORTRAIT_C090",
+      "file": "立绘卡面处理/高清/portrait_c090.webp",
+      "width": 358,
+      "height": 860,
+      "bytes": 43740
+    },
+    {
+      "burstArtworkId": "C091_00",
+      "portraitArtworkId": "PORTRAIT_C091",
+      "file": "立绘卡面处理/高清/portrait_c091.webp",
+      "width": 453,
+      "height": 860,
+      "bytes": 46216
+    },
+    {
+      "burstArtworkId": "C092_00",
+      "portraitArtworkId": "PORTRAIT_C092",
+      "file": "立绘卡面处理/高清/portrait_c092.webp",
+      "width": 360,
+      "height": 860,
+      "bytes": 48324
+    },
+    {
+      "burstArtworkId": "C093_00",
+      "portraitArtworkId": "PORTRAIT_C093",
+      "file": "立绘卡面处理/高清/portrait_c093.webp",
+      "width": 660,
+      "height": 860,
+      "bytes": 79978
+    },
+    {
+      "burstArtworkId": "C094_00",
+      "portraitArtworkId": "PORTRAIT_C094",
+      "file": "立绘卡面处理/高清/portrait_c094.webp",
+      "width": 744,
+      "height": 860,
+      "bytes": 75620
+    },
+    {
+      "burstArtworkId": "C095_00",
+      "portraitArtworkId": "PORTRAIT_C095",
+      "file": "立绘卡面处理/高清/portrait_c095.webp",
+      "width": 531,
+      "height": 860,
+      "bytes": 73870
+    },
+    {
+      "burstArtworkId": "C100_00",
+      "portraitArtworkId": "PORTRAIT_C100",
+      "file": "立绘卡面处理/高清/portrait_c100.webp",
+      "width": 574,
+      "height": 860,
+      "bytes": 91972
+    },
+    {
+      "burstArtworkId": "C101_00",
+      "portraitArtworkId": "PORTRAIT_C101",
+      "file": "立绘卡面处理/高清/portrait_c101.webp",
+      "width": 376,
+      "height": 860,
+      "bytes": 59326
+    },
+    {
+      "burstArtworkId": "C101_01",
+      "portraitArtworkId": "PORTRAIT_C101_01",
+      "file": "立绘卡面处理/高清/portrait_c101_01.webp",
+      "width": 625,
+      "height": 860,
+      "bytes": 79606
+    },
+    {
+      "burstArtworkId": "C102_00",
+      "portraitArtworkId": "PORTRAIT_C102",
+      "file": "立绘卡面处理/高清/portrait_c102.webp",
+      "width": 812,
+      "height": 860,
+      "bytes": 111488
+    },
+    {
+      "burstArtworkId": "C103_00",
+      "portraitArtworkId": "PORTRAIT_C103",
+      "file": "立绘卡面处理/高清/portrait_c103.webp",
+      "width": 679,
+      "height": 860,
+      "bytes": 92394
+    },
+    {
+      "burstArtworkId": "C104_00",
+      "portraitArtworkId": "PORTRAIT_C104",
+      "file": "立绘卡面处理/高清/portrait_c104.webp",
+      "width": 619,
+      "height": 860,
+      "bytes": 74800
+    },
+    {
+      "burstArtworkId": "C105_00",
+      "portraitArtworkId": "PORTRAIT_C105",
+      "file": "立绘卡面处理/高清/portrait_c105.webp",
+      "width": 558,
+      "height": 860,
+      "bytes": 88828
+    },
+    {
+      "burstArtworkId": "C110_00",
+      "portraitArtworkId": "PORTRAIT_C110",
+      "file": "立绘卡面处理/高清/portrait_c110.webp",
+      "width": 427,
+      "height": 860,
+      "bytes": 73642
+    },
+    {
+      "burstArtworkId": "C111_00",
+      "portraitArtworkId": "PORTRAIT_C111",
+      "file": "立绘卡面处理/高清/portrait_c111.webp",
+      "width": 492,
+      "height": 860,
+      "bytes": 88062
+    },
+    {
+      "burstArtworkId": "C112_00",
+      "portraitArtworkId": "PORTRAIT_C112",
+      "file": "立绘卡面处理/高清/portrait_c112.webp",
+      "width": 357,
+      "height": 860,
+      "bytes": 56030
+    },
+    {
+      "burstArtworkId": "C112_02",
+      "portraitArtworkId": "PORTRAIT_C112_02",
+      "file": "立绘卡面处理/高清/portrait_c112_02.webp",
+      "width": 648,
+      "height": 860,
+      "bytes": 141218
+    },
+    {
+      "burstArtworkId": "C113_00",
+      "portraitArtworkId": "PORTRAIT_C113",
+      "file": "立绘卡面处理/高清/portrait_c113.webp",
+      "width": 706,
+      "height": 860,
+      "bytes": 85372
+    },
+    {
+      "burstArtworkId": "C121_00",
+      "portraitArtworkId": "PORTRAIT_C121",
+      "file": "立绘卡面处理/高清/portrait_c121.webp",
+      "width": 456,
+      "height": 860,
+      "bytes": 79476
+    },
+    {
+      "burstArtworkId": "C130_00",
+      "portraitArtworkId": "PORTRAIT_C130",
+      "file": "立绘卡面处理/高清/portrait_c130.webp",
+      "width": 476,
+      "height": 860,
+      "bytes": 65922
+    },
+    {
+      "burstArtworkId": "C131_00",
+      "portraitArtworkId": "PORTRAIT_C131",
+      "file": "立绘卡面处理/高清/portrait_c131.webp",
+      "width": 443,
+      "height": 860,
+      "bytes": 60196
+    },
+    {
+      "burstArtworkId": "C132_00",
+      "portraitArtworkId": "PORTRAIT_C132",
+      "file": "立绘卡面处理/高清/portrait_c132.webp",
+      "width": 428,
+      "height": 860,
+      "bytes": 72902
+    },
+    {
+      "burstArtworkId": "C140_00",
+      "portraitArtworkId": "PORTRAIT_C140",
+      "file": "立绘卡面处理/高清/portrait_c140.webp",
+      "width": 860,
+      "height": 806,
+      "bytes": 117422
+    },
+    {
+      "burstArtworkId": "C141_00",
+      "portraitArtworkId": "PORTRAIT_C141",
+      "file": "立绘卡面处理/高清/portrait_c141.webp",
+      "width": 339,
+      "height": 860,
+      "bytes": 64278
+    },
+    {
+      "burstArtworkId": "C142_00",
+      "portraitArtworkId": "PORTRAIT_C142",
+      "file": "立绘卡面处理/高清/portrait_c142.webp",
+      "width": 507,
+      "height": 860,
+      "bytes": 55788
+    },
+    {
+      "burstArtworkId": "C143_00",
+      "portraitArtworkId": "PORTRAIT_C143",
+      "file": "立绘卡面处理/高清/portrait_c143.webp",
+      "width": 386,
+      "height": 860,
+      "bytes": 50358
+    },
+    {
+      "burstArtworkId": "C150_00",
+      "portraitArtworkId": "PORTRAIT_C150",
+      "file": "立绘卡面处理/高清/portrait_c150.webp",
+      "width": 635,
+      "height": 860,
+      "bytes": 111832
+    },
+    {
+      "burstArtworkId": "C160_00",
+      "portraitArtworkId": "PORTRAIT_C160",
+      "file": "立绘卡面处理/高清/portrait_c160.webp",
+      "width": 533,
+      "height": 860,
+      "bytes": 67300
+    },
+    {
+      "burstArtworkId": "C162_00",
+      "portraitArtworkId": "PORTRAIT_C162",
+      "file": "立绘卡面处理/高清/portrait_c162.webp",
+      "width": 427,
+      "height": 860,
+      "bytes": 78476
+    },
+    {
+      "burstArtworkId": "C162_01",
+      "portraitArtworkId": "PORTRAIT_C162_01",
+      "file": "立绘卡面处理/高清/portrait_c162_01.webp",
+      "width": 756,
+      "height": 860,
+      "bytes": 101896
+    },
+    {
+      "burstArtworkId": "C170_00",
+      "portraitArtworkId": "PORTRAIT_C170",
+      "file": "立绘卡面处理/高清/portrait_c170.webp",
+      "width": 507,
+      "height": 860,
+      "bytes": 84240
+    },
+    {
+      "burstArtworkId": "C170_04",
+      "portraitArtworkId": "PORTRAIT_C170_04",
+      "file": "立绘卡面处理/高清/portrait_c170_04.webp",
+      "width": 662,
+      "height": 860,
+      "bytes": 87260
+    },
+    {
+      "burstArtworkId": "C171_00",
+      "portraitArtworkId": "PORTRAIT_C171",
+      "file": "立绘卡面处理/高清/portrait_c171.webp",
+      "width": 454,
+      "height": 860,
+      "bytes": 59846
+    },
+    {
+      "burstArtworkId": "C172_00",
+      "portraitArtworkId": "PORTRAIT_C172",
+      "file": "立绘卡面处理/高清/portrait_c172.webp",
+      "width": 399,
+      "height": 860,
+      "bytes": 59112
+    },
+    {
+      "burstArtworkId": "C180_00",
+      "portraitArtworkId": "PORTRAIT_C180",
+      "file": "立绘卡面处理/高清/portrait_c180.webp",
+      "width": 524,
+      "height": 860,
+      "bytes": 76664
+    },
+    {
+      "burstArtworkId": "C181_00",
+      "portraitArtworkId": "PORTRAIT_C181",
+      "file": "立绘卡面处理/高清/portrait_c181.webp",
+      "width": 685,
+      "height": 860,
+      "bytes": 88612
+    },
+    {
+      "burstArtworkId": "C182_00",
+      "portraitArtworkId": "PORTRAIT_C182",
+      "file": "立绘卡面处理/高清/portrait_c182.webp",
+      "width": 546,
+      "height": 860,
+      "bytes": 66988
+    },
+    {
+      "burstArtworkId": "C183_00",
+      "portraitArtworkId": "PORTRAIT_C183",
+      "file": "立绘卡面处理/高清/portrait_c183.webp",
+      "width": 504,
+      "height": 860,
+      "bytes": 82860
+    },
+    {
+      "burstArtworkId": "C190_00",
+      "portraitArtworkId": "PORTRAIT_C190",
+      "file": "立绘卡面处理/高清/portrait_c190.webp",
+      "width": 507,
+      "height": 860,
+      "bytes": 71860
+    },
+    {
+      "burstArtworkId": "C191_00",
+      "portraitArtworkId": "PORTRAIT_C191",
+      "file": "立绘卡面处理/高清/portrait_c191.webp",
+      "width": 518,
+      "height": 860,
+      "bytes": 84764
+    },
+    {
+      "burstArtworkId": "C191_02",
+      "portraitArtworkId": "PORTRAIT_C191_02",
+      "file": "立绘卡面处理/高清/portrait_c191_02.webp",
+      "width": 853,
+      "height": 860,
+      "bytes": 123958
+    },
+    {
+      "burstArtworkId": "C192_00",
+      "portraitArtworkId": "PORTRAIT_C192",
+      "file": "立绘卡面处理/高清/portrait_c192.webp",
+      "width": 382,
+      "height": 860,
+      "bytes": 71336
+    },
+    {
+      "burstArtworkId": "C194_00",
+      "portraitArtworkId": "PORTRAIT_C194",
+      "file": "立绘卡面处理/高清/portrait_c194.webp",
+      "width": 668,
+      "height": 860,
+      "bytes": 107442
+    },
+    {
+      "burstArtworkId": "C195_00",
+      "portraitArtworkId": "PORTRAIT_C195",
+      "file": "立绘卡面处理/高清/portrait_c195.webp",
+      "width": 507,
+      "height": 860,
+      "bytes": 85344
+    },
+    {
+      "burstArtworkId": "C200_00",
+      "portraitArtworkId": "PORTRAIT_C200",
+      "file": "立绘卡面处理/高清/portrait_c200.webp",
+      "width": 501,
+      "height": 860,
+      "bytes": 84088
+    },
+    {
+      "burstArtworkId": "C200_01",
+      "portraitArtworkId": "PORTRAIT_C200_01",
+      "file": "立绘卡面处理/高清/portrait_c200_01.webp",
+      "width": 494,
+      "height": 860,
+      "bytes": 95090
+    },
+    {
+      "burstArtworkId": "C201_00",
+      "portraitArtworkId": "PORTRAIT_C201",
+      "file": "立绘卡面处理/高清/portrait_c201.webp",
+      "width": 698,
+      "height": 860,
+      "bytes": 81752
+    },
+    {
+      "burstArtworkId": "C202_00",
+      "portraitArtworkId": "PORTRAIT_C202",
+      "file": "立绘卡面处理/高清/portrait_c202.webp",
+      "width": 388,
+      "height": 860,
+      "bytes": 54978
+    },
+    {
+      "burstArtworkId": "C203_00",
+      "portraitArtworkId": "PORTRAIT_C203",
+      "file": "立绘卡面处理/高清/portrait_c203.webp",
+      "width": 694,
+      "height": 860,
+      "bytes": 102452
+    },
+    {
+      "burstArtworkId": "C210_00",
+      "portraitArtworkId": "PORTRAIT_C210",
+      "file": "立绘卡面处理/高清/portrait_c210.webp",
+      "width": 309,
+      "height": 860,
+      "bytes": 44024
+    },
+    {
+      "burstArtworkId": "C212_00",
+      "portraitArtworkId": "PORTRAIT_C212",
+      "file": "立绘卡面处理/高清/portrait_c212.webp",
+      "width": 453,
+      "height": 860,
+      "bytes": 63676
+    },
+    {
+      "burstArtworkId": "C220_00",
+      "portraitArtworkId": "PORTRAIT_C220",
+      "file": "立绘卡面处理/高清/portrait_c220.webp",
+      "width": 860,
+      "height": 782,
+      "bytes": 91568
+    },
+    {
+      "burstArtworkId": "C221_00",
+      "portraitArtworkId": "PORTRAIT_C221",
+      "file": "立绘卡面处理/高清/portrait_c221.webp",
+      "width": 762,
+      "height": 860,
+      "bytes": 147606
+    },
+    {
+      "burstArtworkId": "C222_00",
+      "portraitArtworkId": "PORTRAIT_C222",
+      "file": "立绘卡面处理/高清/portrait_c222.webp",
+      "width": 792,
+      "height": 860,
+      "bytes": 111794
+    },
+    {
+      "burstArtworkId": "C222_01",
+      "portraitArtworkId": "PORTRAIT_C222_01",
+      "file": "立绘卡面处理/高清/portrait_c222_01.webp",
+      "width": 492,
+      "height": 860,
+      "bytes": 66838
+    },
+    {
+      "burstArtworkId": "C223_00",
+      "portraitArtworkId": "PORTRAIT_C223",
+      "file": "立绘卡面处理/高清/portrait_c223.webp",
+      "width": 579,
+      "height": 860,
+      "bytes": 111976
+    },
+    {
+      "burstArtworkId": "C223_01",
+      "portraitArtworkId": "PORTRAIT_C223_01",
+      "file": "立绘卡面处理/高清/portrait_c223_01.webp",
+      "width": 829,
+      "height": 860,
+      "bytes": 182336
+    },
+    {
+      "burstArtworkId": "C224_00",
+      "portraitArtworkId": "PORTRAIT_C224",
+      "file": "立绘卡面处理/高清/portrait_c224.webp",
+      "width": 498,
+      "height": 860,
+      "bytes": 67716
+    },
+    {
+      "burstArtworkId": "C225_00",
+      "portraitArtworkId": "PORTRAIT_C225",
+      "file": "立绘卡面处理/高清/portrait_c225.webp",
+      "width": 421,
+      "height": 860,
+      "bytes": 72370
+    },
+    {
+      "burstArtworkId": "C225_01",
+      "portraitArtworkId": "PORTRAIT_C225_01",
+      "file": "立绘卡面处理/高清/portrait_c225_01.webp",
+      "width": 580,
+      "height": 860,
+      "bytes": 99880
+    },
+    {
+      "burstArtworkId": "C226_00",
+      "portraitArtworkId": "PORTRAIT_C226",
+      "file": "立绘卡面处理/高清/portrait_c226.webp",
+      "width": 465,
+      "height": 860,
+      "bytes": 68176
+    },
+    {
+      "burstArtworkId": "C230_00",
+      "portraitArtworkId": "PORTRAIT_C230",
+      "file": "立绘卡面处理/高清/portrait_c230.webp",
+      "width": 860,
+      "height": 860,
+      "bytes": 148450
+    },
+    {
+      "burstArtworkId": "C231_00",
+      "portraitArtworkId": "PORTRAIT_C231",
+      "file": "立绘卡面处理/高清/portrait_c231.webp",
+      "width": 860,
+      "height": 729,
+      "bytes": 109488
+    },
+    {
+      "burstArtworkId": "C232_00",
+      "portraitArtworkId": "PORTRAIT_C232",
+      "file": "立绘卡面处理/高清/portrait_c232.webp",
+      "width": 798,
+      "height": 860,
+      "bytes": 122744
+    },
+    {
+      "burstArtworkId": "C233_00",
+      "portraitArtworkId": "PORTRAIT_C233",
+      "file": "立绘卡面处理/高清/portrait_c233.webp",
+      "width": 538,
+      "height": 860,
+      "bytes": 108054
+    },
+    {
+      "burstArtworkId": "C233_01",
+      "portraitArtworkId": "PORTRAIT_C233_01",
+      "file": "立绘卡面处理/高清/portrait_c233_01.webp",
+      "width": 586,
+      "height": 860,
+      "bytes": 143068
+    },
+    {
+      "burstArtworkId": "C234_00",
+      "portraitArtworkId": "PORTRAIT_C234",
+      "file": "立绘卡面处理/高清/portrait_c234.webp",
+      "width": 605,
+      "height": 860,
+      "bytes": 129814
+    },
+    {
+      "burstArtworkId": "C240_00",
+      "portraitArtworkId": "PORTRAIT_C240",
+      "file": "立绘卡面处理/高清/portrait_c240.webp",
+      "width": 364,
+      "height": 860,
+      "bytes": 60272
+    },
+    {
+      "burstArtworkId": "C241_00",
+      "portraitArtworkId": "PORTRAIT_C241",
+      "file": "立绘卡面处理/高清/portrait_c241.webp",
+      "width": 616,
+      "height": 860,
+      "bytes": 114128
+    },
+    {
+      "burstArtworkId": "C242_00",
+      "portraitArtworkId": "PORTRAIT_C242",
+      "file": "立绘卡面处理/高清/portrait_c242.webp",
+      "width": 352,
+      "height": 860,
+      "bytes": 61556
+    },
+    {
+      "burstArtworkId": "C260_00",
+      "portraitArtworkId": "PORTRAIT_C260",
+      "file": "立绘卡面处理/高清/portrait_c260.webp",
+      "width": 778,
+      "height": 860,
+      "bytes": 106032
+    },
+    {
+      "burstArtworkId": "C260_01",
+      "portraitArtworkId": "PORTRAIT_C260_01",
+      "file": "立绘卡面处理/高清/portrait_c260_01.webp",
+      "width": 402,
+      "height": 860,
+      "bytes": 49990
+    },
+    {
+      "burstArtworkId": "C260_02",
+      "portraitArtworkId": "PORTRAIT_C260_02",
+      "file": "立绘卡面处理/高清/portrait_c260_02.webp",
+      "width": 834,
+      "height": 860,
+      "bytes": 124896
+    },
+    {
+      "burstArtworkId": "C261_00",
+      "portraitArtworkId": "PORTRAIT_C261",
+      "file": "立绘卡面处理/高清/portrait_c261.webp",
+      "width": 500,
+      "height": 860,
+      "bytes": 80744
+    },
+    {
+      "burstArtworkId": "C262_00",
+      "portraitArtworkId": "PORTRAIT_C262",
+      "file": "立绘卡面处理/高清/portrait_c262.webp",
+      "width": 576,
+      "height": 860,
+      "bytes": 110766
+    },
+    {
+      "burstArtworkId": "C262_01",
+      "portraitArtworkId": "PORTRAIT_C262_01",
+      "file": "立绘卡面处理/高清/portrait_c262_01.webp",
+      "width": 860,
+      "height": 860,
+      "bytes": 184498
+    },
+    {
+      "burstArtworkId": "C270_00",
+      "portraitArtworkId": "PORTRAIT_C270",
+      "file": "立绘卡面处理/高清/portrait_c270.webp",
+      "width": 669,
+      "height": 860,
+      "bytes": 94064
+    },
+    {
+      "burstArtworkId": "C270_03",
+      "portraitArtworkId": "PORTRAIT_C270_03",
+      "file": "立绘卡面处理/高清/portrait_c270_03.webp",
+      "width": 724,
+      "height": 860,
+      "bytes": 130114
+    },
+    {
+      "burstArtworkId": "C271_00",
+      "portraitArtworkId": "PORTRAIT_C271",
+      "file": "立绘卡面处理/高清/portrait_c271.webp",
+      "width": 577,
+      "height": 860,
+      "bytes": 76980
+    },
+    {
+      "burstArtworkId": "C272_00",
+      "portraitArtworkId": "PORTRAIT_C272",
+      "file": "立绘卡面处理/高清/portrait_c272.webp",
+      "width": 470,
+      "height": 860,
+      "bytes": 61658
+    },
+    {
+      "burstArtworkId": "C272_01",
+      "portraitArtworkId": "PORTRAIT_C272_01",
+      "file": "立绘卡面处理/高清/portrait_c272_01.webp",
+      "width": 555,
+      "height": 860,
+      "bytes": 66082
+    },
+    {
+      "burstArtworkId": "C280_00",
+      "portraitArtworkId": "PORTRAIT_C280",
+      "file": "立绘卡面处理/高清/portrait_c280.webp",
+      "width": 486,
+      "height": 860,
+      "bytes": 74558
+    },
+    {
+      "burstArtworkId": "C280_02",
+      "portraitArtworkId": "PORTRAIT_C280_02",
+      "file": "立绘卡面处理/高清/portrait_c280_02.webp",
+      "width": 562,
+      "height": 860,
+      "bytes": 70980
+    },
+    {
+      "burstArtworkId": "C281_00",
+      "portraitArtworkId": "PORTRAIT_C281",
+      "file": "立绘卡面处理/高清/portrait_c281.webp",
+      "width": 499,
+      "height": 860,
+      "bytes": 72412
+    },
+    {
+      "burstArtworkId": "C281_02",
+      "portraitArtworkId": "PORTRAIT_C281_02",
+      "file": "立绘卡面处理/高清/portrait_c281_02.webp",
+      "width": 511,
+      "height": 860,
+      "bytes": 100464
+    },
+    {
+      "burstArtworkId": "C282_00",
+      "portraitArtworkId": "PORTRAIT_C282",
+      "file": "立绘卡面处理/高清/portrait_c282.webp",
+      "width": 484,
+      "height": 860,
+      "bytes": 59364
+    },
+    {
+      "burstArtworkId": "C283_00",
+      "portraitArtworkId": "PORTRAIT_C283",
+      "file": "立绘卡面处理/高清/portrait_c283.webp",
+      "width": 550,
+      "height": 860,
+      "bytes": 96688
+    },
+    {
+      "burstArtworkId": "C284_00",
+      "portraitArtworkId": "PORTRAIT_C284",
+      "file": "立绘卡面处理/高清/portrait_c284.webp",
+      "width": 441,
+      "height": 860,
+      "bytes": 56620
+    },
+    {
+      "burstArtworkId": "C290_00",
+      "portraitArtworkId": "PORTRAIT_C290",
+      "file": "立绘卡面处理/高清/portrait_c290.webp",
+      "width": 354,
+      "height": 860,
+      "bytes": 43068
+    },
+    {
+      "burstArtworkId": "C310_00",
+      "portraitArtworkId": "PORTRAIT_C310",
+      "file": "立绘卡面处理/高清/portrait_c310.webp",
+      "width": 747,
+      "height": 860,
+      "bytes": 88356
+    },
+    {
+      "burstArtworkId": "C311_00",
+      "portraitArtworkId": "PORTRAIT_C311",
+      "file": "立绘卡面处理/高清/portrait_c311.webp",
+      "width": 512,
+      "height": 860,
+      "bytes": 72584
+    },
+    {
+      "burstArtworkId": "C312_00",
+      "portraitArtworkId": "PORTRAIT_C312",
+      "file": "立绘卡面处理/高清/portrait_c312.webp",
+      "width": 680,
+      "height": 860,
+      "bytes": 122116
+    },
+    {
+      "burstArtworkId": "C313_00",
+      "portraitArtworkId": "PORTRAIT_C313",
+      "file": "立绘卡面处理/高清/portrait_c313.webp",
+      "width": 458,
+      "height": 860,
+      "bytes": 75678
+    },
+    {
+      "burstArtworkId": "C314_00",
+      "portraitArtworkId": "PORTRAIT_C314",
+      "file": "立绘卡面处理/高清/portrait_c314.webp",
+      "width": 502,
+      "height": 860,
+      "bytes": 89048
+    },
+    {
+      "burstArtworkId": "C315_00",
+      "portraitArtworkId": "PORTRAIT_C315",
+      "file": "立绘卡面处理/高清/portrait_c315.webp",
+      "width": 492,
+      "height": 860,
+      "bytes": 61672
+    },
+    {
+      "burstArtworkId": "C316_00",
+      "portraitArtworkId": "PORTRAIT_C316",
+      "file": "立绘卡面处理/高清/portrait_c316.webp",
+      "width": 477,
+      "height": 860,
+      "bytes": 69012
+    },
+    {
+      "burstArtworkId": "C321_00",
+      "portraitArtworkId": "PORTRAIT_C321",
+      "file": "立绘卡面处理/高清/portrait_c321.webp",
+      "width": 326,
+      "height": 860,
+      "bytes": 43784
+    },
+    {
+      "burstArtworkId": "C321_01",
+      "portraitArtworkId": "PORTRAIT_C321_01",
+      "file": "立绘卡面处理/高清/portrait_c321_01.webp",
+      "width": 664,
+      "height": 860,
+      "bytes": 80600
+    },
+    {
+      "burstArtworkId": "C322_00",
+      "portraitArtworkId": "PORTRAIT_C322",
+      "file": "立绘卡面处理/高清/portrait_c322.webp",
+      "width": 410,
+      "height": 860,
+      "bytes": 77424
+    },
+    {
+      "burstArtworkId": "C330_00",
+      "portraitArtworkId": "PORTRAIT_C330",
+      "file": "立绘卡面处理/高清/portrait_c330.webp",
+      "width": 772,
+      "height": 860,
+      "bytes": 135646
+    },
+    {
+      "burstArtworkId": "C330_01",
+      "portraitArtworkId": "PORTRAIT_C330_01",
+      "file": "立绘卡面处理/高清/portrait_c330_01.webp",
+      "width": 740,
+      "height": 860,
+      "bytes": 142430
+    },
+    {
+      "burstArtworkId": "C331_00",
+      "portraitArtworkId": "PORTRAIT_C331",
+      "file": "立绘卡面处理/高清/portrait_c331.webp",
+      "width": 584,
+      "height": 860,
+      "bytes": 92978
+    },
+    {
+      "burstArtworkId": "C350_00",
+      "portraitArtworkId": "PORTRAIT_C350",
+      "file": "立绘卡面处理/高清/portrait_c350.webp",
+      "width": 693,
+      "height": 860,
+      "bytes": 84246
+    },
+    {
+      "burstArtworkId": "C351_00",
+      "portraitArtworkId": "PORTRAIT_C351",
+      "file": "立绘卡面处理/高清/portrait_c351.webp",
+      "width": 380,
+      "height": 860,
+      "bytes": 51056
+    },
+    {
+      "burstArtworkId": "C352_00",
+      "portraitArtworkId": "PORTRAIT_C352",
+      "file": "立绘卡面处理/高清/portrait_c352.webp",
+      "width": 655,
+      "height": 860,
+      "bytes": 116178
+    },
+    {
+      "burstArtworkId": "C352_02",
+      "portraitArtworkId": "PORTRAIT_C352_02",
+      "file": "立绘卡面处理/高清/portrait_c352_02.webp",
+      "width": 542,
+      "height": 860,
+      "bytes": 82396
+    },
+    {
+      "burstArtworkId": "C353_00",
+      "portraitArtworkId": "PORTRAIT_C353",
+      "file": "立绘卡面处理/高清/portrait_c353.webp",
+      "width": 387,
+      "height": 860,
+      "bytes": 51998
+    },
+    {
+      "burstArtworkId": "C354_00",
+      "portraitArtworkId": "PORTRAIT_C354",
+      "file": "立绘卡面处理/高清/portrait_c354.webp",
+      "width": 343,
+      "height": 860,
+      "bytes": 54114
+    },
+    {
+      "burstArtworkId": "C354_01",
+      "portraitArtworkId": "PORTRAIT_C354_01",
+      "file": "立绘卡面处理/高清/portrait_c354_01.webp",
+      "width": 602,
+      "height": 860,
+      "bytes": 82386
+    },
+    {
+      "burstArtworkId": "C355_00",
+      "portraitArtworkId": "PORTRAIT_C355",
+      "file": "立绘卡面处理/高清/portrait_c355.webp",
+      "width": 681,
+      "height": 860,
+      "bytes": 99294
+    },
+    {
+      "burstArtworkId": "C361_00",
+      "portraitArtworkId": "PORTRAIT_C361",
+      "file": "立绘卡面处理/高清/portrait_c361.webp",
+      "width": 860,
+      "height": 799,
+      "bytes": 139932
+    },
+    {
+      "burstArtworkId": "C380_00",
+      "portraitArtworkId": "PORTRAIT_C380",
+      "file": "立绘卡面处理/高清/portrait_c380.webp",
+      "width": 341,
+      "height": 860,
+      "bytes": 47930
+    },
+    {
+      "burstArtworkId": "C381_00",
+      "portraitArtworkId": "PORTRAIT_C381",
+      "file": "立绘卡面处理/高清/portrait_c381.webp",
+      "width": 618,
+      "height": 860,
+      "bytes": 105524
+    },
+    {
+      "burstArtworkId": "C382_00",
+      "portraitArtworkId": "PORTRAIT_C382",
+      "file": "立绘卡面处理/高清/portrait_c382.webp",
+      "width": 243,
+      "height": 860,
+      "bytes": 42518
+    },
+    {
+      "burstArtworkId": "C390_00",
+      "portraitArtworkId": "PORTRAIT_C390",
+      "file": "立绘卡面处理/高清/portrait_c390.webp",
+      "width": 456,
+      "height": 860,
+      "bytes": 62634
+    },
+    {
+      "burstArtworkId": "C391_00",
+      "portraitArtworkId": "PORTRAIT_C391",
+      "file": "立绘卡面处理/高清/portrait_c391.webp",
+      "width": 750,
+      "height": 860,
+      "bytes": 115934
+    },
+    {
+      "burstArtworkId": "C392_00",
+      "portraitArtworkId": "PORTRAIT_C392",
+      "file": "立绘卡面处理/高清/portrait_c392.webp",
+      "width": 753,
+      "height": 860,
+      "bytes": 100272
+    },
+    {
+      "burstArtworkId": "C400_00",
+      "portraitArtworkId": "PORTRAIT_C400",
+      "file": "立绘卡面处理/高清/portrait_c400.webp",
+      "width": 539,
+      "height": 860,
+      "bytes": 99684
+    },
+    {
+      "burstArtworkId": "C401_00",
+      "portraitArtworkId": "PORTRAIT_C401",
+      "file": "立绘卡面处理/高清/portrait_c401.webp",
+      "width": 457,
+      "height": 860,
+      "bytes": 71458
+    },
+    {
+      "burstArtworkId": "C402_00",
+      "portraitArtworkId": "PORTRAIT_C402",
+      "file": "立绘卡面处理/高清/portrait_c402.webp",
+      "width": 485,
+      "height": 860,
+      "bytes": 95974
+    },
+    {
+      "burstArtworkId": "C403_00",
+      "portraitArtworkId": "PORTRAIT_C403",
+      "file": "立绘卡面处理/高清/portrait_c403.webp",
+      "width": 449,
+      "height": 860,
+      "bytes": 58142
+    },
+    {
+      "burstArtworkId": "C411_00",
+      "portraitArtworkId": "PORTRAIT_C411",
+      "file": "立绘卡面处理/高清/portrait_c411.webp",
+      "width": 511,
+      "height": 860,
+      "bytes": 62936
+    },
+    {
+      "burstArtworkId": "C412_00",
+      "portraitArtworkId": "PORTRAIT_C412",
+      "file": "立绘卡面处理/高清/portrait_c412.webp",
+      "width": 459,
+      "height": 860,
+      "bytes": 74910
+    },
+    {
+      "burstArtworkId": "C430_00",
+      "portraitArtworkId": "PORTRAIT_C430",
+      "file": "立绘卡面处理/高清/portrait_c430.webp",
+      "width": 527,
+      "height": 860,
+      "bytes": 94542
+    },
+    {
+      "burstArtworkId": "C430_02",
+      "portraitArtworkId": "PORTRAIT_C430_02",
+      "file": "立绘卡面处理/高清/portrait_c430_02.webp",
+      "width": 548,
+      "height": 860,
+      "bytes": 81154
+    },
+    {
+      "burstArtworkId": "C431_00",
+      "portraitArtworkId": "PORTRAIT_C431",
+      "file": "立绘卡面处理/高清/portrait_c431.webp",
+      "width": 568,
+      "height": 860,
+      "bytes": 90292
+    },
+    {
+      "burstArtworkId": "C432_00",
+      "portraitArtworkId": "PORTRAIT_C432",
+      "file": "立绘卡面处理/高清/portrait_c432.webp",
+      "width": 426,
+      "height": 860,
+      "bytes": 67184
+    },
+    {
+      "burstArtworkId": "C441_00",
+      "portraitArtworkId": "PORTRAIT_C441",
+      "file": "立绘卡面处理/高清/portrait_c441.webp",
+      "width": 511,
+      "height": 860,
+      "bytes": 85712
+    },
+    {
+      "burstArtworkId": "C450_00",
+      "portraitArtworkId": "PORTRAIT_C450",
+      "file": "立绘卡面处理/高清/portrait_c450.webp",
+      "width": 370,
+      "height": 860,
+      "bytes": 50218
+    },
+    {
+      "burstArtworkId": "C450_02",
+      "portraitArtworkId": "PORTRAIT_C450_02",
+      "file": "立绘卡面处理/高清/portrait_c450_02.webp",
+      "width": 583,
+      "height": 860,
+      "bytes": 126758
+    },
+    {
+      "burstArtworkId": "C451_00",
+      "portraitArtworkId": "PORTRAIT_C451",
+      "file": "立绘卡面处理/高清/portrait_c451.webp",
+      "width": 457,
+      "height": 860,
+      "bytes": 56906
+    },
+    {
+      "burstArtworkId": "C470_00",
+      "portraitArtworkId": "PORTRAIT_C470",
+      "file": "立绘卡面处理/高清/portrait_c470.webp",
+      "width": 833,
+      "height": 860,
+      "bytes": 113408
+    },
+    {
+      "burstArtworkId": "C470_01",
+      "portraitArtworkId": "PORTRAIT_C470_01",
+      "file": "立绘卡面处理/高清/portrait_c470_01.webp",
+      "width": 657,
+      "height": 860,
+      "bytes": 77472
+    },
+    {
+      "burstArtworkId": "C470_02",
+      "portraitArtworkId": "PORTRAIT_C470_02",
+      "file": "立绘卡面处理/高清/portrait_c470_02.webp",
+      "width": 735,
+      "height": 860,
+      "bytes": 91678
+    },
+    {
+      "burstArtworkId": "C471_00",
+      "portraitArtworkId": "PORTRAIT_C471",
+      "file": "立绘卡面处理/高清/portrait_c471.webp",
+      "width": 617,
+      "height": 860,
+      "bytes": 88902
+    },
+    {
+      "burstArtworkId": "C500_00",
+      "portraitArtworkId": "PORTRAIT_C500",
+      "file": "立绘卡面处理/高清/portrait_c500.webp",
+      "width": 475,
+      "height": 860,
+      "bytes": 59564
+    },
+    {
+      "burstArtworkId": "C501_00",
+      "portraitArtworkId": "PORTRAIT_C501",
+      "file": "立绘卡面处理/高清/portrait_c501.webp",
+      "width": 573,
+      "height": 860,
+      "bytes": 107296
+    },
+    {
+      "burstArtworkId": "C502_00",
+      "portraitArtworkId": "PORTRAIT_C502",
+      "file": "立绘卡面处理/高清/portrait_c502.webp",
+      "width": 657,
+      "height": 860,
+      "bytes": 96848
+    },
+    {
+      "burstArtworkId": "C511_00",
+      "portraitArtworkId": "PORTRAIT_C511",
+      "file": "立绘卡面处理/高清/portrait_c511.webp",
+      "width": 860,
+      "height": 760,
+      "bytes": 94424
+    },
+    {
+      "burstArtworkId": "C511_01",
+      "portraitArtworkId": "PORTRAIT_C511_01",
+      "file": "立绘卡面处理/高清/portrait_c511_01.webp",
+      "width": 765,
+      "height": 860,
+      "bytes": 170034
+    },
+    {
+      "burstArtworkId": "C513_00",
+      "portraitArtworkId": "PORTRAIT_C513",
+      "file": "立绘卡面处理/高清/portrait_c513.webp",
+      "width": 850,
+      "height": 860,
+      "bytes": 190742
+    },
+    {
+      "burstArtworkId": "C513_01",
+      "portraitArtworkId": "PORTRAIT_C513_01",
+      "file": "立绘卡面处理/高清/portrait_c513_01.webp",
+      "width": 860,
+      "height": 854,
+      "bytes": 266040
+    },
+    {
+      "burstArtworkId": "C513_03",
+      "portraitArtworkId": "PORTRAIT_C513_03",
+      "file": "立绘卡面处理/高清/portrait_c513_03.webp",
+      "width": 658,
+      "height": 860,
+      "bytes": 94386
+    },
+    {
+      "burstArtworkId": "C514_00",
+      "portraitArtworkId": "PORTRAIT_C514",
+      "file": "立绘卡面处理/高清/portrait_c514.webp",
+      "width": 631,
+      "height": 860,
+      "bytes": 77510
+    },
+    {
+      "burstArtworkId": "C515_00",
+      "portraitArtworkId": "PORTRAIT_C515",
+      "file": "立绘卡面处理/高清/portrait_c515.webp",
+      "width": 591,
+      "height": 860,
+      "bytes": 118534
+    },
+    {
+      "burstArtworkId": "C520_00",
+      "portraitArtworkId": "PORTRAIT_C520",
+      "file": "立绘卡面处理/高清/portrait_c520.webp",
+      "width": 628,
+      "height": 860,
+      "bytes": 62860
+    },
+    {
+      "burstArtworkId": "C521_00",
+      "portraitArtworkId": "PORTRAIT_C521",
+      "file": "立绘卡面处理/高清/portrait_c521.webp",
+      "width": 600,
+      "height": 860,
+      "bytes": 99266
+    },
+    {
+      "burstArtworkId": "C522_00",
+      "portraitArtworkId": "PORTRAIT_C522",
+      "file": "立绘卡面处理/高清/portrait_c522.webp",
+      "width": 669,
+      "height": 860,
+      "bytes": 79762
+    },
+    {
+      "burstArtworkId": "C530_00",
+      "portraitArtworkId": "PORTRAIT_C530",
+      "file": "立绘卡面处理/高清/portrait_c530.webp",
+      "width": 708,
+      "height": 860,
+      "bytes": 87728
+    },
+    {
+      "burstArtworkId": "C532_00",
+      "portraitArtworkId": "PORTRAIT_C532",
+      "file": "立绘卡面处理/高清/portrait_c532.webp",
+      "width": 458,
+      "height": 860,
+      "bytes": 57182
+    },
+    {
+      "burstArtworkId": "C550_00",
+      "portraitArtworkId": "PORTRAIT_C550",
+      "file": "立绘卡面处理/高清/portrait_c550.webp",
+      "width": 474,
+      "height": 860,
+      "bytes": 73774
+    },
+    {
+      "burstArtworkId": "C551_00",
+      "portraitArtworkId": "PORTRAIT_C551",
+      "file": "立绘卡面处理/高清/portrait_c551.webp",
+      "width": 467,
+      "height": 860,
+      "bytes": 72858
+    },
+    {
+      "burstArtworkId": "C570_00",
+      "portraitArtworkId": "PORTRAIT_C570",
+      "file": "立绘卡面处理/高清/portrait_c570.webp",
+      "width": 539,
+      "height": 860,
+      "bytes": 71574
+    },
+    {
+      "burstArtworkId": "C580_00",
+      "portraitArtworkId": "PORTRAIT_C580",
+      "file": "立绘卡面处理/高清/portrait_c580.webp",
+      "width": 508,
+      "height": 860,
+      "bytes": 86214
+    },
+    {
+      "burstArtworkId": "C580_01",
+      "portraitArtworkId": "PORTRAIT_C580_01",
+      "file": "立绘卡面处理/高清/portrait_c580_01.webp",
+      "width": 711,
+      "height": 860,
+      "bytes": 156340
+    },
+    {
+      "burstArtworkId": "C581_00",
+      "portraitArtworkId": "PORTRAIT_C581",
+      "file": "立绘卡面处理/高清/portrait_c581.webp",
+      "width": 373,
+      "height": 860,
+      "bytes": 58560
+    },
+    {
+      "burstArtworkId": "C582_00",
+      "portraitArtworkId": "PORTRAIT_C582",
+      "file": "立绘卡面处理/高清/portrait_c582.webp",
+      "width": 656,
+      "height": 860,
+      "bytes": 92676
+    },
+    {
+      "burstArtworkId": "C583_00",
+      "portraitArtworkId": "PORTRAIT_C583",
+      "file": "立绘卡面处理/高清/portrait_c583.webp",
+      "width": 604,
+      "height": 860,
+      "bytes": 108144
+    },
+    {
+      "burstArtworkId": "C590_00",
+      "portraitArtworkId": "PORTRAIT_C590",
+      "file": "立绘卡面处理/高清/portrait_c590.webp",
+      "width": 365,
+      "height": 860,
+      "bytes": 51884
+    },
+    {
+      "burstArtworkId": "C600_00",
+      "portraitArtworkId": "PORTRAIT_C600",
+      "file": "立绘卡面处理/高清/portrait_c600.webp",
+      "width": 340,
+      "height": 860,
+      "bytes": 54386
+    },
+    {
+      "burstArtworkId": "C601_00",
+      "portraitArtworkId": "PORTRAIT_C601",
+      "file": "立绘卡面处理/高清/portrait_c601.webp",
+      "width": 371,
+      "height": 860,
+      "bytes": 58110
+    },
+    {
+      "burstArtworkId": "C620_00",
+      "portraitArtworkId": "PORTRAIT_C620",
+      "file": "立绘卡面处理/高清/portrait_c620.webp",
+      "width": 848,
+      "height": 860,
+      "bytes": 131198
+    },
+    {
+      "burstArtworkId": "C8004_00",
+      "portraitArtworkId": "PORTRAIT_C8004",
+      "file": "立绘卡面处理/高清/portrait_c8004.webp",
+      "width": 586,
+      "height": 860,
+      "bytes": 123206
+    },
+    {
+      "burstArtworkId": "C8005_00",
+      "portraitArtworkId": "PORTRAIT_C8005",
+      "file": "立绘卡面处理/高清/portrait_c8005.webp",
+      "width": 547,
+      "height": 860,
+      "bytes": 86150
+    }
+  ]
+}
